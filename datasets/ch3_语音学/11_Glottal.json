@@ -1,0 +1,13 @@
+{
+  "concept_id": 11,
+  "name_en": "Glottal",
+  "name_zh": "声门音",
+  "definition_en": "A sound produced in the glottis — the space between the vocal folds in the larynx. English glottal sounds are [h] (voiceless fricative) and [ʔ] (glottal stop). [h] involves an open glottis with airflow passing through; [ʔ] is produced by completely closing the vocal folds then releasing them. [ʔ] is not a phoneme in standard English but occurs as an allophone of /t/ in many dialects.",
+  "definition_zh": "在声门（喉部声带之间的空间）发出的音。英语声门音包括[h]（清擦音）和[ʔ]（声门塞音）。[h]是声门开放气流通过；[ʔ]是声带完全闭合后突然释放。[ʔ]在标准英语中不是独立音位，但在许多方言中作为/t/的音位变体出现。",
+  "mnemonic": "Glottal=嗓子最深处的那道缝。发[h]时口腔完全放松——舌头、嘴唇都不参与——只是从喉咙深处呼出一股气，像冬天对着冷玻璃哈气。[ʔ]像说'uh-oh!'时两个音节中间的那个憋住的感觉。",
+  "story": "伦敦考克尼口音最著名的特征——声门塞音替代/t/——'butter'变'buʔer'，'bottle'变'boʔle'。这种口音特征在传统上被视为「工人阶级」标记而受到贬抑，但近三十年来在英国年轻一代中迅速向上扩散——现在你甚至在BBC新闻主播的发音中能听到偶尔的声门塞音。这就是「隐性声望」(covert prestige)在音系层面最生动的案例——底层口音特征逆流而上成为潮流。",
+  "application_scenario": "语音识别中声门塞音容易被误判为静音或边界标记——Whisper处理考克尼口音时最难识别的就是被[ʔ]替代的/t/。",
+  "analogies": [],
+  "examples": [],
+  "exercises": []
+}

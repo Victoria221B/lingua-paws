@@ -1,0 +1,39 @@
+function startChapter(ch) {
+  CHAPTER = ch;
+  var cfg = CHAPTERS[ch];
+  var flagSrc = ch === 5 ? ('data:image/jpeg;base64,' + IMG_FRANCE_FLAG) : ('data:image/jpeg;base64,' + IMG_RUSSIA_FLAG);
+  var bgStyle = ch === 5 ? ' style="background-image:url(data:image/jpeg;base64,' + IMG_PARIS_BG + ')"' : ' style="background-image:url(data:image/jpeg;base64,' + IMG_MOSCOW_BG + ')"';
+
+  // Make Paris welcome page full-screen
+  A.style.maxWidth = '100%';
+  A.style.padding = '0';
+  // Set chapter background
+  if (ch === 6) {
+    document.body.style.backgroundImage = 'url(data:image/png;base64,' + IMG_MOSCOW_GAME_BG + ')';
+    document.body.style.backgroundSize = 'cover';
+    document.body.style.backgroundPosition = 'center';
+    document.body.style.backgroundAttachment = 'fixed';
+    document.body.classList.add('ch6-mode');
+    document.body.classList.remove('ch5-mode');
+  } else if (ch === 5) {
+    document.body.style.backgroundImage = 'url(data:image/png;base64,' + IMG_PARIS_GAME_BG + ')';
+    document.body.style.backgroundSize = 'cover';
+    document.body.style.backgroundPosition = 'center';
+    document.body.style.backgroundAttachment = 'fixed';
+    document.body.classList.add('ch5-mode');
+    document.body.classList.remove('ch6-mode');
+  }
+
+  A.innerHTML = '<div class="welcome-page ' + (ch === 5 ? 'paris' : 'moscow') + '"' + bgStyle + '>' +
+    '<img src="' + flagSrc + '" style="width:200px;height:133px;object-fit:cover;border-radius:12px;margin-bottom:20px;box-shadow:0 4px 16px rgba(0,0,0,.1)">' +
+    '<div class="greeting">' + cfg.greeting + '</div>' +
+    '<div class="sub-greeting">' + cfg.subGreeting + '</div>' +
+    '<p style="color:#5d3a1a;margin-bottom:32px;font-size:1.05rem;font-weight:500">' +
+      cfg.ids.length + ' concepts · ' + cfg.games.length + ' games · Chapter ' + ch +
+    '</p>' +
+    '<button class="btn" onclick="gameList()" style="font-size:1.1rem;padding:14px 36px">🚀 开始探索 · Start Exploring</button>' +
+    '<button class="back-btn" onclick="chapterSelect()" style="margin-top:12px">← 返回选择章节</button>' +
+    '</div>';
+}
+
+// ========== PAGE: Game List ==========

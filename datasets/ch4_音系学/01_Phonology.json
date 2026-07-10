@@ -1,0 +1,112 @@
+{
+  "concept_id": 1,
+  "name_en": "Phonology",
+  "name_zh": "音系学",
+  "definition_en": "Phonology is the description of the systems and patterns of speech sounds in a language. It is concerned with the abstract, mental aspect of sounds — what every speaker unconsciously knows about sound patterns — rather than the physical production of individual sounds. Unlike phonetics, which studies all possible human speech sounds, phonology studies how sounds function within a particular language's system to distinguish meaning.",
+  "definition_zh": "音系学是研究某种语言中语音系统和模式的学科。它关注语音的抽象/心理层面——每个说话者潜意识中对音位模式的知识——而非单个语音的物理产出。与语音学研究所有人类可能的语音不同，音系学研究语音在特定语言系统中如何运作以区分意义。音系学回答的核心问题是：在这个语言中，哪些声音差别是'算数的'？",
+  "mnemonic": "Phonology = Phone(音) + ology(学问) = 音位系统的学问。记住核心区分：Phonetics管'怎么发这个音'，Phonology管'发这个音算不算另一个词'。英语中/p/和/b/是不同的音位——因为它们能区分词义(pat≠bat)，但送气[pʰ]和不送气[p]是同一个音位/p/的变体——替换它们不产生新词，只会让你听起来'口音不对'。",
+  "story": "一位英国人在纽约的餐厅点了一杯 'water'。他说的是标准英式发音[ˈwɔːtə]——词中/t/发成清晰的[t]。服务员没听懂。他重复了几次，最后服务员恍然大悟：'Oh, wadder!'——美式英语中/t/在两个元音之间变成浊闪音[ɾ]，听起来像/d/。同一个音位/t/，英式念[t]，美式念[ɾ]——两个不同的音位变体，但英语母语者的大脑自动将它们识别为'同一个音'。这就是音系学的核心课题：为什么物理上完全不同的声音会被同一个语言社区视为'相同'？",
+  "application_scenario": "AI口语评测系统需要音系学知识来判断学习者的发音偏误——学习者的错误是在'音位层面'（把/p/发成/b/，改变词义）还是在'音位变体层面'（把spin中的不送气[p]发成送气[pʰ]，不改变词义但听起来不自然）。前者需要严厉纠正，后者可以宽容对待。这个判断逻辑直接影响AI评分策略。",
+  "analogies": [
+    {
+      "text": "Phonology之于Phonetics = 棋规之于棋子材质。Phonetics研究棋子是木头还是塑料做的（物理属性）、被移动时发出什么声音（声学特性）。Phonology研究这个棋子能怎么走、吃子规则是什么（系统规则）。把国际象棋的马换成塑料的不会改变游戏规则——但改变马的走法会彻底改变游戏。同样，用不同口音发同一个音位不会改变词义——但换一个音位就换了词。",
+      "type": "cross_discipline"
+    },
+    {
+      "text": "Phonology就像你手机里的指纹识别系统——不是看你的手指是什么颜色、什么温度（Phonetics的范畴），而是判断'这个指纹图案是否和系统中存储的某个指纹模板匹配'。你的大脑在处理听到的语音时就在做同样的事：忽略物理上无限变化的声音细节，提取出那几个对识别意义关键的音位模板。",
+      "type": "daily_life"
+    },
+    {
+      "text": "电影《降临》(Arrival)中，语言学家Louise Banks试图理解外星人七肢桶的语言时，首先做的就是音系学分析——她需要找出哪些声音差别是'有意义的'（不同的音位），哪些只是'同一音位的不同发音变体'。面对一个完全未知的语言系统，音系学是解锁意义的第一把钥匙。",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Phonetics vs Phonology",
+      "meaning_zh": "语音学=物理/生理层面（声音的制造、传输、接收）；音系学=抽象/系统层面（声音在特定语言中的辨义功能）。",
+      "part_of_speech": "学科对比",
+      "morpheme_breakdown": "两者共享词根 phon-(声音)",
+      "contemporary_sentence": "When Siri mishears 'pat' as 'bat,' the error can be phonetic (acoustic noise masking the voicing distinction) or phonological (the model's phoneme inventory not capturing the contrast).",
+      "sentence_source": "语音技术",
+      "is_youth_interest": 1,
+      "interest_topic": "AI/科技",
+      "youth_explanation": "Siri把你的'pat'听成'bat'——可能是声学噪音遮住了/p/和/b/的清浊差异（语音学层面），也可能是Siri的模型里根本没有正确建立/p/和/b/的音位对立（音系学层面）。下次Siri听错你的话，你就知道该怪谁了。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "/t/ phoneme = [tʰ] [t] [ɾ] [t̚] [ʔ]",
+      "meaning_zh": "同一个/t/音位的五种物理实现（音位变体）——英语母语者听到这五个声音都会识别为't'，但在物理上它们是五个不同的phone。",
+      "part_of_speech": "音位-变体映射",
+      "morpheme_breakdown": "/t/ = 抽象音位 | [tʰ][t][ɾ][t̚][ʔ] = 具体音素",
+      "contemporary_sentence": "English /t/ has five major allophones: aspirated [tʰ] (top), unaspirated [t] (stop), flap [ɾ] (butter), unreleased [t̚] (cat), and glottal stop [ʔ] (buʔon).",
+      "sentence_source": "语音学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "English /l/ vs /r/ — Korean [l~r] as one phoneme",
+      "meaning_zh": "跨语言音位差异——英语/l/和/r/是两个音位(lip≠rip)，韩语中[l]和[r]是同一音位的变体。这是音系学最经典的跨语言对比案例。",
+      "part_of_speech": "跨语言对比",
+      "morpheme_breakdown": "英语: /l/≠/r/(contrastive distribution→different phonemes); 韩语: [l]~[r](complementary distribution→allophones of one phoneme)",
+      "contemporary_sentence": "K-pop group BTS's RM taught himself English by watching 'Friends' — he had to learn to hear and produce the /l/-/r/ distinction that doesn't exist in Korean. That's phonology in action at the global pop culture level.",
+      "sentence_source": "K-pop/语言学习",
+      "is_youth_interest": 1,
+      "interest_topic": "K-pop/流行文化",
+      "youth_explanation": "为什么韩国偶像学英语最难的就是区分/l/和/r/？因为在韩语音系系统中，这两个音'本来就是同一个音的两种变体'——不是他们'听不出来'，而是他们的大脑从小就没有被训练去注意这个差异。音系学解释了你追的每一个K-pop偶像的英语口音。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "short_answer",
+      "question_text": "一位学生说：'我在练习英语发音，所以我在学音系学。'请评价这个说法是否正确，并解释Phonetics和Phonology的区别。",
+      "correct_answer": "不正确。练习发音——调整舌头位置、模仿元音舌位、学习清浊对立——属于Phonetics（语音学）的范畴，因为它处理的是声音的物理/生理产出。Phonology（音系学）处理的是抽象的音位系统——比如/p/和/b/在英语中是否对立、送气在英语中属于音位变体层面而非音位层面。当然两者密切相关：发音练习中隐含了音系学知识（比如你知道要练习/p/和/b/的对立是因为它们是不同音位而非同一音位的变体）。",
+      "explanation": "Phonetics = 物理/生理层面（'怎么发'）；Phonology = 抽象/系统层面（'发了算不算另一个词'）。练习发音动作=Phonetics。判断两个音是否区分意义=Phonology。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "认为练习发音是Phonology",
+          "error_type": "confusion_with_other",
+          "frequency": "Very High",
+          "corrective_feedback": "你混淆了语音学与音系学的核心边界。Phonetics处理具体、物理的声音——舌头的动作、气流的方向。Phonology处理抽象、心理的音位范畴——这种语言里哪些声音对立是'算数的'。练习发音=调音器官训练=Phonetics的应用。"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "A Korean learner of English has difficulty distinguishing 'lip' and 'rip'. What does this tell us about Korean phonology?\n\nOptions:\n  A. Korean has no /l/ or /r/ sounds at all\n  B. The learner has a hearing problem\n  C. In Korean, [l] and [r] are allophones of the same phoneme in complementary distribution ✓\n  D. English /l/ and /r/ are the same phoneme",
+      "correct_answer": "C — In Korean, [l] and [r] are allophones of the same phoneme (in complementary distribution), so the learner's L1 phonological system never required them to treat these sounds as contrastive.",
+      "explanation": "韩语中[l]和[r]处于互补分布——[l]出现在词尾，[r]出现在词首。它们从不形成最小对立对，因此韩国人的大脑从未被训练去注意这两个音的差异。这不是'听力不好'，而是音系系统未建立该对立。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "A「Korean has no /l/ or /r/ sounds at all」",
+          "error_type": "misanalysis",
+          "frequency": "High",
+          "corrective_feedback": "韩语确实有[l]和[r]这两个音——但它们不构成音位对立！[l]出现在词尾(如Seoul)，[r]出现在词首(如ramyun)。关键不在'有没有'这些音，而在它们'是否区分词义'(是否是独立音位)。在韩语中它们不区分词义——它们是同一音位的变体。"
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "一位英语母语者搬到法国后，花了半年才听出beau[bo]和bon[bõ]的区别。从音系学角度解释为什么这花了她半年时间。",
+      "correct_answer": "在英语的音系系统中，元音鼻化是音位变体层面的特征——鼻化[õ]和非鼻化[o]不会区分词义，它们被英语母语者的大脑自动归为'同一个音'。这位英语母语者花半年才听出差异，是因为她的听觉皮层需要建立一个新的音位范畴边界——一个她在婴儿期之后从未需要建立的感知区分。这不是'耳朵不好'，而是'音系系统需要重装'。成人L2学习者最难克服的就是母语音系系统对非母语音位对立的'过滤'效应。",
+      "explanation": "音位聋(phonological deafness)的经典案例——你的大脑在婴儿期已经修剪掉了所有不属于母语音位系统的听觉辨别能力。重建这些辨别能力需要大量的、刻意的、有意识的听力训练。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "回答'因为她听力不好'或'因为她不够努力'",
+          "error_type": "misanalysis",
+          "frequency": "Very High",
+          "corrective_feedback": "这不是个人能力问题，而是神经科学层面的事实——所有人类婴儿在约10-12个月大时开始丧失对非母语音位对立的感知能力(perceptual narrowing)。这不是成年后才'变差'的，而是婴儿期就'专业化'了的。成人L2学习者面对的挑战是在已经'专业化'了二十年的听觉皮层中强行建立新的感知类别。"
+        }
+      ]
+    }
+  ]
+}

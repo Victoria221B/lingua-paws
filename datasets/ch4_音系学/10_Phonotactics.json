@@ -1,0 +1,94 @@
+{
+  "concept_id": 10,
+  "name_en": "Phonotactics",
+  "name_zh": "音位配列",
+  "definition_en": "Phonotactics refers to the constraints on the permissible sequences and positions of phonemes in a particular language. It defines which sound combinations can form possible words (real or potential) and which are systematically impossible. These constraints operate unconsciously — native speakers know that [blɪk] could be an English word (it follows all phonotactic rules, though it happens not to exist yet — an 'accidental gap'), but [fsɪɡ] or [ŋɑt] could never be English words ('systematic gaps').",
+  "definition_zh": "音位配列是指特定语言中对音位允许的序列和位置的约束。它定义了哪些音位组合可以形成可能的词（已存在或潜在的），哪些是系统性不可能的。这些约束在无意识层面运作——母语者本能地知道[blɪk]可以是英语词（遵循所有音位配列规则，只是恰好不存在——'偶然空缺'），但[fsɪɡ]或[ŋɑt]永远不可能是英语词（'系统性空缺'）。",
+  "mnemonic": "Phonotactics → Phone(音) + tactics(战术/策略) = 音位在词中的'布阵策略'。每个语言都有自己的一套'站位规则'——英语不允许[ŋ]站词首位置（sing里面那个鼻音永远不能当英语词的开头），不允许[fs]站词首（f和s不能并排当音节开头）。你的大脑在你两岁的时候就已经内化了英语所有的音位配列规则——从没有人教过你，但你就是知道[fsɪɡ]'听起来不像英语'。",
+  "story": "斯拉夫语言允许的辅音丛会让英语母语者窒息——捷克语'čtvrtek'(星期四)的词首四个辅音[tʃtvr̩tɛk]中[r̩]甚至是一个成音节辅音（自己撑起一个音节）。反过来，捷克人也会觉得英语词尾'-ngs'（如songs[ɔŋz]）很难发，因为捷克语音位配列不允许[ŋ]+[z]这种词尾辅音丛。不同语言有不同的音位配列规则，而你从小内化了你母语的规则——这就是为什么外语中某些词你'本能地觉得难发'。",
+  "application_scenario": "随机词生成器——游戏引擎利用英语音位配列规则（合法的onset/coda辅音丛、合法的音位序列）来生成'听起来像英语但实际不存在的假词'（如[blɪk], [dræf], [plɔɪt]），用作发音练习和词汇猜测游戏的素材。这确保了生成的假词在发音上是合法的英语音节组合。",
+  "analogies": [
+    {
+      "text": "Phonotactics像每个国家有不同的车牌号格式——'京A·88888'一看就是北京车牌，'粤B·66666'是深圳牌。你的大脑看到[fsɪɡ]立刻判断'这不是英语牌'——不需要查字典，不需要问老师，你的音系系统在两岁时就装好了这个'车牌识别模块'。",
+      "type": "daily_life"
+    },
+    {
+      "text": "音位配列约束像正则表达式(Regex)——每种语言定义了一套合法的音节模式正则。英语的onset模式可以简化为：(C(C(C)))V...，但带有复杂的子约束（如CCC onset必须是/s/+清塞音+滑音/流音）。[fsɪɡ]不匹配这个正则→非法英语音节。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "[blɪk] — possible English word (accidental gap)",
+      "meaning_zh": "可能的英语词但恰好不存在——遵循英语所有音位配列规则（合法的onset /bl-/ + 合法韵核和韵尾），只是人类还没有给这个概念分配过这个声音组合。",
+      "part_of_speech": "假词/偶然空缺",
+      "morpheme_breakdown": "[blɪk] = /bl-/合法英语节首 + /ɪ/合法元音 + /k/合法韵尾",
+      "contemporary_sentence": "'Blick' sounds perfectly English — it follows all phonotactic rules. It just hasn't been assigned a meaning yet. Give it a year, some startup might name their app 'Blick.'",
+      "sentence_source": "语言学幽默",
+      "is_youth_interest": 1,
+      "interest_topic": "创业/命名",
+      "youth_explanation": "Blick——听起来就像个创业公司的名字对吧？原因很简单：它没有违反任何英语发音规则。硅谷的人每年创造出几十个像Blick这样的'假词'来做品牌名——他们不需要发明新发音规则，只需要在英语音位配列的'合法空间'中找一个还没被占用的坐标。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "*[fsɪɡ] — impossible English word (systematic gap)",
+      "meaning_zh": "系统性不可能的英语词——/fs-/违反英语节首音位配列：英语不允许擦音+擦音的节首辅音丛。",
+      "part_of_speech": "非法音位序列",
+      "morpheme_breakdown": "/fs-/违反英语onset的Sonority Sequencing Principle（响度排序原则——节首辅音向韵核方向响度递增，擦音+擦音不响度递增）",
+      "contemporary_sentence": "No English word starts with [fs-]. Your brain rejects it before you even attempt to pronounce it. This isn't learned — it's part of your unconscious phonological grammar, acquired by age two.",
+      "sentence_source": "音系学课堂",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "English accidental gaps: /blɪk/, /dræf/, /plɔɪt/ are all possible but unused",
+      "meaning_zh": "英语的'偶然空缺'——这些音节序列完全遵循英语所有音位配列规则，只是尚未被赋义。它们在理论上随时可以成为新词。",
+      "part_of_speech": "假词系列",
+      "morpheme_breakdown": "每个偶然空缺遵循英语合法onset+nucleus+coda模式。",
+      "contemporary_sentence": "Startups are constantly mining English's accidental gaps — 'Blick,' 'Draft,' 'Ploit' all sound perfectly English and are waiting for someone to turn them into brand names.",
+      "sentence_source": "创业命名",
+      "is_youth_interest": 1,
+      "interest_topic": "创业/品牌",
+      "youth_explanation": "硅谷每年都从英语的'偶然空缺'里挖名字——听起来像英语但截至今天还是空白的音节组合随时可以被注册成下一个独角兽公司的商标。创业公司不是在'发明新词'，而是在英语音位配列的'待售空地'上捡漏。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which of the following nonsense words obeys English phonotactic rules and COULD plausibly become a new English word?\n\nOptions:\n  A. /fsɪɡ/\n  B. /ŋɑt/\n  C. /blɪk/ ✓\n  D. /mbɛk/",
+      "correct_answer": "C — /blɪk/ follows English onset rules (stop + liquid /bl-/ is allowed, cf. 'black', 'blink', 'bliss'). /fsɪɡ/ (fricative+fricative onset forbidden), /ŋɑt/ (/ŋ/ never in onset), /mbɛk/ (/mb-/ onset forbidden in English).",
+      "explanation": "英语节首配列规则：允许塞音+流音(/bl-/, /br-/, /dr-/, /gl-/等)，禁止擦音+擦音(*/fs-/)、禁止鼻音+塞音(*[mb-/])、禁止/ŋ/出现于节首。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "B「/ŋɑt/」",
+          "error_type": "overgeneralization",
+          "frequency": "Very High",
+          "corrective_feedback": "很多语言允许软腭鼻音在节首位置（如粤语'我'/ŋɔː/、斯瓦希里语ngoma）。但英语音位配列严格禁止/ŋ/出现在节首。你的L1可能允许/ŋ-/节首——如果你觉得/ŋɑt/听起来'正常'，可能是因为你的母语音位配列没有这个约束。"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "An 'accidental gap' in English phonotactics is:\n\nOptions:\n  A. A gap in your teeth that affects pronunciation\n  B. A sound sequence that violates English phonotactic rules\n  C. A legally-formed sound sequence that happens not to be a word yet ✓\n  D. A rule that accidentally got deleted from English grammar",
+      "correct_answer": "C — A sequence of sounds that follows all phonotactic rules but happens not to be assigned to any existing word. Like /blɪk/ — it sounds perfectly English, but isn't a word yet.",
+      "explanation": "偶然空缺=合法的音位配列空间尚未被占用。系统空缺=违反音位配列规则，永久非法。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "L1中文的英语学习者经常在英语辅音丛中间插入元音——如将'spring'发成[sepərɪŋ]。从音位配列的角度解释这种'错误'。",
+      "correct_answer": "这不是'错误'而是L1音位配列规则的负迁移。中文的音位配列不允许辅音丛——每个辅音必须搭配一个元音形成CV音节。所以当中国学习者遇到英语的辅音丛/str-/,/spl-/,/spr-/时，他们的L1音系系统自动应用了中文的音位配列约束：在辅音之间插入元音使其符合CV模板。这是音位配列迁移的完美例证——学习者不是在'错误地发这些音'，而是在'用中文的音节模板处理英语的音位序列'。",
+      "explanation": "核心：L1音位配列规则对L2语音产出的深层影响——学习者不是发音器官做不到，而是音系系统自动应用了L1的合法序列约束。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

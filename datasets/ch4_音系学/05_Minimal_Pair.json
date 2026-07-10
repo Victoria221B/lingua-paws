@@ -1,0 +1,94 @@
+{
+  "concept_id": 5,
+  "name_en": "Minimal Pair",
+  "name_zh": "最小对立对",
+  "definition_en": "A minimal pair consists of two words that are identical in form except for a single phoneme contrast in the same position. Minimal pairs are the operational test for phoneme status: if two sounds can occur in the same environment and substituting one for the other changes the meaning of a word, they are separate phonemes. E.g., pat/bat proves /p/≠/b/; fan/van proves /f/≠/v/; site/side proves /t/≠/d/.",
+  "definition_zh": "最小对立对是除同一位置上一个音位对立外、形式完全相同的两个词。最小对立对是检验音位身份的'操作测试'：如果两个音能在同一环境中出现且替换会改变词义，它们就是不同的音位。如pat/bat证明/p/≠/b/；fan/van证明/f/≠/v/；site/side证明/t/≠/d/。没有最小对立对的支撑，我们无法证明任何两个音是不同的音位。",
+  "mnemonic": "Minimal → 差异'最小'（仅一个音）→ Pair → 成对比较。两个词像'找不同'游戏——fat和vat两张'语音照片'只有一处不同（清浊），但就因为这一处，你从'胖'变成了'大桶'。这就是最小对立对的威力：用最少的差异证明最大的结论——这两个音是不同的音位。",
+  "story": "语音学课上的经典实验——范畴感知(categorical perception)：用软件合成一段从/pɑt/逐步过渡到/bɑt/的连续VOT(发声起始时间)渐变序列，让受试者判断每个刺激是什么词。结果非常惊人：受试者不是渐变地感知声音变化，而是在某个精确的临界VOT值（约+20ms）上突然从'听到pat'切换到'听到bat'。物理上的连续变化被大脑强制切割成两个离散音位类别——这就是为什么最小对立对在你的听觉中如此'干净利落'：你的大脑已经预先把声音的物理连续体切成了离散的音位箱。",
+  "application_scenario": "最小对立对训练是二语发音教学最核心的方法之一——AI系统自动为学习者的L1中不存在的音位对立生成最小词对列表。比如为日语母语者自动生成/l/↔/r/最小对立对(lip/rip, lead/read, light/right, collect/correct)，并配以音频播放和视觉舌位对比动画。",
+  "analogies": [
+    {
+      "text": "最小对立对像'找不同'游戏——两张几乎一模一样的照片，只有一处不同。fat和vat两张'语音照片'百分之九十五完全一样——只有词首那个辅音的清浊不同。但就是这个差异，足以证明/f/和/v/是英语中的两个不同音位。",
+      "type": "daily_life"
+    },
+    {
+      "text": "密码锁上只差一个数字——0001和0002是两个完全不同的密码，尽管它们只差了一个bit。Pat和bat也是同样的逻辑——词首的两个辅音/p/和/b/'只差了一个bit'（声带振动），但解锁出来的词义截然不同。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "pat /pæt/ ↔ bat /bæt/",
+      "meaning_zh": "轻拍↔蝙蝠/球棒——/p/和/b/仅以清浊(声带振动)区分的最小对立对。证明/p/≠/b/。",
+      "part_of_speech": "名词/动词对",
+      "morpheme_breakdown": "p/b(仅[voice]特征差异) + æt(完全共享)",
+      "contemporary_sentence": "The difference between 'pat' and 'bat' is literally whether your vocal folds start vibrating 10 milliseconds earlier. Ten milliseconds — that is the entire phonological distance between a caress and a weapon.",
+      "sentence_source": "语音学课堂经典",
+      "is_youth_interest": 1,
+      "interest_topic": "语言冷知识",
+      "youth_explanation": "一个轻拍(pat)和一个棒球棍(bat)之间的区别只有10毫秒——你的声带早振动10毫秒就是bat，晚振动10毫秒就是pat。这大概是世界上最微小的意义差异之一。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "ship /ʃɪp/ ↔ sheep /ʃiːp/",
+      "meaning_zh": "船↔羊——/ɪ/(松高前元音)和/iː/(紧高前元音)的最小对立对。证明/ɪ/≠/iː/。英语学习者最尴尬的发音错误来源之一。",
+      "part_of_speech": "名词对",
+      "morpheme_breakdown": "ʃ + ɪp/iːp",
+      "contemporary_sentence": "Saying 'I like ships' when you mean 'I like sheep' is an ESL rite of passage. You either love boats or you love animals — the choice is literally in the tenseness of your tongue.",
+      "sentence_source": "ESL课堂幽默",
+      "is_youth_interest": 1,
+      "interest_topic": "发音笑话",
+      "youth_explanation": "你在英语课上想说'我喜欢羊'结果被全班听成'我喜欢船'——/ɪ/(松)和/iː/(紧)的区别决定了你是动物爱好者还是航海迷。每一个英语学习者都经历过这个尴尬时刻。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "latter /ˈlætɚ/ ↔ ladder /ˈlædɚ/ (in non-flapping dialects)",
+      "meaning_zh": "后者↔梯子——/t/和/d/在[_æɚ]环境中形成最小对立对。在美式英语中这两词因闪音化而变成同音词（latter=ladder），但在英式RP中保持对立。",
+      "part_of_speech": "名词对",
+      "morpheme_breakdown": "latt+ladder。RP中latter的/t/不闪音化→与ladder保持最小对立。",
+      "contemporary_sentence": "In British English, 'latter' and 'ladder' are a minimal pair proving /t/≠/d/. In American English, both are [læɾɚ] — the flap neutralizes the contrast, making them homophones.",
+      "sentence_source": "方言差异",
+      "is_youth_interest": 1,
+      "interest_topic": "方言/口音",
+      "youth_explanation": "英式英语里latter(后者)和ladder(梯子)是两个完全不同的词——因为/t/和/d/没有混掉。但在美式英语里两者都念成了'ladder'——闪音化把/t/和/d/在两个元音之间的对立给中和了。这证明了一个深刻的音系学道理：音位对立不是绝对的——不同方言可以有不同的中立化规则。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which of the following is a TRUE minimal pair in English?\n\nOptions:\n  A. pat /pæt/ — bat /bæt/ ✓\n  B. cats /kæts/ — dogs /dɔɡz/\n  C. run /rʌn/ — ran /ræn/\n  D. happy /hæpi/ — happier /hæpiɚ/",
+      "correct_answer": "A — pat /pæt/ and bat /bæt/ differ only in the initial consonant (/p/ vs /b/) in the same position, with all other segments identical.",
+      "explanation": "pat/bat仅在词首辅音有差异。cats/dogs差异在两个位置（元音+复数词尾）。run/ran是同一动词的现在/过去式，元音差异但辅音全同。happy/happier增加了一个音节（-er），不是替换而是添加。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "B「cats — dogs」",
+          "error_type": "misanalysis",
+          "frequency": "High",
+          "corrective_feedback": "cats和dogs在两个音段上有差异——元音(/æ/ vs /ɔ/)和复数结尾(/s/ vs /z/)。这不是最小对立对。最小对立对要求仅有一个音位的差异。"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "An English teacher claims that 'Butter' and 'Budder' are a minimal pair in American English because they sound different. Is this correct?\n\nOptions:\n  A. Yes — /t/ and /d/ contrast between vowels in all English varieties\n  B. No — flapping neutralizes the contrast, making them homophones ✓\n  C. Yes — 'butter' always has [t] and 'budder' always has [d]\n  D. No — because 'budder' is not a real English word",
+      "correct_answer": "No — in American English, both are pronounced [bʌɾɚ] (flapping neutralizes /t/ and /d/ between vowels), making them homophones, not a minimal pair. In RP British English, 'butter'[bʌtə] and a hypothetical 'budder'[bʌdə] could be a minimal pair.",
+      "explanation": "美式英语中闪音化(flapping)规则将两个元音间的/t/和/d/都变成[ɾ]——latter=ladder, writer=rider。在这个环境中/t/和/d/的音位对立被中和了。没有对立=没有最小对立对。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "A minimal pair consists of two words that are ____ in form except for a ____ phoneme contrast in the ____ position. This serves as the ____ test for phoneme status.",
+      "correct_answer": "identical(完全相同); single(单个); same(同一); operational(操作)",
+      "explanation": "最小对立对的四个要素：(1)形式完全相同(2)仅一处差异(3)差异在同一位置(4)替换改变词义。这个'操作测试'是判定音位身份的唯一实证标准——没有最小对立对就没有音位对立的证明。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

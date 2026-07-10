@@ -1,0 +1,56 @@
+{
+  "concept_id": 4,
+  "name_en": "Place of Articulation",
+  "name_zh": "发音部位",
+  "definition_en": "Place of articulation refers to the location in the vocal tract where a consonant sound is produced — specifically, the point where the active articulator (typically part of the tongue or lower lip) makes contact with or approaches the passive articulator (a fixed point on the upper surface of the vocal tract). English uses seven major places, from front to back: bilabial (both lips), labiodental (upper teeth + lower lip), dental (tongue tip + upper teeth), alveolar (tongue tip + alveolar ridge), palatal (tongue body + hard palate), velar (tongue back + velum/soft palate), and glottal (vocal folds themselves).",
+  "definition_zh": "发音部位指辅音在声道中产生的位置——具体是主动发音器官（通常是舌头的一部分或下唇）接触或靠近被动发音器官（声道上表面的某固定点）的点。英语使用从前往后七个主要部位：双唇音（两唇）、唇齿音（上齿+下唇）、齿音（舌尖+上齿）、齿龈音（舌尖+齿龈隆起）、硬腭音（舌面+硬腭）、软腭音（舌后部+软腭/小舌）、声门音（声带本身）。",
+  "mnemonic": "从嘴唇往后摸你的口腔天花板：双唇（闭嘴巴）→ 上齿（舌尖碰门牙）→ 齿龈（舌尖往后缩碰到那条粗糙的「山脊」）→ 硬腭（继续往后摸到的光滑坚硬穹顶）→ 软腭（突然变软、一按会动的区域）→ 再往下就是声带了。英语辅音的七个站台，从前往后依次是：Bilabial → Labiodental → Dental → Alveolar → Palatal → Velar → Glottal。口诀：「宾—来—灯—塔—拍—完—歌」(B-L-D-A-P-V-G)。",
+  "story": "人类语言的发音部位不是随机分布的。为什么齿龈音（alveolar）在所有语言中频率最高？因为舌尖是人类口腔中最灵活的发音器官——它可以做出精细到毫米级别的独立动作，而这种精细运动控制与人类使用工具的进化密切相关。这是语言学、解剖学和人类进化三者的交叉点。古人类学家甚至可以通过分析化石化的上颚骨和颅底来推断已经灭绝的古人类物种（如尼安德特人）的发音部位配置——推测他们可能发出什么样的语音。",
+  "application_scenario": "语音识别中，「发音部位」特征帮助系统区分在声学上容易混淆的辅音——比如机器需要知道/f/是唇齿音而/θ/是齿音，才能正确区分 'fin' 和 'thin'。在二语教学中，AI需要精确指出学习者发音时发音部位的错误——比如中文母语者用齿龈[s]替代齿音[θ]，系统需要反馈：「你的舌尖需要再往前伸，碰到上排门牙」。",
+  "analogies": [
+    {
+      "text": "发音部位像地铁线路图上的站台——从嘴唇的「双唇站」一路坐到最深处的「声门站」，中间经过唇齿、齿、齿龈、硬腭、软腭。英语辅音就像乘客，每个辅音都要在其中一个站台上下车。有些站台乘客多（齿龈站[t, d, s, z, n, l, r]七个乘客），有些站台只有一两个（唇齿站只有[f]和[v]）。",
+      "type": "daily_life"
+    },
+    {
+      "text": "发音部位体系像化学元素周期表——不是随机排列，而是按照解剖结构的内在逻辑从前到后排列。同一列（同一部位）的元素（辅音）共享核心属性（发音位置），但在行（发音方法）上有所变化。Bilabial列的「元素」包括[p][b][m][w]——它们都共用同一个「原子核」：双唇。",
+      "type": "cross_discipline"
+    },
+    {
+      "text": "电影《窈窕淑女》(My Fair Lady)中希金斯教授训练伊丽莎说 'The rain in Spain stays mainly in the plain'——这句话就是在训练发音部位。Spain中的/p/在/s/后失去送气，mainly中的/eɪ/需要舌面精确滑向硬腭位置。老派RP口音与考克尼口音的差异，很大程度上就在于同一音位在不同发音部位上的变体习惯。",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "bilabial → labiodental → dental → alveolar → palatal → velar → glottal",
+      "meaning_zh": "英语七发音部位序列（从唇到喉），是描述任何英语辅音的位置坐标轴。",
+      "part_of_speech": "术语序列",
+      "morpheme_breakdown": "每个术语 = 解剖位置的拉丁语/希腊语词根 + -al词缀",
+      "contemporary_sentence": "用舌尖沿着上颚从前往后滑——先碰到牙齿背面（dental），再碰到粗糙的棱（alveolar），再往上是光滑穹顶（palatal），最后是软的那块（velar）。你刚用手指走完了人类发音部位的前四站。",
+      "sentence_source": "语音学课堂",
+      "is_youth_interest": 1,
+      "interest_topic": "身体实验",
+      "youth_explanation": "用你的舌尖当探测器来扫描自己的口腔天花板——这是免费的语音学实验室。你能感受到齿龈的粗糙纹理吗？那是你每天无数次把舌尖精准定位到的位置，你却从没注意过它的触感。",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "matching",
+      "question_text": "将以下英语辅音和其对应的发音部位连线匹配：/p/ /f/ /θ/ /t/ /ʃ/ /k/ /h/",
+      "correct_answer": "/p/ = bilabial; /f/ = labiodental; /θ/ = dental; /t/ = alveolar; /ʃ/ = palatal; /k/ = velar; /h/ = glottal",
+      "explanation": "这七个音分别来自英语七个不同的发音部位，每个部位一个代表——正好覆盖了从唇到喉的全线。如果你能把这七个音和它们的位置一一对应，你就掌握了英语发音部位的基本地图。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "将/ʃ/匹配到alveolar",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "/ʃ/（sh音）是硬腭音(palatal)，不是齿龈音。发/ʃ/时舌面抬起靠近硬腭——比齿龈更往后。齿龈擦音是/s/和/z/。你可以通过发音时舌头的位置来判断：发/s/时舌尖靠近齿龈，发/ʃ/时舌面抬起靠近硬腭——舌头后退了整整一个「站台」。"
+        }
+      ]
+    }
+  ]
+}

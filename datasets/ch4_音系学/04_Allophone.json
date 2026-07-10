@@ -1,0 +1,101 @@
+{
+  "concept_id": 4,
+  "name_en": "Allophone",
+  "name_zh": "音位变体",
+  "definition_en": "An allophone is one of a set of non-contrastive realizations of the same phoneme. Allophones are predictable variants that occur in specific phonetic environments — they are in complementary distribution. Substituting one allophone for another does not change word meaning but may make the pronunciation sound unnatural or accented. For example, English /t/ has allophones including aspirated [tʰ] (word-initial), flap [ɾ] (between vowels in AmE), unreleased [t̚] (word-final), and glottal stop [ʔ] (in some dialects).",
+  "definition_zh": "音位变体是同一音位的一组非辨义实现之一。音位变体是在特定语音环境中可预测出现的变体——它们处于互补分布。替换一个音位变体不改变词义，但可能让发音听起来不自然或带口音。例如，英语/t/的音位变体包括：送气[tʰ]（词首）、闪音[ɾ]（美语元音间）、无闻除阻[t̚]（词尾）和声门塞音[ʔ]（某些方言）。所有这些变体都是'同一个音'——英语母语者听到它们都会识别为/t/。",
+  "mnemonic": "Allophone → 'All'(所有) + 'phone'(声音) = 同一个音位的所有不同'分身'。像同一个人穿不同衣服——在正式场合穿西装（词首[tʰ]），在休闲场合穿T恤（词中闪音[ɾ]），在运动场穿运动服（词尾[t̚]）。本质还是那个人（同一个/t/音位），但不同场合有不同的look（不同的音位变体）。关键点：换衣服不改变你是谁（换allophone不改变词义）。",
+  "story": "日语中/h/有三个音位变体：在/a, e, o/前发[h]（如'hana'花），在/i/前发[ç]（硬腭擦音，如'hito'人），在/u/前发[ɸ]（双唇擦音，如'fune'船，虽然拼写为f但实际是[ɸ]）。这三个声音在物理上完全不同，但日语母语者一辈子都不会意识到它们不一样——因为在日语音系系统中它们都是/h/的音位变体，不区分词义。直到一个语言学家告诉他们，他们才惊讶地发现自己一直在发三个不同的辅音。",
+  "application_scenario": "AI发音评测中的容错设计——学习者把/t/发成送气的[tʰ]还是闪音的[ɾ]还是声门塞音的[ʔ]，不应该扣分（只要不串到其他音位如/d/），因为这些都属于英语/t/的合法allophone范围。系统需要同时知道'标准发音是什么'和'合法的变体范围是什么'——这就是音位变体知识在AI评分中的核心应用。",
+  "analogies": [
+    {
+      "text": "音位变体像同一个演员在不同剧中扮演的角色——同一个人(同一个音位/t/)，在动作片里是硬汉(词首[tʰ]——送气有力)，在文艺片里是忧郁青年(闪音[ɾ]——快速轻柔)，在惊悚片里是神秘人(词尾[t̚]——戛然而止)。观众看到的角色各不相同，但演员表上都写着同一个名字。",
+      "type": "pop_culture"
+    },
+    {
+      "text": "音位变体像编程中的函数重载(overloading)——同一个函数名/t/(音位)在不同的调用上下文(语音环境)中被绑定到不同的实现(音位变体)。在'词首'这个上下文中，/t/→[tʰ]；在'元音间'上下文中，/t/→[ɾ]。编译器(母语者的大脑)根据上下文自动选择正确的实现，程序员(说话者)无需手动指定。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "[tʰ] in 'top', [ɾ] in 'butter', [t̚] in 'cat', [t̪] in 'eighth', [ʔ] in 'buʔon'",
+      "meaning_zh": "/t/音位的五个主要英语音位变体——展示了同一个抽象音位在不同语音环境中的五种物理面貌。",
+      "part_of_speech": "辅音变体系列",
+      "morpheme_breakdown": "所有变体均源于 /t/ ← 仅在不同语音环境中表现不同",
+      "contemporary_sentence": "English /t/ has five major allophones: [tʰ] (aspirated, word-initial), [ɾ] (flap, between vowels in AmE), [t̚] (unreleased, word-final), [t̪] (dentalized, before /θ/), and [ʔ] (glottalized, in some British dialects).",
+      "sentence_source": "语音学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "butter: [ˈbʌtə] (RP英式) vs [ˈbʌɾɚ] (美式) vs [ˈbʌʔə] (伦敦)",
+      "meaning_zh": "同一个词'butter'中/t/的三种方言变体——英式保留[t]，美式闪音化为[ɾ]，伦敦考克尼声门化为[ʔ]。三个不同的phone，同一个目标/t/音位。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "butter = butt + er。词中/t/在不同方言中实现为不同allophone。",
+      "contemporary_sentence": "Whether you say [bʌtə], [bʌɾɚ], or [bʌʔə], everyone still passes you the butter. That's allophony — different sounds, same word, no confusion.",
+      "sentence_source": "方言观察",
+      "is_youth_interest": 1,
+      "interest_topic": "口音/方言",
+      "youth_explanation": "从butter中间的那个辅音，你能瞬间判断说话人来自纽约（[bʌɾɚ]——舌尖快速弹一下齿龈像弹吉他）、伦敦（[bʌʔə]——直接在喉咙里憋一下气）还是牛津（[bʌtə]——乖乖把舌尖顶到齿龈发一个完整的[t]）。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Japanese /h/: [h] before /a,e,o/, [ç] before /i/, [ɸ] before /u/",
+      "meaning_zh": "日语/h/的三个音位变体——在不同元音前表现为三个物理上完全不同的辅音。日语母语者完全不自知。",
+      "part_of_speech": "辅音变体系列",
+      "morpheme_breakdown": "/h/音位→[h](在/a,e,o/前)/[ç](在/i/前)/[ɸ](在/u/前)。三个allophone,同一phoneme。",
+      "contemporary_sentence": "A Japanese speaker says 'hito'(person) with [ç] and 'fune'(ship) with [ɸ] — but insists both start with the 'same' consonant. They're right phonologically, wrong phonetically.",
+      "sentence_source": "跨语言观察",
+      "is_youth_interest": 1,
+      "interest_topic": "日语/动漫",
+      "youth_explanation": "看动漫时注意——日语中'人(hito)'的h和'船(fune)'的f听起来完全不同对吧？但日本人坚持说这是'同一个音'！他们是对的——在音系学上，[ç]和[ɸ]都是日语/h/音位的allophone。你用耳朵听到了物理差异，日本人用音系系统把差异'忽略'了。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "English /t/ has several allophones: [tʰ] in 'top', [ɾ] in 'butter', [t̚] in 'cat'. Which statement is TRUE?\n\nOptions:\n  A. Replacing [tʰ] with [ɾ] changes word meaning\n  B. English speakers consciously choose which allophone to use\n  C. Allophones are non-contrastive — substituting them does not change meaning ✓\n  D. Each allophone belongs to a different phoneme",
+      "correct_answer": "C — Allophones are non-contrastive: substituting one allophone for another does not change word meaning, though it may sound unnatural or accented.",
+      "explanation": "[tʰ]、[ɾ]和[t̚]都是/t/的音位变体——它们不构成意义对立。把'stop'中的[t]发成送气的[tʰ]不会产生一个新词，只会让你的发音听起来'不对'（像外国人）。这正是音位变体的定义特性：非对比性(non-contrastive)。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "B「English speakers consciously choose which allophone to use」",
+          "error_type": "misanalysis",
+          "frequency": "High",
+          "corrective_feedback": "母语者对音位变体的选择是完全无意识的——他们不会'决定'在词首发[tʰ]而在/s/后发[t]。这是由音系规则自动执行的。就像你走路时不需要有意识地决定哪只脚先迈——你的运动皮层自动处理了步态协调。音位变体的选择也是类似的自动化过程。"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which of the following is an example of allophonic variation in English?\n\nOptions:\n  A. The /f/ in 'fan' vs the /v/ in 'van' (different meanings)\n  B. The /p/ in 'pin' [pʰ] vs the /p/ in 'spin' [p] (same meaning) ✓\n  C. The /l/ in English 'lip' vs the /r/ in Japanese 'ramen'\n  D. The 'c' in 'cat' vs the 'c' in 'city' (same letter different sounds)",
+      "correct_answer": "B — The /p/ in 'pin' is aspirated [pʰ] while the /p/ in 'spin' is unaspirated [p]. Both are allophones of the phoneme /p/.",
+      "explanation": "送气[pʰ]和不送气[p]都是/p/的allophone——替换不改变词义（把spin发成[spʰɪn]只是口音不标准不是另一个词）。A选项描述的是不同音位（替换改变词义）。C选项描述的是跨语言音位差异。D选项是拼写差异不是音系差异。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "D「The 'c' in 'cat' vs the 'c' in 'city'」",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "你描述的是拼写层面的差异——同一个字母'c'在不同的拼写规则下代表不同的音位（/k/和/s/）。这不是音位变体——因为/k/和/s/是英语中的不同音位（cat≠sat）。音位变体必须是同一音位在特定语音环境中的不同表现。"
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "有人主张'英语中送气和不送气清塞音是不同音位，因为印度英语中它们区分词义'。请评价这个论证是否正确。",
+      "correct_answer": "这个论证错误地将印度英语的音系系统等同于标准英语的音系系统。在印地语/印度英语中，送气确实是音位特征——送气和不送气的清塞音可以区分词义（如/pal/和/pʰal/在印地语中是不同词）。但在标准英语（RP/GA）中，送气是音位变体层面的特征——[pʰ]和[p]处于互补分布，不存在以送气区分的最小对立对。音位身份是按特定语言变体的音系系统来判断的——不能说因为Hindi区分送气，所以英语也区分送气。不同的语言变体有不同的音位库存。",
+      "explanation": "关键概念：音位身份是语言特定的(language-specific)，不是跨语言普适的。同一个语音特征在一种语言中可能是音位(phonemic)，在另一种语言中可能是音位变体(allophonic)。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

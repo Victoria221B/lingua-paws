@@ -1,0 +1,120 @@
+{
+  "concept_id": 2,
+  "name_en": "Borrowing",
+  "name_zh": "借词 / 外来词",
+  "definition_en": "The process of taking words from other languages and incorporating them into the native language. Borrowing is one of the most common sources of new words in English.",
+  "definition_zh": "从其他语言中借用词汇并将其融入母语的过程。借词是英语中新词最常见的来源之一。",
+  "mnemonic": "Just as you borrow a book from a library and keep it, languages borrow words from other languages and keep them permanently - linguistic borrowing never returns the words!",
+  "story": "English has been called 'the vacuum cleaner of languages.' After 1066, English borrowed French words for law, government, and food. The Renaissance brought Latin and Greek borrowings. Modern English has borrowed 'sushi' from Japanese, 'piano' from Italian, 'yoga' from Sanskrit.",
+  "application_scenario": "When Chinese speakers use '咖啡' from 'coffee' or English speakers use 'feng shui' from Chinese, borrowing is at work. English borrowed 'emoji' from Japanese.",
+  "analogies": [
+    {
+      "text": "Italian pasta, Japanese sushi, and Mexican tacos are now common worldwide. English eagerly adopts 'dishes' from everywhere: 'piano' from Italy, 'sushi' from Japan. The borrowed word, like an adopted recipe, may be modified to suit local tastes.",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Piano",
+      "meaning_zh": "钢琴",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "Piano (borrowed from Italian 'pianoforte' = soft-loud)",
+      "contemporary_sentence": "She has been learning to play the piano since she was six.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Piano is clipped from Italian 'pianoforte,' named because the instrument could play both soft and loud notes, distinguishing it from the harpsichord.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Sushi",
+      "meaning_zh": "寿司",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "Sushi (borrowed from Japanese 寿司)",
+      "contemporary_sentence": "Let us grab some sushi for lunch.",
+      "sentence_source": "Authentic modern English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Sushi entered English in the late 20th century as Japanese cuisine became globally popular. It retained its original form and meaning remarkably well.",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Emoji",
+      "meaning_zh": "表情符号",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "Emoji (borrowed from Japanese 絵文字: 絵 e = picture + 文字 moji = character)",
+      "contemporary_sentence": "She ended every text message with a heart emoji.",
+      "sentence_source": "Authentic modern English (tech/daily life)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Borrowed from Japanese around 2010. The similarity to English 'emotion' is coincidental - the Japanese word literally means 'picture character.'",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "classification",
+      "question_text": "Which of the following pairs contains an example of calque? How would you describe the other(s)?\n(a) footooboru (Japanese) – football (English)\n(b) tréning (Hungarian) – training (English)\n(c) luna de miel (Spanish 'moon of honey') – honeymoon (English)\n(d) jardin d'enfants (French 'garden of children') – Kindergarten (German 'children garden')",
+      "correct_answer": "(c) and (d) are examples of calques. (a) and (b) are borrowings.",
+      "explanation": "A calque (loan-translation) is a type of borrowing in which each element of a word is translated into the borrowing language. In (c), Spanish 'luna' = moon, 'miel' = honey → 'honeymoon' translated element-by-element. In (d), French 'jardin' = garden, 'enfants' = children, literally translating German 'Kindergarten' (children + garden). In (a) and (b), the words are directly borrowed with phonetic adaptation, not translated element-by-element.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    },
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "Identify the different word-formation processes involved in each underlined word:\n(a) Don't you ever worry that you might get AIDS?\n(b) Do you have a xerox machine?\n(c) That's really fandamtastic!\n(d) Shiel still parties every Saturday night.\n(e) These new skateboards from Zee Designs are kickass.\n(f) When I'm ill, I want to see a doc, not a vet.\n(g) The house next door was burgled when I was babysitting the Smiths' children.\n(h) I like this old sofa – it's nice and comfy.",
+      "correct_answer": "(a) AIDS: acronym (Acquired Immune Deficiency Syndrome)\n(b) xerox: eponym (from the brand name Xerox, coined from Greek 'xeros' meaning dry)\n(c) fandamtastic: blending (fantastic + fabulous/damn)\n(d) parties: conversion (noun 'party' → verb)\n(e) skateboards: compounding (skate + board); kickass: compounding (kick + ass) and conversion (verb phrase → adjective)\n(f) doc: clipping (doctor); vet: clipping (veterinarian)\n(g) burgled: backformation (from burglar); babysitting: compounding (baby + sitting)\n(h) sofa: borrowing (from Arabic suffa); comfy: hypocorism (clipping of comfortable + -y suffix)",
+      "explanation": "This comprehensive question tests 8+ word-formation processes: acronym, eponym/coinage, blending, conversion, compounding, clipping, backformation, borrowing, and hypocorism. Key distinction: burgled ← burglar is backformation (longer word existed first), while parties ← party is conversion (same form, different POS). Skateboards = compound (two whole words), fandamtastic = blend (parts of words fused).",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    },
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "More than one process was involved in creating the underlined forms. Identify ALL processes in each case:\n(a) Are you still using that old car-phone?\n(b) Can you FedEx the books to me today?\n(c) Police have reported an increase in carjackings in recent months.\n(d) Welcome, everyone, to karaokenight at Cathy's Bar and Grill!\n(e) Jeeves, could you tell the maid to be sure to hoover the bedroom carpet?\n(f) Would you prefer a decaf?",
+      "correct_answer": "(a) car-phone: clipping (from telephone) + compounding\n(b) FedEx: blending (Federal + Express) + conversion (noun → verb)\n(c) carjackings: blending (car + hijack) + conversion (verb → noun)\n(d) karaokenight: borrowing (from Japanese 'karaoke') + compounding\n(e) hoover: eponym (from William Hoover) + conversion (noun → verb)\n(f) decaf: clipping (from decaffeinated coffee, which itself is a blend of decaffeinated + coffee)",
+      "explanation": "Many English words are formed through MULTIPLE processes applied in sequence. FedEx: first blending to create the company name, then conversion to use it as a verb. Carjackings: blend 'car' + 'hijack', then convert verb to noun, then add plural -s. Understanding layered word formation is essential for advanced morphological analysis. Note: the order of processes matters — each step creates the base for the next.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    },
+    {
+      "question_type": "classification",
+      "question_text": "Using etymological information, identify which of these words are borrowings and from which languages. Are any of them eponyms?\nassassin, clone, cockroach, denim, diesel, horde, kayak, kiosk, nickname, penguin, robot, shampoo, sherry, slogan, snoop, taboo, tea, tomato, umbrella, voodoo",
+      "correct_answer": "Borrowings:\nassassin: Arabic (hashishin)\nclone: Greek (klon)\ncockroach: Spanish (cucaracha)\ndenim: French (serge de Nîmes)\ndiesel: German (Rudolf Diesel)\nhorde: Turkish (ordu)\nkayak: Inuit (qayaq)\nkiosk: Turkish/Persian (köşk)\npenguin: Welsh (pen gwyn)\nrobot: Czech (robota)\nshampoo: Hindi (chāmpo)\nsherry: Spanish (Jerez)\nslogan: Scottish Gaelic (sluagh-ghairm)\nsnoop: Dutch (snoepen)\ntaboo: Tongan (tabu)\ntea: Min Chinese (t'e)\ntomato: Nahuatl (tomatl)\numbrella: Italian (ombrella)\nvoodoo: West African (vodun)\n\nNOT a borrowing: nickname (from Old English 'eke name')\n\nEponyms: denim (from the place Nîmes, France), diesel (from the person Rudolf Diesel), sherry (from the place Jerez, Spain)",
+      "explanation": "Borrowing is one of the most common sources of English vocabulary. This exercise demonstrates the incredible diversity of source languages — from Arabic to Nahuatl, from Czech to Tongan. Eponyms are words derived from people's names or place names. Note: 'nickname' developed within English from 'an eke name' (literally 'an also name') through reanalysis of the article boundary — NOT a borrowing.",
+      "points": 10,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    }
+  ]
+}

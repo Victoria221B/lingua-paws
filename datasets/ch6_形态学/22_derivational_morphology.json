@@ -1,0 +1,176 @@
+{
+  "concept_id": 22,
+  "name_en": "Derivational Morphology",
+  "name_zh": "派生形态学",
+  "definition_en": "The branch of morphology dealing with the creation of new lexemes through derivational affixes. Typically changes part of speech or core meaning. Not obligatory, less productive than inflection, and involves some semantic unpredictability.",
+  "definition_zh": "形态学中研究通过派生词缀创造新词位的分支。通常改变词性或核心含义。不是强制性的，生产力低于屈折变化，涉及一定语义不可预测性。",
+  "mnemonic": "Like remodeling a house - you change a room's function. 'Teach' (verb) becomes 'teacher' (noun) - a bedroom becomes a home office. Inflection is just redecorating the same room.",
+  "story": "Panini (~500 BCE) already distinguished primary (derivational) and secondary (inflectional) suffixes. The boundary is sometimes fuzzy: '-ing' in 'the running of the bulls' is derivational (creates a gerund), while in 'I am running' it is inflectional.",
+  "application_scenario": "Why 'possible' -> 'possibility' not *'possibleness.' The choice of derivational suffix is often lexically governed. Essential for teaching academic English nominal and adjectival forms.",
+  "analogies": [
+    {
+      "text": "Derivation is remodeling: you change a bedroom into a home office ('teach' V -> 'teacher' N) - a new kind of space. Inflection is redecorating: you add curtains ('-s' plural, '-ed' past) - same room, different presentation.",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Nationalization",
+      "meaning_zh": "国有化",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "nation (root) + -al (Adj) + -ize (V) + -ation (N)",
+      "contemporary_sentence": "The nationalization of the railway system was controversial.",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Four-step derivational chain: nation (N) -> national (Adj) -> nationalize (V) -> nationalization (N). Each step changes part of speech.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Ungoogleable",
+      "meaning_zh": "无法用谷歌搜索到的",
+      "part_of_speech": "Adjective",
+      "morpheme_breakdown": "un- (negative) + google (coined root, converted V) + -able (Adj)",
+      "contemporary_sentence": "Her name is so common that she is completely ungoogleable.",
+      "sentence_source": "Authentic modern English (internet)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Recursive derivation: coinage -> conversion -> derivation (-able) -> further derivation (un-). Shows morphological rules apply recursively.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Using Tagalog reference examples, create the correct verb forms for (1-10):\n\nRoot verbs: basag (break), bili (buy), hanap (look for), kain (eat)\nReference: sumulat (Write!), sumusulat (is writing), sinulat (was written), sinusulat (is being written)\n\n(1) Buy! (2) was bought (3) was broken (4) was looked for (5) is looking for (6) is eating (7) is breaking (8) is being broken (9) is being looked for (10) is being eaten",
+      "correct_answer": "(1) bibili (Buy!)\n(2) binili (was bought)\n(3) binasag (was broken)\n(4) hinanap (was looked for)\n(5) humahanap (is looking for)\n(6) kumakain (is eating)\n(7) bumabasag (is breaking)\n(8) binabasag (is being broken)\n(9) hinahanap (is being looked for)\n(10) kinakain (is being eaten)",
+      "explanation": "Tagalog uses a complex interplay of infixation, prefixation, and reduplication to mark grammatical relationships. Key patterns from the reference data:\n\n1. Partial reduplication of the first syllable marks the contemplated/future aspect (bibili 'will buy,' bumabasag 'is breaking').\n\n2. Infix -in- marks object focus for completed/past actions. Inserted after the first consonant: b-in-ili 'was bought,' b-in-asag 'was broken,' h-in-anap 'was looked for.'\n\n3. Infix -um- marks actor focus for progressive actions. Inserted after the first consonant: k-um-akain 'is eating,' h-um-ahanap 'is looking for,' b-um-abasag 'is breaking.'\n\n4. Object focus progressive combines reduplication with the -in- infix: b-in-abasag 'is being broken,' h-in-ahanap 'is being looked for,' k-in-akain 'is being eaten.'\n\nThis focus system has no direct English equivalent — it shows how languages can organize grammar around fundamentally different categories.",
+      "points": 10,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "In English, 'mice-infested' and 'rat-infested' are acceptable, but *'rats-infested' is not. Similarly: teethmarks/clawmarks (both OK), but *clawsmarks (not OK). What rule accounts for these patterns?",
+      "correct_answer": "Rule: All English nouns revert to their singular base form when used inside compound words.\n\n1. Irregular plurals (mouse→mice, foot→feet, louse→lice, person→people) retain their irregular stem in compounds because the singular root is already altered in the plural form.\n2. Regular plural nouns ending in -s must DROP the -s plural suffix before compounding. This explains why *clawsmarks, *fingers-cruncher, *roaches-infested, *dogs-mover are ungrammatical — they contain the regular plural -s inside a compound.",
+      "explanation": "This phenomenon reveals a deeper principle of English morphology: regular inflection (add -s) applies LATE, after compounding and derivation. Irregular forms (mice, feet, teeth) are stored as separate lexical entries, so they can appear inside compounds. But regular plurals are created by a rule that applies after compounding, so they cannot appear inside compounds. This is evidence for level-ordering in morphology: derivation and compounding occur at Level 1, regular inflection at Level 2. The same principle explains why 'harder' (hard + -er) is OK but 'happinesser' (happiness + -er) is not — derivational suffixes (-ness) occur before inflectional ones (-er).",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    },
+    {
+      "question_type": "morpheme_analysis",
+      "question_text": "Identify the prefixes and suffixes used in these words: misfortune, terrorism, carelessness, disagreement, ineffective, unfaithful, prepackaged, biodegradable, reincarnation, decentralization",
+      "correct_answer": "Prefixes: mis-, dis-, in-, re-, un-, pre-, bio-, de-\nSuffixes: -ism, -less, -ness, -ment, -ive, -ful, -ed, -able, -tion",
+      "explanation": "Prefixes attach at the beginning of a base (mis-fortune, dis-agreement, in-effective, re-incarnation, un-faithful, pre-packaged, bio-degradable, de-centralization). Suffixes attach at the end (terror-ism, care-less, care-less-ness has two suffixes, disagree-ment, effect-ive, faith-ful, packag-ed, biodegrad-able, reincarna-tion, decentraliza-tion). Note: carelessness = care + less + ness (root + suffix + suffix).",
+      "points": 4,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Indonesian circumfix exercise — Part 1: The following table shows Indonesian derived nouns formed from base words. Can you provide the missing forms?\n\nbesar (big) → kebesaran (bigness)\nindah (beautiful) → keindahan (beauty)\nsehat (healthy) → kesehatan (health)\nbebas (free) → kebebasan (freedom)\nbaik (kind) → kebaikan (kindness)\njujur (honest) → kejujuran (honesty)\n\n(1) What is the circumfix illustrated here?\n(2) For what type of word-formation process is this circumfix being used?\n(3) Given tersedia ('available'), sulit ('difficult'), sesuai ('suitable'), seimbang ('balanced'), how would you translate: availability, difficulty, suitability, balance?",
+      "correct_answer": "(1) The circumfix is ke-...-an\n(2) Derivational affixation (derivational morphology) — it creates abstract nouns from adjectives\n(3) availability = ketersediaan; difficulty = kesulitan; suitability = kesesuaian; balance = keseimbangan",
+      "explanation": "A circumfix is a combination of a prefix and a suffix that work together as a single morphological unit. Indonesian ke-...-an wraps around an adjective root to create an abstract noun meaning 'the quality of [adjective].' This is similar to English -ness (kindness, happiness) but uses two parts instead of one. Understanding circumfixes broadens students' awareness of morphological diversity beyond English's prefix/suffix system.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Indonesian circumfix exercise — Part 2: Consider these Indonesian words: ketidakjujuran ('dishonesty'), ketidaksenangan ('unhappiness'), ketidakadilan ('injustice'), ketidakpuasan ('dissatisfaction'). What do you think the corresponding Indonesian words would be for 'happy,' 'just/fair,' and 'satisfied'?",
+      "correct_answer": "happy → senang (base); happiness → kesenangan\njust/fair → adil (base); justice → keadilan\nsatisfied → puas (base); satisfaction → kepuasan\n\nThe negative abstract nouns are formed by adding ke-tidak-...-an pattern: ke-tidak-adil-an = 'injustice.'",
+      "explanation": "This demonstrates layered morphological complexity: Indonesian can stack the circumfix ke-...-an with the negative infix/prefix tidak- to create negative abstract nouns. This is analogous to English 'un-happi-ness' where multiple affixes combine. The structure is: ke- + tidak- + ROOT + -an = 'the quality of not being [ROOT].'",
+      "points": 4,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "When we derive new words with the suffix -able, there seems to be some type of constraint. The left column words are acceptable, but the other two columns are not current English words (*marks unacceptable). What is the rule for making new adjectives with -able?\n\nAcceptable: breakable, doable, downloadable, inflatable, movable, understandable, wearable\nUnacceptable 1 (*): *carable, *chairable, *diskable, *hairable, *housable, *pencilable, *quickable\nUnacceptable 2 (*): *dieable, *disappearable, *downable, *pinkable, *runable, *sleepable, *smilable",
+      "correct_answer": "Three constraints on -able suffixation:\n1. The base must be a TRANSITIVE VERB (takes a direct object). Nouns (*pencilable), adjectives (*quickable), and intransitive verbs (*dieable, *sleepable, *runable) cannot take -able.\n2. -able carries a PASSIVE meaning: 'can be [VERB]-ed' (breakable = 'can be broken').\n3. The suffix -able attaches only to verbal roots, never to nominal or adjectival roots.",
+      "explanation": "This exercise reveals the subtle grammatical knowledge that native speakers possess unconsciously. The constraint is syntactic: only transitive verbs can host -able because the resulting adjective has a passive interpretation ('can be X-ed'). Intransitive verbs like 'die,' 'sleep,' and 'run' (in its intransitive sense) cannot form *dieable, *sleepable, *runable. Nouns cannot form *pencilable because -able requires a verbal base. This demonstrates that morphological rules are not purely form-based — they are sensitive to syntactic categories and argument structure.",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "concept_id": 7,
+  "name_en": "Dental",
+  "name_zh": "齿音",
+  "definition_en": "A consonant produced with the tongue tip behind the upper front teeth or between the upper and lower teeth (interdental). English dental sounds are [θ] (voiceless, as in 'thin') and [ð] (voiced, as in 'this').",
+  "definition_zh": "由舌尖置于上齿后或上下齿之间（齿间音）发出的辅音。英语齿音包括[θ]（清齿擦音，如thin）和[ð]（浊齿擦音，如this）。[θ]和[ð]是英语最著名的「咬舌音」。",
+  "mnemonic": "Dental=牙医dentist——牙医叫你把舌尖放在牙齿之间检查牙齿。发[θ]时舌尖探出上下齿之间——就是牙医检查的姿势。对着镜子发'thank you'，你应该能看到舌尖轻触上齿边缘。",
+  "story": "很多英语学习者觉得[θ]和[ð]最难——普通话和多数汉语方言中没有齿擦音。中文母语者常用[s]替代[θ]，导致'thank you'变成'sank you'。这可能是全世界最著名的「口音标记」之一。更有趣的是：伦敦和纽约的某些本地口音也把[θ]发成[f]（'think'→'fink'），说明即使母语者中，齿擦音也在缓慢地被「淘汰」。",
+  "application_scenario": "发音评测中，[θ]和[ð]是最常被标记为「需改进」的英语辅音——AI系统用视频分析检测舌尖是否伸出，给出视觉反馈。",
+  "analogies": [],
+  "examples": [],
+  "exercises": []
+}

@@ -1,0 +1,83 @@
+{
+  "concept_id": 15,
+  "name_en": "Coda",
+  "name_zh": "韵尾",
+  "definition_en": "The coda is the part of a syllable after the nucleus, consisting of zero, one, two, three, or (in English) up to four consonants. Open syllables have no coda (CV); closed syllables have a coda (CVC). English allows complex codas up to four consonants, as in 'texts'/tɛksts/ with coda /-ksts/.",
+  "definition_zh": "韵尾是音节中韵核之后的部分，可包含零至四个辅音。开音节无韵尾（CV）；闭音节有韵尾（CVC）。英语允许多达四个辅音的复杂韵尾，如'texts'的韵尾/-ksts/。",
+  "mnemonic": "Coda→'尾巴'=元音后面拖着的那串辅音。像电视剧最后的片尾字幕——剧情(元音)结束了，还有一串名字(辅音)快速闪过。'texts'的韵尾/-ksts/就像四个制片人名字以极快速度滚过去。",
+  "story": "英语'texts'/tɛksts/的韵尾含有四个辅音/-ksts/。'sixths'/sɪksθs/也含四个。在日常口语中母语者自己也经常省略这些极限韵尾中的某个辅音——连他们自己都会回避音位配列允许的极限复杂度！",
+  "application_scenario": "口语评测中，词尾辅音丛发音的完整性是区分中高级英语学习者的关键指标——系统需检测学习者是否省略了韵尾中的必要辅音。",
+  "analogies": [
+    {
+      "text": "Coda像电视剧的片尾字幕——元音大戏唱完了，还有一串辅音名字在屏幕下方快速闪过。'texts'的韵尾/-ksts/就像四个制片人名字以极快速度滚过去——非母语者经常来不及'看清'最后一个名字字幕就结束了。",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "/-ksts/ coda in 'texts' /tɛksts/",
+      "meaning_zh": "英语中的四辅音极限韵尾——从/k/→/s/→/t/→/s/的连续舌位急转弯。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "texts=text+s。词干韵尾/-kst/+复数/-s/→四辅音连续。",
+      "contemporary_sentence": "'Texts' has a four-consonant coda — your tongue executes /k/→/s/→/t/→/s/ in under 100 milliseconds. Even native speakers sometimes simplify it to [tɛks].",
+      "sentence_source": "语音学观察",
+      "is_youth_interest": 1,
+      "interest_topic": "发音极限",
+      "youth_explanation": "试着慢动作分解'texts'的结尾：/k/→/s/→/t/→/s/——你的舌尖在同一时间里连续切换四个位置。你每天的日常发音中其实包含了这种舌头体操。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "'sixths' /sɪksθs/ — coda /-ksθs/",
+      "meaning_zh": "英语四辅音韵尾的另一案例——/k/→/s/→/θ/→/s/。与'texts'并列为英语韵尾复杂度的极限。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "six+th+s。词干韵尾/-ks/+序数词缀/-θ/+复数/-s/→四辅音连续/-ksθs/。",
+      "contemporary_sentence": "'Sixths' and 'texts' are tied for the most complex coda in English — four consonants. Try saying 'sixths' five times fast and count how many consonants you actually produce.",
+      "sentence_source": "语音学挑战",
+      "is_youth_interest": 1,
+      "interest_topic": "发音极限",
+      "youth_explanation": "sixths——试着慢慢分解它的结尾：/k/→/s/→/θ/(舌尖伸到齿间)→/s/(舌尖缩回齿龈)。四次舌位切换，中间不准插元音。这可能是英语发音的终极Boss战。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "open syllable 'go'/ɡoʊ/ (coda=0) vs closed syllable 'goal'/ɡoʊl/ (coda=/l/)",
+      "meaning_zh": "开音节vs闭音节——'go'韵尾为零，'goal'韵尾为/l/。它们只在coda上不同。",
+      "part_of_speech": "动词/名词对",
+      "morpheme_breakdown": "go=CV(开音节,coda=0); goal=CVC(闭音节,coda=/l/)。",
+      "contemporary_sentence": "'Go' and 'goal' share the same onset and nucleus — the only difference is whether the syllable 'closes' with /l/. One phoneme in the coda transforms a verb into a noun.",
+      "sentence_source": "音系学课堂",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "An open syllable is defined as:\n\nOptions:\n  A. A syllable with no onset\n  B. A syllable with no coda ✓\n  C. A syllable that starts with a vowel\n  D. A syllable with only one consonant",
+      "correct_answer": "B — A syllable with no coda (ends with the nucleus/vowel). E.g., 'go'/ɡoʊ/.",
+      "explanation": "开音节=韵尾为零。闭音节=有韵尾辅音。开/闭不取决于节首的有无。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "The maximum English coda contains ____ consonants. Examples include the coda of '____'/-ksts/ and '____'/-ksθs/.",
+      "correct_answer": "four(四个); texts; sixths",
+      "explanation": "英语韵尾最多四辅音。texts=/-ksts/和sixths=/-ksθs/是极限案例。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "Many English learners simplify final consonant clusters — e.g., 'asks'→[æs]. Is this just 'lazy pronunciation'? Provide a phonological analysis.",
+      "correct_answer": "这不是'懒惰'而是所有语言自然口语中都存在的辅音丛简化策略。'asks'的韵尾是/-sks/——三个辅音在极短时间内连续发出。许多母语者在快速口语中也会简化这个韵尾。省略不是随机发生的——它遵循跨语言的辅音丛简化层级：越复杂的辅音丛越容易被简化，省略通常从离韵核最远（响度最低）的那个辅音开始。L2学习者简化辅音丛的倾向和母语者的自然口语省略遵循的是同样的语音效率原则——区别仅在频率和可接受度。",
+      "explanation": "音系分析揭示了看似'错误'的简化背后的系统合理性——母语者和学习者在做同样的事，只是阈值不同。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

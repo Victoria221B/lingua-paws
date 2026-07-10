@@ -1,0 +1,62 @@
+{
+  "concept_id": 11,
+  "name_en": "Lexeme",
+  "name_zh": "词位 / 词条",
+  "definition_en": "The abstract unit of vocabulary underlying all grammatical variants of a single word. A lexeme is the dictionary-entry form. 'run,' 'runs,' 'running,' and 'ran' are all word-forms of the lexeme RUN.",
+  "definition_zh": "构成一个单词所有语法变体基础的抽象词汇单位。词位是词典收录形式。'run'、'runs'、'running' 和 'ran' 都是词位 RUN 的词形变体。",
+  "mnemonic": "A lexeme is like a family name. The Smith family includes John, Mary, and Emma - different individuals (word-forms) sharing one family name (lexeme).",
+  "story": "Samuel Johnson's 1755 dictionary established that 'take,' 'takes,' 'taking,' 'took,' 'taken' belong to one lexeme TAKE, with 'take' as the citation form - saving thousands of entries and setting the dictionary standard.",
+  "application_scenario": "Language learners learn base 'go' rather than separately memorizing 'go,' 'goes,' 'going,' 'went,' 'gone.' Search engines use lemmatization to treat 'running' and 'ran' as the same lexeme.",
+  "analogies": [
+    {
+      "text": "The Johnson family includes John, Mary, and baby Emma - different individuals (word-forms) sharing one family name (lexeme). A dictionary has one entry for the whole family, not separate entries for each member.",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "RUN (run, runs, running, ran)",
+      "meaning_zh": "跑",
+      "part_of_speech": "Verb (word-forms of lexeme RUN)",
+      "morpheme_breakdown": "run (base), run + -s (3rd sing.), run + -ing (progressive), ran (irregular past)",
+      "contemporary_sentence": "She runs every morning. / She is running now. / She ran yesterday.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Four different word-forms belonging to the single lexeme RUN. When we say someone 'knows 5,000 words,' we count lexemes, not word-forms.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "BE (am, is, are, was, were, be, being, been)",
+      "meaning_zh": "是 / 在",
+      "part_of_speech": "Verb (suppletive forms of lexeme BE)",
+      "morpheme_breakdown": "Suppletive forms from three Old English roots: 'beon,' 'wesan,' and a root giving 'am/is/are'",
+      "contemporary_sentence": "I am a student. / She is a professor. / They were late.",
+      "sentence_source": "Authentic English (suppletion)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "The most suppletive lexeme in English. Its forms come from at least three historically different verbs, merged into one paradigm.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "identification",
+      "question_text": "Which of the following sets contains ONLY word-forms belonging to the SAME lexeme?\n(a) run, runs, runner, ran\n(b) happy, happiness, unhappy, happily\n(c) walk, walks, walking, walked\n(d) teach, teacher, teaching, taught",
+      "correct_answer": "(c) walk, walks, walking, walked — all are inflectional variants of the lexeme WALK.",
+      "explanation": "(c) is the only set where every form belongs to the same lexeme. In (a), 'runner' is a DIFFERENT lexeme (derived noun from 'run' + -er). In (b), 'happiness' (noun), 'unhappy' (adjective with negative prefix), and 'happily' (adverb) are all different lexemes, not forms of 'happy.' In (d), 'teacher' is a different lexeme (noun derived from 'teach' + -er). Inflectional affixes (-s, -ing, -ed) create different word-forms of the SAME lexeme; derivational affixes (-er, -ness, un-, -ly) create NEW lexemes.",
+      "points": 2,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "The verb BE has eight word-forms (am, is, are, was, were, be, being, been). How many lexemes does this set represent? Explain your reasoning.",
+      "correct_answer": "One lexeme (BE). All eight forms are inflectional variants — or suppletive forms — of the same lexeme. Although they look very different (because they come from historically different roots — Old English 'beon,' 'wesan,' and a third root giving 'am/is/are'), they function as one dictionary entry. This is called suppletion: when a lexeme's paradigm contains forms from different historical roots. The same phenomenon occurs with GO (go, went, gone) and GOOD (good, better, best).",
+      "explanation": "Suppletion is the extreme case of allomorphy — different word-forms of a single lexeme that share no phonological similarity. Learners must memorize suppletive forms individually precisely because they are so irregular. The test for 'same lexeme': do all forms share the same core meaning and syntactic category, differing only in grammatical features (tense, person, number)? For BE, the answer is yes — all forms share the meaning 'to exist/occur' and all are verbs.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

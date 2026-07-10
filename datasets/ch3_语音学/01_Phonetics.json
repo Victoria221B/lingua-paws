@@ -1,0 +1,84 @@
+{
+  "concept_id": 1,
+  "name_en": "Phonetics",
+  "name_zh": "语音学",
+  "definition_en": "Phonetics is the general study of the characteristics of speech sounds. It investigates how speech sounds are produced (articulatory phonetics), their physical properties as sound waves travelling through the air (acoustic phonetics), and how they are perceived and processed by the ear and brain (auditory phonetics). Unlike phonology, which deals with the abstract sound systems of specific languages, phonetics is concerned with the physical and physiological aspects of all possible human speech sounds.",
+  "definition_zh": "语音学是研究语音特征的学科。它分为三个分支：发音语音学（研究语音如何通过发音器官产生）、声学语音学（研究语音作为声波的物理属性）、听觉语音学（研究语音如何被耳朵和大脑感知与处理）。与音系学关注特定语言的抽象音位系统不同，语音学关注所有人类可能发出的语音的物理和生理层面。语音学是所有语言学分支中最接近自然科学的领域。",
+  "mnemonic": "三个A记语音学：Articulatory（做）→ Acoustic（传）→ Auditory（听）。想象你喊了一声「喂」——你的舌头嘴唇在做什么（发音语音学）、声波在空气中怎么跑（声学语音学）、对方耳朵怎么接收和解码（听觉语音学）。",
+  "story": "19世纪的法国语音学家Abbé Rousselot曾用手蘸墨水放在嘴边，通过墨迹喷射的图案来记录送气强度——这是现代语音实验仪器的雏形。今天我们用MRI扫描发音时的舌头位置、用高速摄影捕捉声带振动、用频谱仪分析声波指纹。语音学从一个神父的墨水实验发展成了拥有精密仪器的实验科学。",
+  "application_scenario": "语音学是AI语音技术的基石：Siri/Alexa的语音识别依赖声学语音学建模；ChatGPT的TTS（文本转语音）依赖发音语音学的协同发音规则；法庭语音学家靠频谱分析比对声纹来识别犯罪嫌疑人；医院语言治疗师用发音语音学知识帮助失语症患者恢复发音能力。",
+  "analogies": [
+    {
+      "text": "语音学就像研究乐器的科学——发音语音学=乐手如何吹奏（唇舌在做什么动作），声学语音学=声波在音乐厅里传播的特性，听觉语音学=听众的耳朵和大脑怎么分辨不同音符。三个维度看同一件事：声音。",
+      "type": "daily_life"
+    },
+    {
+      "text": "语音学的三个分支就像计算机的三层——Articulatory是硬件层（发声器官怎么执行指令），Acoustic是传输层（声音信号在信道中的物理特性），Auditory是应用层（接收端如何解码和理解信号）。OSI七层模型在语音学里被简化成了三层。",
+      "type": "cross_discipline"
+    },
+    {
+      "text": "电影《降临》(Arrival)中外星人七肢桶发出的语音让人类语言学家束手无策——因为人类语音学的所有知识都建立在「人类声道解剖结构」的基础上。外星人的发音器官完全不同，这就好比用钢琴的乐理去分析电子合成器的音色——底层硬件换了，上层理论全部失效。",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "[pʰ] vs [p] (送气与不送气)",
+      "meaning_zh": "同一音位/p/的两种不同物理实现——送气[pʰ]出现在词首(pin)，不送气[p]出现在/s/后(spin)。发音语音学描述两者在声带和气流上的差异。",
+      "part_of_speech": "辅音",
+      "morpheme_breakdown": "[pʰ] = /p/音位 + 送气附加符号[ʰ]",
+      "contemporary_sentence": "拿一张纸巾放在嘴前：说 'pin'——纸巾被吹动了（送气的[pʰ]）；说 'spin'——纸巾不动（不送气的[p]）。同一个音位，两种声学现实。",
+      "sentence_source": "语音学课堂经典实验",
+      "is_youth_interest": 1,
+      "interest_topic": "科学实验",
+      "youth_explanation": "这个实验你可以现在就用手机慢动作视频拍下来——嘴唇爆破时纸巾的抖动幅度就是「送气强度」的物理证据。用你自己身体做实验仪器，这比任何课本插图都直观。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "spectrogram (频谱图)",
+      "meaning_zh": "声学语音学的核心分析工具——横轴=时间，纵轴=频率，颜色深浅=能量强度。每一个元音在频谱图上都有独特的「共振峰指纹」。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "spectro-（光谱/频谱）+ -gram（图像）",
+      "contemporary_sentence": "用免费的Praat软件录制你说'a e i o u'五个元音，看频谱图上共振峰的条纹位置——你刚刚看到了自己声道的「声学指纹」。",
+      "sentence_source": "语音学实验课",
+      "is_youth_interest": 1,
+      "interest_topic": "数字工具",
+      "youth_explanation": "Praat是语音学界的「美图秀秀」——免费、开源，你录一段声音就能看到它的频谱图。抖音上那些「测你的声音像哪个明星」的小程序底层就是简化版的声学语音学分析。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which branch of phonetics studies how speech sounds are produced by the vocal organs?\n\nOptions:\n  A. Acoustic phonetics\n  B. Articulatory phonetics (✓ correct)\n  C. Auditory phonetics\n  D. Phonological phonetics",
+      "correct_answer": "Articulatory phonetics",
+      "explanation": "Articulatory phonetics focuses on the production of speech sounds — how the tongue, lips, vocal folds, and other articulators move. Acoustic phonetics studies the physical properties of sound waves; auditory phonetics studies perception; phonological is a separate discipline altogether (phonology, not phonetics).",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "D「Phonological phonetics」",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "「Phonological phonetics」不是一个真实存在的术语。Phonology（音系学）和 Phonetics（语音学）是两个独立的学科——前者研究抽象音位系统，后者研究物理语音。不要把它们混在一起。"
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "一位学生说「我在练习发音，所以我在学语音学(Phonetics)」。另一学生纠正道：「不对，你在学音系学(Phonology)」。请问谁说得对？为什么？",
+      "correct_answer": "第一位学生说得对。练习发音——调整舌头位置、学习清浊对立、模仿元音舌位——这些都是在学习语音的物质/物理实现层面，属于Phonetics（语音学）的范畴。Phonology（音系学）关注的是抽象的音位系统——比如/p/和/b/在英语中是否对立、某个音在特定语言中是否被当作独立的音位——而不是具体的「怎么发这个音」。当然，两者密切相关：你在练习英语/p/的送气规则时，既运用了语音学知识（怎么发送气音），也隐含了音系学知识（英语中送气是音位变体层面的特征而非音位层面的对立）。",
+      "explanation": "Phonetics = 物理/生理层面（怎么发）；Phonology = 抽象/系统层面（发了算不算另一个词）。练习发音动作属于Phonetics；判断两个音是否区分意义属于Phonology。这道题的陷阱在于日常口语中「语音」可能涵盖两者，但语言学中两者分工明确。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "认为练习发音属于Phonology",
+          "error_type": "confusion_with_other",
+          "frequency": "Very High",
+          "corrective_feedback": "你混淆了语音学与音系学的边界。Phonetics处理的是具体、物理的声音——你舌头的动作、气流的方向、声带的振动。Phonology处理的是抽象、心理的音位范畴——这种语言里哪些声音对立是「算数的」。练习发音=调音=Phonetics。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "concept_id": 13,
+  "name_en": "Morpheme",
+  "name_zh": "语素 / 词素",
+  "definition_en": "The smallest meaningful unit in a language. A morpheme cannot be divided into smaller meaningful parts. 'cats' = 'cat' (feline) + '-s' (plural). Morphemes are abstract units with different phonetic realizations (allomorphs).",
+  "definition_zh": "语言中最小的有意义单位。语素不能再分解为更小的有意义部分。'cats' = 'cat'（猫）+ '-s'（复数）。语素是抽象单位，有不同的语音实现形式（语素变体）。",
+  "mnemonic": "Like the smallest Lego piece that still represents something. Break 'unhappiness' to un-happi-ness, but breaking 'hap' to h-a-p gives meaningless letters.",
+  "story": "Baudouin de Courtenay coined 'morpheme' in the 1880s; Bloomfield popularized it in the 1930s: 'a linguistic form which bears no partial phonetic-semantic resemblance to any other form.' This concept revolutionized word-structure analysis.",
+  "application_scenario": "Knowing 'geo-' (earth) + '-logy' (study of) helps decode 'geology.' Morphological analysis powers spell-checkers, speech recognition, and assistive communication devices.",
+  "analogies": [
+    {
+      "text": "Atoms are the smallest units of matter retaining chemical properties; morphemes are the smallest units of language retaining meaning. Split an atom into protons (individual sounds), and the chemical identity is lost - just like splitting 'cat' into /k, ae, t/.",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Cats",
+      "meaning_zh": "猫（复数）",
+      "part_of_speech": "Noun (plural)",
+      "morpheme_breakdown": "cat (lexical morpheme) + -s (grammatical morpheme: plural)",
+      "contemporary_sentence": "The neighbor's cats always sit on my car.",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "Exactly two morphemes. The simplest illustration of morphological analysis.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Unlockable",
+      "meaning_zh": "可以解锁的 / 不能锁上的",
+      "part_of_speech": "Adjective",
+      "morpheme_breakdown": "un- + lock + -able. Ambiguous: [un-[lock-able]] = not lockable, OR [[un-lock]-able] = able to be unlocked",
+      "contemporary_sentence": "The door is unlockable. (ambiguous)",
+      "sentence_source": "Linguistics literature",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Famous example of structural ambiguity in morphology, showing hierarchical structure, not just linear sequence.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Indonesian circumfix exercise — Part 2: Consider these Indonesian words: ketidakjujuran ('dishonesty'), ketidaksenangan ('unhappiness'), ketidakadilan ('injustice'), ketidakpuasan ('dissatisfaction'). What do you think the corresponding Indonesian words would be for 'happy,' 'just/fair,' and 'satisfied'?",
+      "correct_answer": "happy → senang (base); happiness → kesenangan\njust/fair → adil (base); justice → keadilan\nsatisfied → puas (base); satisfaction → kepuasan\n\nThe negative abstract nouns are formed by adding ke-tidak-...-an pattern: ke-tidak-adil-an = 'injustice.'",
+      "explanation": "This demonstrates layered morphological complexity: Indonesian can stack the circumfix ke-...-an with the negative infix/prefix tidak- to create negative abstract nouns. This is analogous to English 'un-happi-ness' where multiple affixes combine. The structure is: ke- + tidak- + ROOT + -an = 'the quality of not being [ROOT].'",
+      "points": 4,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying bound morphemes as free, or missing bound morphemes entirely",
+          "error_type": "Conceptual confusion between free and bound morphemes",
+          "frequency": "Medium-High",
+          "corrective_feedback": "Three common pitfalls: (1) FUNCTIONAL FREE MORPHEMES ARE OVERLOOKED: Students identify lexical free morphemes (book, run) but miss functional ones (the, and, in). If it can appear as an independent word, it is free. (2) SMALL DOES NOT MEAN BOUND: 'A,' 'I,' 'be' are short but FREE - they can stand alone. (3) MEANINGFUL DOES NOT MEAN FREE: Bound morphemes DO carry meaning (-ed = past, un- = not) - they just cannot express it in isolation. Use the BABY/ADULT ANALOGY: Bound = baby needing caregiver; Free = independent adult. WHY STUDENTS ERR: The distinction challenges the naive assumption that 'word' and 'morpheme' are the same."
+        }
+      ]
+    },
+    {
+      "question_type": "identification",
+      "question_text": "What are the functional morphemes in the following sentence?\n\"When he arrived in the morning, the old man had an umbrella and a large plastic bag full of books.\"",
+      "correct_answer": "Functional morphemes: when, he, in, the, an, and, a, of",
+      "explanation": "Functional morphemes are free morphemes that serve grammatical purposes rather than carrying lexical content. They include articles (the, a, an), conjunctions (when, and), prepositions (in, of), and pronouns (he). In contrast, lexical morphemes in this sentence include: arrived, morning, old, man, had, umbrella, large, plastic, bag, full, books. The distinction between lexical and functional morphemes is fundamental to understanding how languages organize their vocabulary.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying bound morphemes as free, or missing bound morphemes entirely",
+          "error_type": "Conceptual confusion between free and bound morphemes",
+          "frequency": "Medium-High",
+          "corrective_feedback": "Three common pitfalls: (1) FUNCTIONAL FREE MORPHEMES ARE OVERLOOKED: Students identify lexical free morphemes (book, run) but miss functional ones (the, and, in). If it can appear as an independent word, it is free. (2) SMALL DOES NOT MEAN BOUND: 'A,' 'I,' 'be' are short but FREE - they can stand alone. (3) MEANINGFUL DOES NOT MEAN FREE: Bound morphemes DO carry meaning (-ed = past, un- = not) - they just cannot express it in isolation. Use the BABY/ADULT ANALOGY: Bound = baby needing caregiver; Free = independent adult. WHY STUDENTS ERR: The distinction challenges the naive assumption that 'word' and 'morpheme' are the same."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "What are enclitics and proclitics? Does English have both? What are some typical English examples? Why aren't they just called affixes?",
+      "correct_answer": "Proclitics: one-syllable words that lack their own accent and attach phonologically to the FOLLOWING word (e.g., 'an' in 'an apple').\nEnclitics: one-syllable words that lack their own accent and attach phonologically to the PRECEDING word (e.g., contracted forms of 'be': 'I'm,' 'he's,' 'we're').\n\nEnglish has both. Examples: the article 'a/an' is proclitic; contracted auxiliaries ('s, 'm, 're, 've, 'll, 'd) are enclitic.\n\nThey are NOT called affixes because: (1) Clitics attach at the PHRASE level (to whatever word happens to be adjacent), not to a specific word class. (2) Clitics have the syntactic distribution of words, not bound morphemes. (3) Clitics can attach to words of any category (noun, verb, adjective) — unlike affixes which are category-specific.",
+      "explanation": "Clitics occupy a fascinating middle ground between independent words and bound affixes. The English possessive 's is actually a clitic, not a case affix: in 'the Queen of England's crown,' the 's attaches to the whole phrase 'the Queen of England,' not just to 'England.' This phrasal attachment is the definitive property of clitics. Historically, clitics often evolve into affixes through grammaticalization — today's clitic may be tomorrow's case ending.",
+      "points": 4,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying bound morphemes as free, or missing bound morphemes entirely",
+          "error_type": "Conceptual confusion between free and bound morphemes",
+          "frequency": "Medium-High",
+          "corrective_feedback": "Three common pitfalls: (1) FUNCTIONAL FREE MORPHEMES ARE OVERLOOKED: Students identify lexical free morphemes (book, run) but miss functional ones (the, and, in). If it can appear as an independent word, it is free. (2) SMALL DOES NOT MEAN BOUND: 'A,' 'I,' 'be' are short but FREE - they can stand alone. (3) MEANINGFUL DOES NOT MEAN FREE: Bound morphemes DO carry meaning (-ed = past, un- = not) - they just cannot express it in isolation. Use the BABY/ADULT ANALOGY: Bound = baby needing caregiver; Free = independent adult. WHY STUDENTS ERR: The distinction challenges the naive assumption that 'word' and 'morpheme' are the same."
+        }
+      ]
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Using Swahili reference examples, create appropriate forms as translations:\n\nReference: nitakupenda ('I will love you'), alipita ('She passed by'), watanilipa ('They will pay me'), uliwapika ('You cooked them'), tutaondoka ('We will leave'), walimpiga ('They beat him')\n\nTranslate: (1) She loved you (2) I will cook them (3) You will pass by (4) We paid him (5) She will beat me (6) They left",
+      "correct_answer": "(1) alikupenda (She loved you)\n(2) nitawapika (I will cook them)\n(3) utapita (You will pass by)\n(4) tulimpa (We paid him)\n(5) atampiga (She will beat me)\n(6) waliondoka (They left)",
+      "explanation": "Swahili verbal morphology is agglutinative — morphemes are added linearly in a fixed template:\nSubject Prefix + Tense Marker + Object Prefix + Verb Root (+ Final Vowel)\n\nKey morphemes: ni- (I), u- (you sg), a- (she/he), tu- (we), wa- (they); -ta- (future), -li- (past); -ku- (you obj), -m- (him/her), -wa- (them), -ni- (me); roots: -penda (love), -pita (pass by), -pa (pay), -pika (cook), -piga (beat), -ondoka (leave).\n\nThis template structure is fundamentally different from English and shows how morphology can be highly systematic across languages.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        },
+        {
+          "common_wrong_answer": "Identifying bound morphemes as free, or missing bound morphemes entirely",
+          "error_type": "Conceptual confusion between free and bound morphemes",
+          "frequency": "Medium-High",
+          "corrective_feedback": "Three common pitfalls: (1) FUNCTIONAL FREE MORPHEMES ARE OVERLOOKED: Students identify lexical free morphemes (book, run) but miss functional ones (the, and, in). If it can appear as an independent word, it is free. (2) SMALL DOES NOT MEAN BOUND: 'A,' 'I,' 'be' are short but FREE - they can stand alone. (3) MEANINGFUL DOES NOT MEAN FREE: Bound morphemes DO carry meaning (-ed = past, un- = not) - they just cannot express it in isolation. Use the BABY/ADULT ANALOGY: Bound = baby needing caregiver; Free = independent adult. WHY STUDENTS ERR: The distinction challenges the naive assumption that 'word' and 'morpheme' are the same."
+        }
+      ]
+    }
+  ]
+}

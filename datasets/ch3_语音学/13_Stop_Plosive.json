@@ -1,0 +1,57 @@
+{
+  "concept_id": 13,
+  "name_en": "Stop (Plosive)",
+  "name_zh": "塞音（爆破音）",
+  "definition_en": "A consonant produced by completely blocking the airflow in the vocal tract at some point, building up air pressure behind the closure, then releasing it suddenly with an audible burst. The production involves three phases: closure (the articulators come together to form a complete seal), hold (air pressure builds up behind the closure), and release (the articulators separate, allowing the compressed air to escape explosively). English stops: [p] [b] (bilabial), [t] [d] (alveolar), [k] [g] (velar), and [ʔ] (glottal — non-phonemic).",
+  "definition_zh": "声道中某处完全阻塞气流→气压在阻塞后积聚→突然释放产生爆破声的辅音。发音分三个阶段：成阻（发音器官闭合形成密封）、持阻（气压在闭合后积聚）、除阻（发音器官分离，压缩空气爆发释放）。英语塞音：[p][b]（双唇）、[t][d]（齿龈）、[k][g]（软腭）和[ʔ]（声门——非独立音位）。",
+  "mnemonic": "塞音三拍子：①闭嘴/堵舌(Closure)→②憋气(Hold)→③张嘴/松舌(Release)。可以跟着做：双唇闭紧→憋气1秒→张嘴[p]！就像捏住气球口→憋住→松手→「砰！」。三个阶段缺一不可——没有持阻就没有气压积聚，没有气压积聚就没有爆破力。",
+  "story": "英语词首的清塞音([p][t][k])会自动送气——比如'pin'[pʰɪn]。但在/s/后则完全不送气——比如'spin'[spɪn]。这是英语母语者完全无意识的自动化音系规则，却成为非母语者最显著的「口音标记」之一。更微妙的是：听英语母语者说'spin'——他们自己以为自己发的是/p/，但实际上发的更接近/b/（在声学特征上）。这就是为什么西班牙语母语者第一次听到'spin'时，会认为中间是/b/而不是/p/。",
+  "application_scenario": "语音合成中，塞音是最难合成的辅音类型之一——因为它们不是稳态信号，而是一个极短的瞬态事件（通常<30毫秒）。如果TTS系统的塞音合成不精确，听众会说「这个声音像机器人」。因为塞音的爆破脉冲和其后的VOT是感知「自然度」的关键声学线索。",
+  "analogies": [
+    {
+      "text": "塞音=捏住水管出口再突然松开。手指捏住管口(Closure)→管子里水压越积越高(Hold)→突然松手，水「噗」地猛烈喷出(Release)。[p][t][k]就像在不同位置（前中后）捏水管——位置不同，但都是「堵死-憋压-爆发」三步。",
+      "type": "daily_life"
+    },
+    {
+      "text": "塞音的三阶段像火箭发射——倒计时(成阻：喷口关闭)→点火憋压(持阻：燃料室压力积聚)→发射(除阻：喷口打开，燃气爆炸释放)。SpaceX的猎鹰9号起飞那一刻就是人类制造过的最响的'bilabial plosive'（玩笑但准确）。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "pin /pʰɪn/ vs spin /spɪn/",
+      "meaning_zh": "pin的词首送气[pʰ] vs spin中/s/后的不送气[p]——同一个塞音/p/的两个变体。",
+      "part_of_speech": "名词对",
+      "morpheme_breakdown": "pin = pʰ + ɪ + n; spin = s + p + ɪ + n",
+      "contemporary_sentence": "Hold a tissue in front of your mouth. Say 'pin' — the tissue moves (aspiration). Say 'spin' — it stays still. Same stop /p/, different phonetic realization.",
+      "sentence_source": "语音学经典实验",
+      "is_youth_interest": 1,
+      "interest_topic": "科学DIY",
+      "youth_explanation": "你不需要任何仪器——拿一张纸巾就可以做语音学实验。pin=纸巾飞起，spin=纸巾不动。你刚刚用家用物品证实了英语中最重要的隐性发音规则：清塞音在/s/后不送气。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "button /ˈbʌʔn̩/ (glottal stop variant)",
+      "meaning_zh": "声门塞音[ʔ]替代/t/的考克尼/河口英语变体——塞音家族的「非正式成员」。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "标准/t/ → 声门[ʔ] 变体",
+      "contemporary_sentence": "The glottal stop [ʔ] in 'buʔon' is spreading through British English faster than any other sound change in the past century.",
+      "sentence_source": "社会语言学观察",
+      "is_youth_interest": 1,
+      "interest_topic": "口音潮流",
+      "youth_explanation": "英国年轻人说'buʔer'就是放弃了用舌尖碰齿龈的动作——他们发现直接在喉咙里憋一下气更省力。语言变化的方向总是朝向「省力」，而这个「舌头的懒惰」正在重塑标准英语的音系面貌。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "short_answer",
+      "question_text": "Describe the three phases of stop consonant production and explain why a stop cannot be 'sustained' (continued indefinitely) like a fricative can.",
+      "correct_answer": "塞音三个相位：(1)Closure成阻——发音器官完全闭合阻塞气流。(2)Hold持阻——气压在闭合后积聚。(3)Release除阻——突然打开让压缩空气爆发释放。塞音之所以不能延续，是因为一旦除阻，气压即释放完毕；要再次发这个塞音，必须重新走一遍完整的闭合-持阻-除阻周期。而擦音(Manner=Fricative)仅形成窄缝而非完全阻塞，所以气流可以持续通过窄缝一直摩擦——你可以无限延长[ssssss]。",
+      "explanation": "塞音和擦音在可持续性上的差异源于气流管理策略的根本不同：塞音是「开关型」(on/off)，擦音是「调节型」(continuous modulation)。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

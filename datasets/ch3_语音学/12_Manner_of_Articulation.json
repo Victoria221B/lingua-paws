@@ -1,0 +1,52 @@
+{
+  "concept_id": 12,
+  "name_en": "Manner of Articulation",
+  "name_zh": "发音方法",
+  "definition_en": "Manner of articulation describes how the airstream is modified by the articulators to produce a consonant sound. It specifies the type of constriction made by the articulators: complete closure with release (stop/plosive), narrow gap with friction (fricative), brief stop followed by fricative release (affricate), oral closure with nasal airflow (nasal), partial obstruction without friction (liquid), and minimal obstruction with vowel-like quality (glide/semi-vowel). English uses these six manners of articulation.",
+  "definition_zh": "发音方法描述气流如何被发音器官改变以产生辅音。具体来说是发音器官形成的阻塞类型：完全闭合后释放（塞音/爆破音）、窄缝挤压摩擦（擦音）、短暂阻塞后摩擦释放（塞擦音）、口腔闭合鼻腔出气（鼻音）、部分阻塞无摩擦（流音）、极小阻塞类元音性质（滑音/半元音）。英语使用这六种发音方法。",
+  "mnemonic": "六种发音方法=从「堵死」到「完全开放」的光谱：Stop(全堵→爆) → Affricate(堵一下→擦) → Fricative(窄缝→嘶) → Nasal(口堵→鼻出) → Liquid(舌头挡→旁流) → Glide(几乎不挡→滑过去)。气流受阻程度递减。口诀：「塞—擦—擦—鼻—流—滑」(S-A-F-N-L-G)。",
+  "story": "人类发音方法的光谱本质上是一个「气流管理策略」的演化。塞音是最「暴力」的策略——直接把气流关了再炸开。擦音是最「节能」的策略——留一条小缝让气流慢慢漏。鼻音是「绕路」策略——口腔关了但鼻子还通着。流音和滑音是最「温柔」的策略——只是给气流一点暗示。每一种发音方法代表了一种解决同一个工程问题的不同方案：如何在连续的气流中制造出可辨识的声学瞬态。",
+  "application_scenario": "不同语言的发音方法偏好不同——日语几乎没有擦音[θ][ð]和流音[l][r]的区分，但有一套独特的「促音」（geminate consonants）系统。AI语音合成在处理跨语言多发音方法时需要为每种方法训练独立的声学模型，因为不同方法的声学特征（瞬态、摩擦噪声、共振峰过渡）差异极大。",
+  "analogies": [
+    {
+      "text": "发音方法像水管的不同出水模式——Stop=把水管堵上再突然松开（啪！）；Fricative=捏扁水管让水嘶嘶喷出（嘶——）；Nasal=把水龙头出口堵上，让水绕道从旁边的侧孔流出去；Liquid=在水流中间放一块挡板但留出旁边通道——水从边上绕过。每一种模式都对应一种控制水流/气流的不同方案。",
+      "type": "daily_life"
+    },
+    {
+      "text": "六种发音方法像六种不同类型的滤波器。Stop=开关型(switching)，Fricative=窄带噪声型(narrowband noise)，Affricate=开关+窄带噪声串联，Nasal=路径切换型(path switching)，Liquid=分流型(flow splitting)，Glide=旁路型(bypass)。电子工程师会从这张分类表里看到熟悉的信号处理架构。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "同一发音部位(bilabial) × 三种发音方法：[p]=stop, [m]=nasal, [w]=glide",
+      "meaning_zh": "同一位置（双唇）+ 不同方法 = 不同辅音。展示了为什么描述辅音必须同时指定Place和Manner。",
+      "part_of_speech": "演示系列",
+      "morpheme_breakdown": null,
+      "contemporary_sentence": "Say [p], [m], [w] in sequence — your lips never change position, but the airflow routing is completely different each time.",
+      "sentence_source": "语音学课堂",
+      "is_youth_interest": 1,
+      "interest_topic": "身体实验",
+      "youth_explanation": "保持嘴唇闭合不动，做个实验：(1)堵住鼻腔发[p]——气流全从嘴出。(2)开放鼻腔发[m]——气流从鼻子出。(3)嘴唇微张发[w]——气流几乎无阻碍滑过。同一个唇位置，三个完全不同的声音，全因为你改变了气流的「管理方式」。",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "fill_blank",
+      "question_text": "英语的六种发音方法(manner of articulation)从气流阻塞程度最强到最弱依次是：_____ → _____ → _____ → _____ → _____ → _____。",
+      "correct_answer": "Stop(塞音) → Affricate(塞擦音) → Fricative(擦音) → Nasal(鼻音) → Liquid(流音) → Glide(滑音)",
+      "explanation": "这个顺序反映了发音器官对气流阻碍程度的递减。塞音=完全阻塞，滑音=几乎无阻塞。中间经历了「先堵后擦」「窄缝」「口堵鼻出」「部分挡」四种中间状态。掌握这个光谱对于理解各种语言的音系模式非常有帮助。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "把nasal排在liquid之后",
+          "error_type": "misanalysis",
+          "frequency": "High",
+          "corrective_feedback": "鼻音虽然气流从鼻腔出，但口腔是完全闭合的——这一点和塞音完全相同。所以从气流阻塞程度来看，鼻音的口腔阻塞程度高于流音。流音只是在口腔中设置障碍但不封闭，气流仍从口腔通过。"
+        }
+      ]
+    }
+  ]
+}

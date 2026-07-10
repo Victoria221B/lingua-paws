@@ -1,0 +1,94 @@
+{
+  "concept_id": 6,
+  "name_en": "Minimal Set",
+  "name_zh": "最小对立组",
+  "definition_en": "A minimal set is a group of words that are each differentiated by a change of one phoneme in the same position. While a minimal pair tests two phonemes, a minimal set simultaneously tests multiple phonemes in the same environment. E.g., feat/fit/fat/fate/foot/fought tests vowel contrasts; big/pig/rig/fig/dig/wig tests consonant contrasts at the initial position.",
+  "definition_zh": "最小对立组是一组每个词仅因同一位置上的一个音位变化而彼此区分的词。最小对立对测试两个音位，最小对立组同时测试同一环境中的多个音位。如feat/fit/fat/fate/foot/fought测试元音对比；big/pig/rig/fig/dig/wig测试词首辅音对比。最小对立组比最小对立对更高效——一次展示多个音位对立。",
+  "mnemonic": "Minimal Set → 把Pair(一对)扩大到Set(一组)。像一个音位插槽上的'轮换游戏'——同一个词框[_ɪɡ]里轮流填入/b//p//r//f//d//w/，每次填入不同的篮球，投中的篮筐（词义）都不一样。big→pig→rig→fig→dig→wig——六个音位，六个词。记住：一个Minimal Set = 所有成员两两之间都可以构成Minimal Pair。",
+  "story": "语音识别系统在噪音环境中最难区分的测试集就是minimal set——特别是big/pig/rig/fig/dig/wig这种仅以词首辅音区分的集合。2020年代最先进的端到端ASR模型在区分这六个词时的错误率仍然是人类母语者的5倍以上。原因很简单：这六个词启始辅音的声学差异集中在开头20-50毫秒的极短窗口内，而噪音很容易淹没这个关键窗口。人类凭借音系学知识（知道这六个音位在英语中对立）和上下文预测来补足，而神经网络在声学信息不足时缺乏这种高层音系学推理能力。",
+  "application_scenario": "语音游戏设计——'音位轮盘挑战'：系统给出一个minimal set的核心词框（如[_ɪɡ]），学生需要依次填入正确的音位念出每个词。语音识别实时评测每个词的发音准确性，给出'音位发音得分'。",
+  "analogies": [
+    {
+      "text": "Minimal Set像密码锁的拨号盘——[_ɪɡ]这个'锁芯'，依次换上/b/(big)→/p/(pig)→/r/(rig)→/f/(fig)→/d/(dig)→/w/(wig)这几个'钥匙齿'，每次都打开一把不同的锁（一个不同的词义）。六把钥匙共用同一个锁芯，仅在齿形的一个参数上有差异。",
+      "type": "daily_life"
+    },
+    {
+      "text": "Minimal Set像编程中的单元测试——给定同一个测试框架(test fixture) [_ɪɡ]，换上不同的输入参数（不同的音位值），断言每次输出的单词都不同。big/pig/rig/fig/dig/wig = 六个独立的单元测试，每个都断言该音位在该位置上能产生一个独立的英语词。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "big pig rig fig dig wig — [bɪɡ] [pɪɡ] [rɪɡ] [fɪɡ] [dɪɡ] [wɪɡ]",
+      "meaning_zh": "六个仅以词首辅音区分的词——大/猪/装备/无花果/挖/假发。英语辅音最小对立组的MVP(最有价值案例)。",
+      "part_of_speech": "名词/动词系列",
+      "morpheme_breakdown": "C(换辅音) + ɪɡ(共享词框)",
+      "contemporary_sentence": "'big, pig, rig, fig, dig, wig' — six words, one consonant slot, six completely different meanings. This is the consonant minimal set MVP — linguistics students memorize this for a reason.",
+      "sentence_source": "语言学绕口令",
+      "is_youth_interest": 1,
+      "interest_topic": "语言游戏",
+      "youth_explanation": "语言学绕口令界的顶流——六个词只换一个辅音，每次换都变成完全不同的事物：从'大'变'猪'变'装备'变'无花果'变'挖'变'假发'。这串词在语言学课堂上比任何流行歌都洗脑。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "feat /fiːt/ fit /fɪt/ fat /fæt/ fate /feɪt/ foot /fʊt/ fought /fɔːt/",
+      "meaning_zh": "英语元音最小对立组——在/f__t/框架中放入六个不同元音，产生六个不同词。证明/iː,ɪ,æ,eɪ,ʊ,ɔː/是英语中六个独立元音音位。",
+      "part_of_speech": "名词/动词/形容词系列",
+      "morpheme_breakdown": "/f/+/V/(换元音)+/t/。六个元音在同一辅音框架中互相形成最小对立。",
+      "contemporary_sentence": "In the /f__t/ frame: feat, fit, fat, fate, foot, fought — six words, one consonant frame, six different vowels proving six distinct vowel phonemes in English.",
+      "sentence_source": "音系学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "pat /pæt/ bat /bæt/ cat /kæt/ fat /fæt/ hat /hæt/ mat /mæt/ rat /ræt/ sat /sæt/ vat /væt/",
+      "meaning_zh": "英语词首清/浊塞音+擦音的最小对立组扩展——在/__æt/框架中展示/p,b,k,f,h,m,r,s,v/多个辅音音位的对立。",
+      "part_of_speech": "名词/动词系列",
+      "morpheme_breakdown": "/C/(换辅音)+/æt/(共享词框)。九个辅音×同一环境→九个不同词。",
+      "contemporary_sentence": "Pat the bat with a cat on a fat hat on a mat — that's a rat sat in a vat. Nine minimal pairs, one sentence, total phonological chaos.",
+      "sentence_source": "语言学绕口令",
+      "is_youth_interest": 1,
+      "interest_topic": "绕口令/语言游戏",
+      "youth_explanation": "语言学绕口令终极版——把/æt/前面塞满了所有能塞的辅音：pat,bat,cat,fat,hat,mat,rat,sat,vat。这些词互相之间全是最小对立对——你的舌头在毫秒级切换九个不同辅音。语言学绕口令比流行说唱还考验发音。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "fill_blank",
+      "question_text": "A minimal set for English vowels can be demonstrated by the words feat, fit, fat, fate, foot, fought — all sharing the frame /f__t/. The differing vowels in the same position prove that /iː/, /ɪ/, /æ/, /eɪ/, /ʊ/, and /ɔː/ are all ____ (choose: allophones of one phoneme OR separate phonemes).",
+      "correct_answer": "separate phonemes (独立的音位)",
+      "explanation": "这六个元音在同一个辅音框架/f__t/中各自产生不同的英语词，证明它们在英语音系系统中是互相独立的音位——每一个都能在该位置区分词义。如果它们都是同一个音位的allophone，替换它们不会产生新词。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "allophones of one phoneme",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "如果这六个元音是同一音位的allophone，那么feat/fit/fat/fate/foot/fought应该是'同一个词的不同发音方式'而非六个不同的词。但事实上它们有六个完全不同的意义——这正证明了它们是对立的不同音位。Allophone替换不改变词义（如[ɾ]和[t]都是/t/的变体，替换产生同一个词的不同口音）；Minimal Set替换改变词义（替换产生不同的词）。"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "A minimal set for English vowel phonemes can be demonstrated by feat/fit/fat/fate/foot/fought. What do all six words share?\n\nOptions:\n  A. They all share the same meaning\n  B. They all have the same consonant frame /f__t/, with the vowel being the only variable ✓\n  C. They are all the same word in different dialects\n  D. They all contain diphthongs",
+      "correct_answer": "B — They all have the same consonant frame /f__t/, with the differing vowel in the middle position.",
+      "explanation": "共享辅音框架保证了元音是唯一的变量——因此六个不同词义必然归因于六个不同元音音位。这就是最小对立组的逻辑：控制所有变量，仅让一个变量自由变化→观察意义是否变化→判定音位身份。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "设计一个最小对立组来测试英语的四个鼻音音位/m,n,ŋ/是否在音节首位置构成对立。你的设计是否成功？如果不成功，这说明了什么？",
+      "correct_answer": "在音节首[_æm]或[_ɪn]等位置可以找到/m/和/n/的对比（如mat/gnat——但gnat的首音是/n/不是/ŋ/）。然而[ŋ]永远不能出现在英语音节首位置——这是英语音位配列的约束。因此无法构建包含/ŋ/的音节首最小对立组。这不是'最小对立组方法失效'，而是'音位配列约束导致无法对该位置进行对比测试'——/ŋ/的音位身份需要通过对立分布（如词尾位置：sum/sun/sung）或其他证据（如互补分布中的行为模式）来证明。",
+      "explanation": "高质量题目：不仅测试最小对立组的知识，还揭示了音位配列对最小对立测试的限制——什么时候无法使用最小对立对方法以及为什么。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "concept_id": 15,
+  "name_en": "Bound Morpheme",
+  "name_zh": "黏着语素",
+  "definition_en": "A morpheme that cannot stand alone and must be attached to another morpheme. Includes all English affixes. Can be derivational (-ness, un-) or inflectional (-s, -ed).",
+  "definition_zh": "不能独立成词、必须附着在另一个语素上的语素。包括所有英语词缀。可以是派生性的（-ness, un-）或屈折性的（-s, -ed）。",
+  "mnemonic": "Like a key that only works when inserted into a lock. '-ed' means 'past,' but you can't say '-ed' alone - it must attach to 'walk' to form 'walked.'",
+  "story": "Some bound morphemes were once free. '-ly' (quickly) comes from Old English 'lic' (body, form) - a free morpheme. '-dom' (freedom) from 'dom' (judgment). Over centuries, independent words eroded and became bound - a process called grammaticalization.",
+  "application_scenario": "Knowing '-able' (capable of being) unlocks: readable, washable, breakable, Google-able. Difficulty with bound morphemes can indicate Specific Language Impairment or aphasia in clinical contexts.",
+  "analogies": [],
+  "examples": [
+    {
+      "word_form": "-ness",
+      "meaning_zh": "……性 / ……状态",
+      "part_of_speech": "Derivational suffix",
+      "morpheme_breakdown": "-ness (single bound derivational morpheme; must attach to adjective)",
+      "contemporary_sentence": "The darkness of the room made it hard to read. (dark + -ness)",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Cannot stand alone. When attached to an adjective, systematically creates an abstract noun meaning 'state/quality of [adjective].'",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "-s (plural)",
+      "meaning_zh": "……们（复数标记）",
+      "part_of_speech": "Inflectional suffix",
+      "morpheme_breakdown": "-s (bound inflectional morpheme, three allomorphs: /s/, /z/, /ɪz/)",
+      "contemporary_sentence": "The dogs are barking. (dog + -s, /z/ allomorph)",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "The most frequent bound morpheme in English. An inflectional bound morpheme (doesn't create new lexeme), contrasting with derivational ones like -ness.",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "morpheme_analysis",
+      "question_text": "(a) List the bound morphemes in these words: fearlessly, misleads, previewer, unhappier, shortened.\n(b) Which of these words has a bound stem: construct, deceive, introduce, repeat?\n(c) Which of these words contains an allomorph of the morpheme 'past tense': are, have, must, sitting, waits?",
+      "correct_answer": "(a) fearlessly: -less, -ly | misleads: mis-, -s | previewer: pre-, -er | unhappier: un-, -er | shortened: -en, -ed\n(b) construct (con- + -struct), deceive (de- + -ceive), introduce (intro- + -duce) — these contain bound roots. repeat is a single free morpheme (re- here is not a separable prefix in English).\n(c) 'have' — the past tense allomorph is the irregular suppletive form 'had' that alternates with 'have,' parallel to how -ed is the regular past tense allomorph.",
+      "explanation": "Bound morphemes cannot stand alone. In 'fearlessly': fear (free) + -less (bound) + -ly (bound). 'Repeat' consists of a single free morpheme — re- here is part of the root from Latin, not a productive prefix. A bound stem is a root that never occurs as an independent word: -struct, -ceive, -duce must always appear with a prefix. For (c), 'have/had' represents suppletive allomorphy of the past tense morpheme, parallel to how -ed marks past tense regularly.",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying bound morphemes as free, or missing bound morphemes entirely",
+          "error_type": "Conceptual confusion between free and bound morphemes",
+          "frequency": "Medium-High",
+          "corrective_feedback": "Three common pitfalls: (1) FUNCTIONAL FREE MORPHEMES ARE OVERLOOKED: Students identify lexical free morphemes (book, run) but miss functional ones (the, and, in). If it can appear as an independent word, it is free. (2) SMALL DOES NOT MEAN BOUND: 'A,' 'I,' 'be' are short but FREE - they can stand alone. (3) MEANINGFUL DOES NOT MEAN FREE: Bound morphemes DO carry meaning (-ed = past, un- = not) - they just cannot express it in isolation. Use the BABY/ADULT ANALOGY: Bound = baby needing caregiver; Free = independent adult. WHY STUDENTS ERR: The distinction challenges the naive assumption that 'word' and 'morpheme' are the same."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "What are enclitics and proclitics? Does English have both? What are some typical English examples? Why aren't they just called affixes?",
+      "correct_answer": "Proclitics: one-syllable words that lack their own accent and attach phonologically to the FOLLOWING word (e.g., 'an' in 'an apple').\nEnclitics: one-syllable words that lack their own accent and attach phonologically to the PRECEDING word (e.g., contracted forms of 'be': 'I'm,' 'he's,' 'we're').\n\nEnglish has both. Examples: the article 'a/an' is proclitic; contracted auxiliaries ('s, 'm, 're, 've, 'll, 'd) are enclitic.\n\nThey are NOT called affixes because: (1) Clitics attach at the PHRASE level (to whatever word happens to be adjacent), not to a specific word class. (2) Clitics have the syntactic distribution of words, not bound morphemes. (3) Clitics can attach to words of any category (noun, verb, adjective) — unlike affixes which are category-specific.",
+      "explanation": "Clitics occupy a fascinating middle ground between independent words and bound affixes. The English possessive 's is actually a clitic, not a case affix: in 'the Queen of England's crown,' the 's attaches to the whole phrase 'the Queen of England,' not just to 'England.' This phrasal attachment is the definitive property of clitics. Historically, clitics often evolve into affixes through grammaticalization — today's clitic may be tomorrow's case ending.",
+      "points": 4,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying bound morphemes as free, or missing bound morphemes entirely",
+          "error_type": "Conceptual confusion between free and bound morphemes",
+          "frequency": "Medium-High",
+          "corrective_feedback": "Three common pitfalls: (1) FUNCTIONAL FREE MORPHEMES ARE OVERLOOKED: Students identify lexical free morphemes (book, run) but miss functional ones (the, and, in). If it can appear as an independent word, it is free. (2) SMALL DOES NOT MEAN BOUND: 'A,' 'I,' 'be' are short but FREE - they can stand alone. (3) MEANINGFUL DOES NOT MEAN FREE: Bound morphemes DO carry meaning (-ed = past, un- = not) - they just cannot express it in isolation. Use the BABY/ADULT ANALOGY: Bound = baby needing caregiver; Free = independent adult. WHY STUDENTS ERR: The distinction challenges the naive assumption that 'word' and 'morpheme' are the same."
+        }
+      ]
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Using Swahili reference examples, create appropriate forms as translations:\n\nReference: nitakupenda ('I will love you'), alipita ('She passed by'), watanilipa ('They will pay me'), uliwapika ('You cooked them'), tutaondoka ('We will leave'), walimpiga ('They beat him')\n\nTranslate: (1) She loved you (2) I will cook them (3) You will pass by (4) We paid him (5) She will beat me (6) They left",
+      "correct_answer": "(1) alikupenda (She loved you)\n(2) nitawapika (I will cook them)\n(3) utapita (You will pass by)\n(4) tulimpa (We paid him)\n(5) atampiga (She will beat me)\n(6) waliondoka (They left)",
+      "explanation": "Swahili verbal morphology is agglutinative — morphemes are added linearly in a fixed template:\nSubject Prefix + Tense Marker + Object Prefix + Verb Root (+ Final Vowel)\n\nKey morphemes: ni- (I), u- (you sg), a- (she/he), tu- (we), wa- (they); -ta- (future), -li- (past); -ku- (you obj), -m- (him/her), -wa- (them), -ni- (me); roots: -penda (love), -pita (pass by), -pa (pay), -pika (cook), -piga (beat), -ondoka (leave).\n\nThis template structure is fundamentally different from English and shows how morphology can be highly systematic across languages.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying bound morphemes as free, or missing bound morphemes entirely",
+          "error_type": "Conceptual confusion between free and bound morphemes",
+          "frequency": "Medium-High",
+          "corrective_feedback": "Three common pitfalls: (1) FUNCTIONAL FREE MORPHEMES ARE OVERLOOKED: Students identify lexical free morphemes (book, run) but miss functional ones (the, and, in). If it can appear as an independent word, it is free. (2) SMALL DOES NOT MEAN BOUND: 'A,' 'I,' 'be' are short but FREE - they can stand alone. (3) MEANINGFUL DOES NOT MEAN FREE: Bound morphemes DO carry meaning (-ed = past, un- = not) - they just cannot express it in isolation. Use the BABY/ADULT ANALOGY: Bound = baby needing caregiver; Free = independent adult. WHY STUDENTS ERR: The distinction challenges the naive assumption that 'word' and 'morpheme' are the same."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "concept_id": 14,
+  "name_en": "Fricative",
+  "name_zh": "擦音",
+  "definition_en": "A consonant produced by forcing air through a narrow gap in the vocal tract, creating audible friction (turbulence). Unlike stops, fricatives involve a partial obstruction that allows continuous airflow — they can be sustained indefinitely. English has nine fricatives: [f] [v] (labiodental), [θ] [ð] (dental), [s] [z] (alveolar), [ʃ] [ʒ] (palatal), and [h] (glottal). Fricatives are the largest manner class in English.",
+  "definition_zh": "声道中形成窄缝、气流挤过窄缝产生可听摩擦声（湍流）的辅音。与塞音不同，擦音只有部分阻塞，允许气流持续通过——可以无限延长。英语有9个擦音（是所有发音方法中最多的）：[f][v]（唇齿）、[θ][ð]（齿）、[s][z]（齿龈）、[ʃ][ʒ]（硬腭）和[h]（声门）。",
+  "mnemonic": "Fricative=Friction(摩擦)+active(动作)=擦出声音。把水管捏扁让水嘶嘶喷出——那就是擦音。[ffffff]你可以一直发下去（像轮胎漏气），[p]只能发一下。擦音是辅音中的「长跑选手」。",
+  "story": "英语的9个擦音在所有发音方法中数量最多——原因很简单：擦音最「节能」。它们不需要像塞音那样回回闭合憋气，也不需要像鼻音那样切换气流路径——只要在某个位置维持一个窄缝即可。这种发音经济性使得擦音特别容易被保留在语言的音系系统中。历史上，英语丢失了很多古英语的辅音，但擦音几乎全部保留了下来。",
+  "application_scenario": "语音增强（降噪）算法中最难处理的就是擦音——因为擦音的声学特征（高频湍流噪声）和背景噪声（如空调声、风扇声）的频谱高度重合。传统的谱减法降噪在消除空调声的同时，往往会连[f][s][ʃ]的高频摩擦成分一起削掉，导致语音听起来「闷闷的」。现代深度学习方法（如RNNoise）专门为保护擦音频段做了优化。",
+  "analogies": [
+    {
+      "text": "擦音=自行车轮胎慢慢漏气——气流从一个小孔持续嘶嘶挤出，你可以听那个「嘶——」声一直延续。塞音则是气球爆炸——「砰」一声就没了。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "[s] (alveolar) vs [ʃ] (palatal) vs [f] (labiodental) vs [θ] (dental)",
+      "meaning_zh": "英语四个清擦音，各自来自不同的发音部位——展示了擦音方法跨部位的一致性：都产生摩擦噪声，但噪声的频谱特征因部位而异。",
+      "part_of_speech": "辅音系列",
+      "morpheme_breakdown": null,
+      "contemporary_sentence": "All four voiceless fricatives share the same manner (fricative) and voicing (voiceless) but differ in place — this is how you demonstrate the independence of the three consonant dimensions.",
+      "sentence_source": "语音学课堂",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "How many fricatives does English have, and which of the following is NOT one of them?\n\nOptions:\n  A. 9 fricatives; [f] is one of them\n  B. 9 fricatives; [tʃ] is NOT a fricative (✓ correct)\n  C. 8 fricatives; [h] is NOT a fricative\n  D. 10 fricatives; [ʒ] is NOT a fricative",
+      "correct_answer": "English has 9 fricatives; [tʃ] is NOT a fricative — it is an affricate.",
+      "explanation": "英语9个擦音：[f][v][θ][ð][s][z][ʃ][ʒ][h]。[tʃ]是塞擦音(=塞音+擦音的组合)，不属于纯擦音类别。塞擦音以一个短暂的完全阻塞起始，随后以擦音般的摩擦释放结束——它是两种发音方法的复合体。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "C「[h] is not a fricative」",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "[h]确实是擦音——清声门擦音。虽然它没有口腔中的任何阻碍（气流仅在声门处产生湍流），但它的发音机制符合擦音的定义：气流通过窄缝（声门打开的缝隙）产生摩擦噪声。在音系特征分析中，[h]通常标记为[-consonantal, +spread glottis]。"
+        }
+      ]
+    }
+  ]
+}

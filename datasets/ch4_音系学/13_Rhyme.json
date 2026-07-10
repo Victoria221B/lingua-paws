@@ -1,0 +1,83 @@
+{
+  "concept_id": 13,
+  "name_en": "Rhyme",
+  "name_zh": "韵",
+  "definition_en": "The rhyme is the part of a syllable consisting of the nucleus (vowel) and the coda (following consonants). In poetic and musical rhyme, it is the rhyme portion that must be identical for two words to rhyme — regardless of what the onset is. E.g., 'cat'/kæt/ and 'hat'/hæt/ rhyme because they share /æt/.",
+  "definition_zh": "韵是音节中包含韵核（元音）和韵尾（跟随辅音）的部分。在诗歌和音乐押韵中，两个词押韵要求它们的韵部分相同——不管节首是什么。如'cat'和'hat'押韵因为共享/æt/。",
+  "mnemonic": "Rhyme→押韵的'韵'=你拖长某个音节时拖长的那个部分=元音+后面跟着的辅音。'cat'和'hat'押韵因为它们从元音开始往后的部分(/æt/)完全一样。押韵检测算法就是比对音节rhyme部分的音位序列是否一致。",
+  "story": "嘻哈和说唱音乐是音系学最生动的实战应用——MC们的大脑在毫秒级扫描共享rhyme的词汇库。Eminem在'Lose Yourself'中以'palms are sweaty/knees weak,arms are heavy/there's vomit on his sweater already,mom's spaghetti'展示了英语中最极端的rhyme密集运用。Dr. Seuss用cat/hat/bat一整组仅以onset区分的词写了几十本畅销童书——证明rhyme是人类认知中最强大的语言记忆工具。",
+  "application_scenario": "NLP押韵检测——诗歌生成、歌词创作辅助工具基于音节rhyme匹配。系统将两个词各自解析为onset+rhyme结构，比较rhyme部分的音位序列是否一致。",
+  "analogies": [
+    {
+      "text": "Rhyme像流行歌的副歌旋律——不管前面的编曲(onset)怎么变，只要副歌旋律(rhyme)一样，两首歌就能'押上韵'。'cat'和'hat'就像同一首旋律被两个不同歌手翻唱——副歌没变，变的是编曲。",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "'cat' /kæt/ and 'hat' /hæt/ share the rhyme /æt/",
+      "meaning_zh": "押韵：cat和hat共享韵/æt/——尽管节首不同(/k/vs/h/)。从元音到词尾的音位序列完全一致→押韵。",
+      "part_of_speech": "押韵对",
+      "morpheme_breakdown": "cat=/k/(onset)+/æt/(rhyme); hat=/h/(onset)+/æt/(rhyme)",
+      "contemporary_sentence": "Dr. Seuss built a literary empire on the rhyme. 'The Cat in the Hat' — three words, one shared rhyme /æt/, and generations of children who learned to read through phonological awareness.",
+      "sentence_source": "儿童文学",
+      "is_youth_interest": 1,
+      "interest_topic": "文学/说唱",
+      "youth_explanation": "Dr. Seuss用cat/hat/bat这一组仅以onset区分的词写了几十本畅销童书。原理极其简单：rhyme让你的大脑觉得'这两个词属于彼此'——这是人类认知中最强大的记忆锚点。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "'string'/strɪŋ/ — onset=/str-/, rhyme=/ɪŋ/",
+      "meaning_zh": "节首和韵的切分——onset=/str-/(三个辅音)，rhyme=/ɪŋ/(韵核+韵尾)。节首是'一次性消费'(不参与押韵)，韵是'可重复使用的部分'(参与押韵)。",
+      "part_of_speech": "音段结构",
+      "morpheme_breakdown": "string=/str/(onset)+/ɪŋ/(rhyme)。押韵比较rhyme部分。",
+      "contemporary_sentence": "When Eminem rhymes 'sweaty' with 'spaghetti,' he's matching the rhyme portions — /ɛti/ = /ɛti/. The onsets /sw-/ and /sp-/ are irrelevant to the rhyme, but they add musical texture.",
+      "sentence_source": "说唱音乐",
+      "is_youth_interest": 1,
+      "interest_topic": "说唱/嘻哈",
+      "youth_explanation": "Eminem押'sweaty'和'spaghetti'的时候——他在匹配的是这两个词的rhyme部分(/ɛti/)，前面的onset(/sw-/vs/sp-/)完全不参与押韵但提供了丰富的音乐质感。说唱歌手是行走的音系学实践者。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "'moon'/muːn/ — onset=/m-/, rhyme=/uːn/",
+      "meaning_zh": "另一个节首-韵切分的例示——单辅音节首+韵核+韵尾。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "moon=/m/(onset)+/uːn/(rhyme)。韵=/uː/(nucleus)+/n/(coda)。",
+      "contemporary_sentence": "Searching for rhymes of 'moon': soon, tune, dune, croon, immune. Every word has a different onset but shares /uːn/.",
+      "sentence_source": "押韵词典",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "In the syllable 'cat'/kæt/, which part is the rhyme?\n\nOptions:\n  A. /k/\n  B. /æ/\n  C. /æt/ ✓\n  D. /kæt/",
+      "correct_answer": "C — /æt/ (nucleus + coda). The onset /k-/ is not part of the rhyme.",
+      "explanation": "Rhyme=Nucleus+Coda——韵核和它后面所有的辅音。Onset在外，不在韵内。这就是为什么'cat'和'hat'押韵但'cat'和'cap'不押韵。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "Two words rhyme when they share the same ____ portion of their syllables — regardless of what the ____ is.",
+      "correct_answer": "rhyme(韵); onset(节首)",
+      "explanation": "押韵的本质=rhyme相同，onset不同且不参与。这就是为什么你可以把cat,hat,bat,rat全部押在一起。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "在中文古诗词中，押韵要求韵母相同。在英语中，押韵要求音节rhyme部分音位序列相同。请比较这两种押韵体系，并解释为什么中文的'韵母'和英语的'rhyme'不是同一个概念。",
+      "correct_answer": "中文的韵母=韵头(介音)+韵腹+韵尾，而英语的rhyme=韵核+韵尾（不包含任何类似介音的音段）。两者的关键差别在于：中文韵母包含了介音（如'i'在'ian'中），而英语rhyme的音节结构中没有类似介音的独立成分。在英语中，onset内的所有辅音都不参与押韵——但在中文中，介音有时影响押韵判断。这反映了两种语言在音节内部结构上的深层差异：英语音节=onset+rhyme(核+尾)，而中文音节通常分析为声母+韵母(韵头+韵腹+韵尾)。两种不同的音节切分模式。",
+      "explanation": "跨语言对比题——同时测试对英语rhyme定义的精确理解和中文音系学的相关知识。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

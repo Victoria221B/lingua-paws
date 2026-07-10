@@ -1,0 +1,83 @@
+{
+  "concept_id": 14,
+  "name_en": "Nucleus",
+  "name_zh": "韵核",
+  "definition_en": "The nucleus is the core, most sonorous part of a syllable — typically a vowel, but in some languages (including English) it can also be a syllabic consonant such as [n̩]('button'[bʌʔn̩]) or [l̩]('bottle'[bɒtɫ̩]). Every syllable must have exactly one nucleus.",
+  "definition_zh": "韵核是音节的核心、最响亮的部分——通常是一个元音，但在英语中也可以是成音节辅音如[n̩]（'button'）或[l̩]（'bottle'）。每个音节必须有恰好一个韵核。",
+  "mnemonic": "Nucleus→音节的核心=你唱这个音节时拖长的那部分=音节的'太阳'。通常是一个元音，但英语中也有'冒牌元音'——成音节辅音在'button'中那个[n̩]就是韵核，但它是辅音！没有韵核就没有音节——就像没有太阳就没有太阳系。",
+  "story": "捷克语有一个著名的绕口令'Strč prst skrz krk'(把手指塞过喉咙)——整句话没有一个元音字母。在捷克语中[r]和[l]可以作为音节的韵核（成音节辅音）。英语中'button'[bʌʔn̩]和'bottle'[bɒtɫ̩]也有类似现象。",
+  "application_scenario": "TTS引擎的音节划分算法——系统通过检测韵核（元音或成音节辅音）来识别每个音节的边界。正确识别成音节辅音作为韵核对于自然的TTS音质至关重要。",
+  "analogies": [
+    {
+      "text": "Nucleus像太阳系的太阳——所有行星(辅音)围着它转。太阳(韵核)是绝对的引力中心。没有太阳就没有太阳系——没有韵核就没有音节。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "'button' [bʌʔn̩] — syllabic [n̩] as nucleus",
+      "meaning_zh": "成音节辅音[n̩]作为韵核。英语button的第二个音节中[n̩]替代了元音作为韵核。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "button=butt+on。第二音节中成音节[n̩]=nucleus。",
+      "contemporary_sentence": "In 'button,' the second syllable's nucleus isn't a vowel — it's a syllabic consonant [n̩]. Your tongue stays at the alveolar ridge and air flows through your nose.",
+      "sentence_source": "语音学教材",
+      "is_youth_interest": 1,
+      "interest_topic": "语言冷知识",
+      "youth_explanation": "你说'button'的时候——第二个音节里没有元音！韵核是一个辅音[n̩]。这是你每天都在做但从来不知道的语音魔术。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "'bottle' [bɒtɫ̩] — syllabic [ɫ̩] as nucleus",
+      "meaning_zh": "成音节辅音[ɫ̩]作为韵核。英语bottle的第二个音节中[ɫ̩]替代了元音。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "bottle=bot+tle。第二音节中成音节[ɫ̩]=nucleus。",
+      "contemporary_sentence": "In 'bottle,' the second syllable has NO vowel — the dark [ɫ̩] itself is the nucleus. Your tongue stays put, air flows around the sides.",
+      "sentence_source": "语音学课堂",
+      "is_youth_interest": 1,
+      "interest_topic": "语言冷知识",
+      "youth_explanation": "bottle的第二个音节里没有元音——那个暗色的[ɫ̩]自己做韵核。你的舌头一直粘在齿龈上不离开，气流从舌头两侧流过——一个完整的音节就在没有元音的情况下完成了。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Czech 'Strč prst skrz krk' — NO vowels, all syllabic consonants",
+      "meaning_zh": "捷克语整句话的韵核全是成音节辅音[r̩]和[l̩]——传统意义上一个元音都没有。",
+      "part_of_speech": "绕口令",
+      "morpheme_breakdown": "每个词的韵核=成音节[r̩]或[l̩]。没有传统元音。",
+      "contemporary_sentence": "Czech tongue twister: 'Strč prst skrz krk'(stick your finger through your throat). Zero vowels. Every syllable nucleus is a syllabic [r̩] or [l̩].",
+      "sentence_source": "捷克语文化",
+      "is_youth_interest": 1,
+      "interest_topic": "语言极限",
+      "youth_explanation": "捷克语的这句话没有一个元音字母——韵核全是辅音[r̩]和[l̩]。语言学生在看到这句话的第一反应永远是'这不可能是真的'。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "In English, what can serve as a syllable nucleus?\n\nOptions:\n  A. Only vowels\n  B. Only vowels and diphthongs\n  C. Vowels and syllabic consonants ✓\n  D. Vowels, consonants, and pauses",
+      "correct_answer": "C — Vowels AND syllabic consonants (like [n̩] in 'button' or [l̩] in 'bottle').",
+      "explanation": "英语的韵核可以是元音（最常见）或成音节辅音（在非重读音节中——通常是/n̩/或/l̩/）。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "Every syllable must have exactly ____ nucleus/nuclei. The nucleus is the syllable's peak of ____.",
+      "correct_answer": "one(一个); sonority(响度)",
+      "explanation": "一音节一韵核=铁律。韵核是整个音节中最响亮的部分——你可以通过比较哪个部分最'响亮/可延长'来找到韵核。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "用手摸着喉咙念'button'，注意第二个音节的发音。韵核是什么？请解释为什么。",
+      "correct_answer": "第二个音节的韵核是成音节辅音[n̩]——因为(1)它是这个音节中最响亮的部分（你可以延长nnnnn）(2)它前面没有元音支撑这个音节(3)[n̩]本身是浊音、有稳定声带振动、可以充当响度峰值(4)成音节辅音标记[ ̩]正是指示这个辅音'临时升任韵核'。测试方法：捏住鼻子念button——第二个音节会因为鼻腔通道被阻断而无法正常发出——证明韵核的气流是通过鼻腔的(nasal)，而非口腔元音。",
+      "explanation": "这道题融合了实验语音学方法（捏鼻子测试）、音系学概念（成音节辅音）和音节结构知识（韵核识别）。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

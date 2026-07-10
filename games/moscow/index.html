@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>红场词形宫殿 — 概念竞技场</title>
+<link rel="stylesheet" href="../linguistic-journey/style.css">
+</head>
+<body>
+<div id="app"></div>
+<script>var CHAPTER=6;</script>
+<script src="../linguistic-journey/script.js"></script>
+<script>
+var _origInit = init;
+init = function() {
+  if (!ALL_DATA || ALL_DATA.length === 0) {
+    A.innerHTML = '<div style="text-align:center;padding:80px 20px"><p style="color:var(--red)">数据加载失败</p></div>';
+    return;
+  }
+  startChapter(6);
+  goGame("arena");
+};
+</script>
+</body>
+</html>

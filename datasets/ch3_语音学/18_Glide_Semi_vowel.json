@@ -1,0 +1,60 @@
+{
+  "concept_id": 18,
+  "name_en": "Glide (Semi-vowel)",
+  "name_zh": "滑音（半元音）",
+  "definition_en": "A glide (also called a semi-vowel or approximant) is a consonant produced with the tongue moving to or from a vowel-like position with very little obstruction of the airflow. Glides are always voiced in English and are phonetically similar to high vowels but function as consonants because they cannot serve as syllable nuclei. English has two glides: [w] (labio-velar — tongue position like [u], lips rounded) and [j] (palatal — tongue position like [i], lips spread).",
+  "definition_zh": "滑音（半元音/近音）是舌头从或向类元音位置移动、气流受阻极小的辅音。英语滑音都是浊音，在语音上类似高元音但作为辅音功能——因为它们不能做音节核。英语有两个滑音：[w]（唇-软腭音——舌位如[u]，双唇收圆）和[j]（硬腭音——舌位如[i]，双唇展开）。滑音本质上是「被缩减为辅音地位的元音」——它们有元音的发音位置，但行为像辅音（出现在音节首、不能做音节核心）。",
+  "mnemonic": "Glide='滑行'——舌头从一个元音位置快速滑向下一个元音，滑音就是这个滑动动作中被定格的开头帧。[w]='乌'的开头嘴唇嘟圆但马上滑走；[j]='衣'的开头舌面抬起但马上滑走。半元音='像元音但不是元音'——因为它们不能单独撑起一个音节。",
+  "story": "在拉丁语和古英语中，字母U和V是同一个字母——它们直到16世纪才被正式区分为两个字母。这就是为什么字母W叫做'double-u'（两个U）。发[w]时的嘴唇形状恰好就是[u]的嘴型——双唇收圆成一个小O。W本质上是一个「辅音化」了的[u]。如果你把[u]发得非常短并且后面紧跟另一个元音，[u]就自动变成了[w]。同样地，[i]发得非常短+紧跟元音=[j]。这就是为什么滑音又被称为「半元音」——它们是元音被「压缩」成辅音的结果。",
+  "application_scenario": "滑音在英语的音节结构中占据一个特殊位置——它们可以在节首辅音丛中作为第三个元素出现在/s/和清塞音之后：/spl-/(splash), /spr-/(spring), /str-/(string), /skr-/(scream), /skw-/(square), /skj-/(skewer)。其中的/w/和/j/都是滑音。TTS引擎需要知道这个规则来生成正确的音节结构和协同发音模式。",
+  "analogies": [
+    {
+      "text": "滑音像你在游泳时从跳台跃入水中的那一瞬间——你的身体从「站在跳台上」到「在水中」之间的过渡就是滑音。[w]就是从[u]的口型出发滑向后面元音的过渡。滑音不是「目的地」，而是「从一个目的地到下一个目的地之间的滑动过程」。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "wet /wɛt/ ↔ vet /vɛt/",
+      "meaning_zh": "双唇滑音[w](wet=湿) vs 唇齿擦音[v](vet=兽医)。许多语言没有[w]/[v]对立，学习者常混淆这两个音。",
+      "part_of_speech": "形容词/名词对",
+      "morpheme_breakdown": "w/v + et",
+      "contemporary_sentence": "German speakers often say 've have vays' instead of 'we have ways' — substituting [v] for [w] is one of the most recognizable accent markers in Hollywood war movies.",
+      "sentence_source": "口音观察",
+      "is_youth_interest": 1,
+      "interest_topic": "电影/口音",
+      "youth_explanation": "好莱坞二战电影里的德国军官口音——'Ve have vays of making you talk'——其实是在说[w]→[v]的替换。因为德语中[w]不出现在词首（德语w实际上发[v]），所以德国人用自己音系中最接近的音[v]来替代。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "yes /jɛs/",
+      "meaning_zh": "是/对——词首[j]为浊硬腭滑音。舌位快速从[i]滑向[ɛ]。",
+      "part_of_speech": "副词/名词",
+      "morpheme_breakdown": "[j] + [ɛ] + [s]",
+      "contemporary_sentence": "Say 'ee-yes' very slowly — you can feel your tongue sliding from the high front [i] position down to the [ɛ] position. The slide IS the [j].",
+      "sentence_source": "发音教学",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Why are [w] and [j] classified as CONSONANTS rather than VOWELS, even though they are phonetically similar to [u] and [i]?\n\nOptions:\n  A. Because they are shorter in duration than true vowels\n  B. Because they cannot serve as syllable nuclei — they always appear at syllable edges (✓ correct)\n  C. Because they are voiceless unlike true vowels\n  D. Because they involve lip rounding which true vowels do not",
+      "correct_answer": "Because they cannot serve as syllable nuclei — they always appear at syllable edges (onsets), never as the core of a syllable.",
+      "explanation": "[w]和[j]在语音上确实和[u][i]几乎一样——但它们在音节中永远不能做韵核(nucleus)。比如[wit]可以是一个音节，但[w]是onset，[i]是nucleus——你不能有*[w]自己做音节核心。这是定义性的功能区别：Vowel=可以做音节核心；Consonant=不能做音节核心。滑音因其音节位置功能而被归类为辅音。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "A「Because they are shorter」",
+          "error_type": "misanalysis",
+          "frequency": "High",
+          "corrective_feedback": "时长不是决定性的标准——虽然滑音确实比元音短，但在某些语境下元音也可以非常短。决定性的区别是音节功能：滑音永远不做音节核心。这是一个分布(functional)标准，不是时长(phonetic)标准。"
+        }
+      ]
+    }
+  ]
+}

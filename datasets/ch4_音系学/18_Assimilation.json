@@ -1,0 +1,101 @@
+{
+  "concept_id": 18,
+  "name_en": "Assimilation",
+  "name_zh": "同化",
+  "definition_en": "Assimilation is the process whereby one sound segment takes on the characteristics of a neighboring sound, occurring in normal connected speech for efficiency of articulation. Two main types: voicing assimilation ('have to'→[hæftə]) and place assimilation ('good morning'→[ɡʊm mɔːnɪŋ]).",
+  "definition_zh": "同化是一个音段吸收相邻音段特征的过程，出于发音效率在正常连贯语流中发生。两个主要类型：清浊同化（'have to'→[hæftə]）和部位同化（'good morning'→[ɡʊm mɔːnɪŋ]）。",
+  "mnemonic": "Assimilation→一个音被邻居'带偏'。像两个人长时间住一起会变得越来越像。英语'have to'→[hæftə]——[v]的声带振动被后面[t]的清音特征'传染'了，自己也变成了清音[f]。",
+  "story": "拿破仑的英语老师曾记录他说'zey are'而不是'they are'——因为法语没有[ð]音，拿破仑将英语的浊齿擦音同化为法语音系中最接近的[z]。这是跨语言的L1→L2同化：学习者用自己母语音系中存在的'最接近音'来替代目标语言中的陌生音位。",
+  "application_scenario": "AI语音评测中的同化容错——系统需判断同化是'母语者的自然语流特征'(如'good morning'的/d/→[m]——不扣分)还是'L1干扰导致的不自然发音'(如将/θ/同化为母语中的/s/——需纠正)。",
+  "analogies": [
+    {
+      "text": "同化像两个人长时间住一起会越来越像——/'have to'/中的[v]被后面的清音[t]带跑了，自己也被带成了清音[f]。[v]的声带振动被[t]的无声'传染'了。",
+      "type": "daily_life"
+    },
+    {
+      "text": "同化像自动格式化工具(Prettier)——检测到代码风格不一致，自动统一成周围代码的风格。英语音系就是一个'代码格式化工具'：检测到齿龈[d]紧接双唇[m]→统一成[m]='good morning'[ɡʊ‿mːɔːnɪŋ]。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "have to → [hæftə] (voicing assimilation)",
+      "meaning_zh": "清浊同化——/v/(浊)在/t/(清)前变为清[f]。英语母语者完全无意识同化。",
+      "part_of_speech": "情态短语",
+      "morpheme_breakdown": "have+to→/hæv tu/→[hæftə]",
+      "contemporary_sentence": "Native speakers say 'I hafta go' without ever being told that /v/ changes to /f/. Voicing assimilation is unconscious phonological knowledge — acquired by age three.",
+      "sentence_source": "日常口语",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "good morning → [ɡʊm mɔːnɪŋ] (place assimilation)",
+      "meaning_zh": "部位同化——齿龈音/d/在双唇音/m/前变成双唇音[m]。",
+      "part_of_speech": "问候语",
+      "morpheme_breakdown": "good+morning→/ɡʊd mɔːnɪŋ/→[ɡʊm‿mɔːnɪŋ]",
+      "contemporary_sentence": "If you actually pronounce the /d/ in 'good morning' separately, you sound like a robot or a beginning language learner. Native speakers have been assimilating that /d/ for centuries.",
+      "sentence_source": "口语观察",
+      "is_youth_interest": 1,
+      "interest_topic": "日常发现",
+      "youth_explanation": "下次你跟人说'good morning'的时候注意听——你根本没在发那个/d/。你的舌头在说'good'的时候已经提前摆好了/m/的姿势。/d/就这样被/m/吞并了。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "'ten bikes' → [tɛm‿baɪks] (place assimilation across word boundary)",
+      "meaning_zh": "跨词边界部位同化——'ten'的词尾齿龈鼻音/n/被后面'bikes'的双唇塞音/b/同化为双唇鼻音[m]。",
+      "part_of_speech": "短语",
+      "morpheme_breakdown": "ten+/n/+/b/ikes→[tɛm‿baɪks]。/n/(齿龈)→[m](双唇)。逆行同化。",
+      "contemporary_sentence": "Say 'ten bikes' at a normal speed — you actually said 'tem bikes.' The /n/ became [m] because it's easier to go from bilabial [m] to bilabial [b] than from alveolar [n] to bilabial [b].",
+      "sentence_source": "日常口语",
+      "is_youth_interest": 1,
+      "interest_topic": "自我实验",
+      "youth_explanation": "你试试快速说'ten bikes'——你听到自己说的是'tem bikes'吗？你的/n/在/b/前面自动变成了/m/。原因很简单——发完/m/后直接张嘴就能发/b/(两者都只用嘴唇)，但发完/n/后要先把舌尖从齿龈缩回、再把嘴唇闭起来、再张嘴发/b/——多了一步。你的嘴巴自动选了最短路径。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "In casual speech, 'have to' is often pronounced [hæftə]. What phonological process has occurred?\n\nOptions:\n  A. Elision — the /f/ was deleted\n  B. Assimilation — /v/ became voiceless before /t/ ✓\n  C. Metathesis — the sounds switched positions\n  D. Epenthesis — a new sound was inserted",
+      "correct_answer": "B — Assimilation (voicing assimilation): /v/→[f] before voiceless /t/.",
+      "explanation": "/v/→[f]是特征的改变(从浊到清)，而不是消失——所以不是elision。是/t/的清音特征向后传播到/v/上——逆行同化。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "A「Elision — the /f/ was deleted」",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "仔细听[hæftə]——你听到了[f]的声音吗？听到了！所以[f]没有被删除。原来的/v/变成了[f]，不是消失了。改变=Assimilation；消失=Elision。测试方法：原来位置还能听到声音吗？能→同化；不能→省略。"
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "比较清浊同化(have to→[hæftə])和部位同化(good morning→[ɡʊm mɔːnɪŋ])。它们各自启动的条件是什么？为什么一个跨词边界而另一个可以跨越词边界？",
+      "correct_answer": "清浊同化(have to→[hæftə])：触发条件是清塞音/t/后向传播其[-voice]特征到前接的浊擦音/v/上——发生在同一个紧密连接的语法结构内(情态动词have to)。部位同化(good morning→[ɡʊm mɔːnɪŋ])：触发条件是双唇鼻音/m/前向传播其[+bilabial]特征到前接的齿龈塞音/d/上——跨词边界发生，因为/m/在正常的口语节奏中紧密跟随/d/（两词之间几乎没有停顿）。两种同化都可以跨词边界，只是清浊同化对触发环境的语音紧密程度要求更高——因为清浊特征比部位特征更'本质'地编码了辅音的声源模式（声带振vs不振），改变它要承受更大的感知代价。",
+      "explanation": "高质量对比题——区分两种同化类型的触发条件和跨边界能力。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "在短语'tem bikes'(ten bikes)和'good morning'[ɡʊm mɔːnɪŋ]中，发生了什么共同的音系过程？请具体描述该过程在每种情况下如何运作。两者的触发条件有何异同？",
+      "correct_answer": "两者都发生了逆行部位同化(regressive place assimilation)：后一个音的部位特征向前传播到前一个音。(1)'ten bikes'→[tɛm‿baɪks]：齿龈鼻音/n/被双唇塞音/b/的[+bilabial]特征同化→变为双唇鼻音[m]。触发条件：/n/在/b/前→避免齿龈到双唇的舌位跳跃。(2)'good morning'→[ɡʊm‿mɔːnɪŋ]：齿龈塞音/d/被双唇鼻音/m/的[+bilabial,+nasal]特征同化→变为双唇鼻音[m]。触发条件：/d/在/m/前→避免齿龈到双唇的切换+同化为鼻音使过渡更流畅。两者的共同点：(1)都是逆行同化（后面的/b,m/影响前面的/n,d/）；(2)都共享[+bilabial]目标；(3)都是减少发音器官跨区切换的策略。不同点：(1)'ten bikes'中的/n/仅接收了[+bilabial]而保留了[+nasal]；'good morning'中的/d/不仅接收了[+bilabial]还接收了[+nasal]。（2）前者是跨词边界同化，后者是同化和可能的省略一起发生。",
+      "explanation": "此题要求学生对比两个同化案例，识别共同机制和触发条件的差异——从表面不同的现象中抽象出同一音系规则。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "只说'发生了同化'而没有具体描述过程",
+          "error_type": "underapplication",
+          "frequency": "Very High",
+          "corrective_feedback": "'发生了同化'只是说出了规则名称——你需要描述(1)哪个音被哪个音同化了(2)什么特征被传播了(3)结果是什么(4)为什么这会让发音更高效？语言学解释不能停留在'贴标签'——要描述具体机制。"
+        }
+      ]
+    }
+  ]
+}

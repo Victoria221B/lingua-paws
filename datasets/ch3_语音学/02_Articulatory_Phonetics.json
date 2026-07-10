@@ -1,0 +1,68 @@
+{
+  "concept_id": 2,
+  "name_en": "Articulatory Phonetics",
+  "name_zh": "发音语音学",
+  "definition_en": "Articulatory phonetics is the branch of phonetics that studies how speech sounds are produced (articulated) by the vocal organs — the tongue, lips, teeth, alveolar ridge, hard palate, velum (soft palate), uvula, pharynx, larynx, and vocal folds. It classifies consonants according to three dimensions: voicing (vocal fold vibration), place of articulation (where in the vocal tract the constriction occurs), and manner of articulation (how the airstream is modified).",
+  "definition_zh": "发音语音学是语音学中研究语音如何由发音器官产生的分支。发音器官包括舌、唇、齿、齿龈、硬腭、软腭（小舌）、悬雍垂、咽、喉和声带。辅音按三个维度分类：清浊（声带是否振动）、发音部位（声道中阻塞发生在哪里）、发音方法（气流被如何改变）。这三个维度构成了描述任何人类语言辅音的完备坐标体系。",
+  "mnemonic": "发音语音学的核心是「三维定位法」——想精确描述任何一个辅音，你只需要回答三个问题：①声带振不振？（Voicing清浊）②哪里堵？（Place部位，从前到后7站）③怎么堵？（Manner方法，6种模式）。就像快递地址=省+市+街道，辅音=清浊+部位+方法。",
+  "story": "1850年代，爱迪生发明留声机之前，语音学家只能靠耳朵和文字描述来记录发音。法国神父Rousselot被称为「实验语音学之父」——他在巴黎天主教大学建立了世界上第一个语音学实验室，用鼓纹记录仪(kymograph)测量发音时的气流和声带振动。今天，我们用实时MRI扫描仪拍摄发音时舌头在口腔中移动的动态影像——舌头像一只灵活的章鱼，以毫秒级的精度在口腔空间中跳舞。",
+  "application_scenario": "发音语音学是语言康复治疗的基石。语言治疗师需要精确知道患者哪个发音动作出了问题——是软腭无法上抬导致鼻音过重？是否尖无法抬到齿龈导致/l/发不准？口腔外科手术前，医生用发音语音学评估手术对发音功能的影响。在AI语音合成中，发音语音学参数驱动虚拟人说话时的口型和舌头动画。",
+  "analogies": [
+    {
+      "text": "发音语音学就像舞蹈教程——不是关心舞姿看起来美不美（声学）、也不是观众怎么感受（听觉），而是专注于你的手脚每个关节怎么动、肌肉怎么发力。发音语音学老师就是一个「舌头私教」，告诉你舌尖该碰到哪里、声带什么时候开始振动。",
+      "type": "daily_life"
+    },
+    {
+      "text": "发音语音学的三维分类体系像3D打印机的坐标系——X轴=发音部位（前后），Y轴=发音方法（开合），Z轴=清浊（振动）。任何一个辅音都可以在这个三维空间中找到唯一的坐标位置。[t]=X:齿龈, Y:塞音, Z:清(不振动)。有了这个坐标系，世界上任何语言的任何辅音都可以被精准定位和复现。",
+      "type": "cross_discipline"
+    },
+    {
+      "text": "电影《国王的演讲》中，语言治疗师Lionel Logue做的全部工作就是发音语音学的实战应用——他教乔治六世怎么滚动舌头发出/r/、怎么放松喉部肌肉避免口吃、怎么控制呼吸气流来延长流畅的发声。那个经典的「滚舌练习」就是典型的发音语音学训练。",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "发音器官矢状面图",
+      "meaning_zh": "人类头部侧面解剖图，标注了从唇到喉的完整发音管道——鼻腔、口腔、舌、硬腭、软腭、齿龈、悬雍垂、咽、会厌、声带、喉。这是发音语音学最基本的「地图」。",
+      "part_of_speech": "名词短语",
+      "morpheme_breakdown": "矢状面 = sagittal section（正中纵切面）",
+      "contemporary_sentence": "打开任何一本语音学教材的第一章，你看到的那个「人头侧面图」就是发音器官矢状面图——语音学所有讨论的起点。",
+      "sentence_source": "语音学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "舌尖 (tongue tip / apex)",
+      "meaning_zh": "舌头最前端的1厘米——英语中[t][d][s][z][n][l][r]七个辅音的发音都依赖它接触或接近齿龈。发音语音学中最高频的发音器官。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "舌（tongue）+ 尖（tip）",
+      "contemporary_sentence": "试着只用舌尖的动作来切换 'la la la' 和 'na na na'——[l]是舌尖两侧漏气，[n]是舌尖封锁让气从鼻子里逃。同一个舌尖位置，不同的通道选择，不同的音。",
+      "sentence_source": "发音练习",
+      "is_youth_interest": 1,
+      "interest_topic": "身体实验",
+      "youth_explanation": "舌尖是你口腔里最灵活的部位——这也是为什么英语中最多的辅音（齿龈音系列）都在舌尖位置。你的舌尖像一个打了七年工的熟练打字员，每天毫秒级定位，你却从没意识过它的存在。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "In articulatory phonetics, consonants are classified along how many dimensions? What are they?\n\nOptions:\n  A. Two: height and backness\n  B. Three: voicing, place, and manner (✓ correct)\n  C. Four: voicing, place, manner, and rounding\n  D. Two: oral and nasal",
+      "correct_answer": "Three dimensions: voicing, place of articulation, and manner of articulation.",
+      "explanation": "Every consonant can be uniquely identified by stating: (1) whether the vocal folds vibrate (voiced or voiceless), (2) where in the vocal tract the constriction is made (place — bilabial, alveolar, velar, etc.), and (3) how the airflow is modified (manner — stop, fricative, nasal, etc.). For example, [s] = voiceless + alveolar + fricative.",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "A「Two: height and backness」",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "Height and backness are the dimensions used to describe VOWELS, not consonants. Vowels use: height (high/mid/low), backness (front/central/back), and roundedness. Consonants use: voicing, place, and manner. Two different classification systems for two different sound types."
+        }
+      ]
+    }
+  ]
+}

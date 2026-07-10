@@ -1,0 +1,83 @@
+{
+  "concept_id": 12,
+  "name_en": "Onset",
+  "name_zh": "节首",
+  "definition_en": "The onset is the part of a syllable before the nucleus (typically the vowel). It consists of zero, one, two, or (in English) up to three consonants. In English, three-consonant onsets follow a strict template: /s/ + voiceless stop + liquid or glide. E.g., /spl-/(splash), /str-/(string), /skw-/(square).",
+  "definition_zh": "节首是音节中韵核（通常是元音）之前的部分。可包含零至三个辅音。英语三辅音节首遵循严格模板：/s/+清塞音+流音/滑音。如/spl-/(splash)、/str-/(string)。",
+  "mnemonic": "Onset→'On'+'set'=放在元音前面的辅音'开场白'。像一首歌的前奏——元音开唱之前可能有几小节的鼓点和吉他。节首可以是零('at')到三辅音('splash'的/spl-/)。记住英语三辅音节首的黄金公式：/s/+清塞音+流音/滑音。",
+  "story": "英语节首最多3辅音，且必须遵循'清擦音+清塞音+滑音/流音'配列。日语不允许任何辅音丛——'string'到日语里变成'sutoringu'(6个音节)。日语母语者在英语发音中遇到辅音丛时本能地插入元音——这不是'发音不准'，而是日语音系系统中音节模板(CV)不允许辅音丛的存在。",
+  "application_scenario": "语音游戏——'音节构建挑战'：系统给出韵核元音和辅音选项，学生需选择能构成合法英语节首的辅音组合（如/spl-/合法，*/sbr-/不合法）。",
+  "analogies": [
+    {
+      "text": "Onset像歌曲的前奏(intro)——元音'开唱'之前那段可有可无的器乐铺垫。'at'=没有intro直接开唱（零节首）；'cat'=一个鼓点后开唱；'splash'=三个鼓点密集铺垫后才开唱。",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "zero onset: 'at' /æt/",
+      "meaning_zh": "零节首——音节直接由韵核元音开始，没有任何辅音前导。",
+      "part_of_speech": "介词",
+      "morpheme_breakdown": "无onset → 仅nucleus /æ/ + coda /t/",
+      "contemporary_sentence": "",
+      "sentence_source": "",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "CCC onset: 'splash' /splæʃ/",
+      "meaning_zh": "英语合法三辅音节首——/s/+/p/+/l/。遵循'擦音+塞音+流音'模板。",
+      "part_of_speech": "动词",
+      "morpheme_breakdown": "Onset=/spl-/: /s/(清擦音)+/p/(清塞音)+/l/(流音)",
+      "contemporary_sentence": "The /spl-/ onset follows the strict English CCC onset template: voiceless fricative + voiceless stop + liquid.",
+      "sentence_source": "音系学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Japanese 'sutoringu' ← English 'string' — onset CCC→CVCVCVCV",
+      "meaning_zh": "英语的CCCV节首/str-/在日语中被拆解为四个CV音节。日语音位配列禁止辅音丛——每个辅音必须形成独立的CV音节。",
+      "part_of_speech": "借词",
+      "morpheme_breakdown": "/strɪŋ/(1音节)→su-to-ri-n-gu(5音节)。每个辅音被赋予一个元音。",
+      "contemporary_sentence": "English 'string'→Japanese 'sutoringu' — one syllable becomes five. Every consonant in the English onset cluster gets its own CV syllable in Japanese.",
+      "sentence_source": "借词语音学",
+      "is_youth_interest": 1,
+      "interest_topic": "日语/动漫",
+      "youth_explanation": "'String'这个词到日语里为什么变成了'sutoringu'？因为日语音节结构不允许三个辅音抱团当节首——每一个辅音都必须配上自己的'伴侣元音'，形成独立的CV音节。一个英语音节→五个日语音节。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "What is the maximum number of consonants allowed in an English syllable onset?\n\nOptions:\n  A. Two\n  B. Four\n  C. Three ✓\n  D. Unlimited",
+      "correct_answer": "C — Three. English CCC onsets follow the template: /s/ + voiceless stop + liquid/glide. E.g., /spl-/, /str-/, /skw-/.",
+      "explanation": "三辅音节首是英语的最大节首。必须遵循/s/+清塞音+流音/滑音模板——任何偏离组合(*/sbr-/,*/sfr-/)都是非法的。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "In English, the CCC onset template requires the first consonant to be ____, the second to be a ____ stop, and the third to be a ____ or ____.",
+      "correct_answer": "/s/; voiceless(清); liquid(流音); glide(滑音)",
+      "explanation": "黄金公式：/s/+[-voice,-continuant](清塞音)+[+sonorant,-nasal](流音或滑音)。如splash,spring,string,scream,square,skewer。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "为什么*/sbr-/,*/sgr-/,*/sfr-/不是合法的英语节首？请用发音方法和音系特征解释。",
+      "correct_answer": "英语CCC节首的第二音位必须是[-voice,-continuant]（清塞音）。/b/和/g/是浊塞音([+voice])——不满足[-voice]需求。/f/是擦音([+continuant])——不满足[-continuant]需求。音位配列规则不是关于'这三个特定的音不能出现在这里'——而是关于'这个位置只能由具备特征集合[-voice,-continuant]的自然类成员填充'。这就是为什么我们需要特征理论和自然类概念的精确解释能力。",
+      "explanation": "一个好答案应引用自然类和区别性特征的概念——而非仅列举非法音位。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

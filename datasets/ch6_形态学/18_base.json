@@ -1,0 +1,59 @@
+{
+  "concept_id": 18,
+  "name_en": "Base",
+  "name_zh": "词基",
+  "definition_en": "Any form (root or stem) to which an affix of any kind can be attached. The most general term. In 'international,' 'nation' is the root, 'national' is the base for 'inter-.' Every root can be a base but not every base is a root.",
+  "definition_zh": "任何可以附着任何种类词缀的形式。最通用的术语。在 'international' 中，'nation' 是词根，'national' 是 'inter-' 的词基。每个词根都可以是词基，但并非每个词基都是词根。",
+  "mnemonic": "Like bases in baseball. The runner (affix) can land on first, second, or third base. An affix can attach to a root-base, a stem-base, or a derived-base.",
+  "story": "In 'nationalization': base for '-ation' is 'nationalize'; base for '-ize' is 'national'; base for '-al' is 'nation' (root). Word formation is recursive - each new form serves as the base for the next affix.",
+  "application_scenario": "When parsing 'antidisestablishmentarianism,' work through layers: establish (root) -> disestablish -> disestablishment -> disestablishmentarian -> disestablishmentarianism -> antidisestablishmentarianism. Each step uses the previous form as base.",
+  "analogies": [],
+  "examples": [
+    {
+      "word_form": "National (in 'international')",
+      "meaning_zh": "国家的（词基）",
+      "part_of_speech": "Adjective (base)",
+      "morpheme_breakdown": "nation (root/base) + -al -> national (base for 'inter-') + inter- -> international",
+      "contemporary_sentence": "She works for an international organization based in Geneva.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "'National' functions as base for 'inter-.' But 'national' itself was formed from base 'nation' + '-al.' Recursive base property enables long words.",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "short_answer",
+      "question_text": "In the word 'internationalization,' identify: (a) the root, (b) the base for -ize, (c) the base for -ation, (d) the base for inter-. Explain why 'base' is the most general of the three terms (root, stem, base).",
+      "correct_answer": "(a) Root: nation\n(b) Base for -ize: international (inter- + national)\n(c) Base for -ation: internationalize (international + -ize)\n(d) Base for inter-: national (nation + -al)\n\n'Base' is the most general term because ANY form to which an affix attaches is a base — whether it's a root, a stem, or an already-derived word. The word is built in layers: nation (root) → national (+ -al) → international (+ inter-) → internationalize (+ -ize) → internationalization (+ -ation). At each step, the current form serves as the base for the next affix. Every root can be a base, every stem can be a base, but NOT every base is a root (e.g., 'international' is a base for -ize but it's certainly not the root). The term 'base' simply means 'attachment point for an affix' — it doesn't specify what kind of form it is.",
+      "explanation": "The root-stem-base distinction is one of the trickiest in morphology. Think of it as layers — the word 'internationalization' is built step by step: nation (root) → national (nation + -al) → international (inter- + national) → internationalize (international + -ize) → internationalization (internationalize + -ation). At each step, the current form is the BASE for the next affix. Root = deepest layer, irreducible core. Stem = root + derivational affixes, ready for inflectional affixes. Base = any layer at all, as long as an affix is about to attach to it. In the tree analogy: root is underground, stem is what flowers grow from, and base is any branch where a new bud can form.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    },
+    {
+      "question_type": "identification",
+      "question_text": "In the word 'teachers,' identify the base for EACH affix:\n(a) the base for -er\n(b) the base for -s\n\nNow consider 'unkindness.' Identify:\n(c) the base for -ness\n(d) the base for un-\n\nWhat pattern do you notice about what can serve as a base?",
+      "correct_answer": "(a) Base for -er: teach (the root)\n(b) Base for -s: teacher (the stem = root + -er)\n(c) Base for -ness: unkind (already has a prefix but no suffix yet)\n(d) Base for un-: kind (the root — un- attaches directly to the root)\n\nPattern: A base can be ANYTHING — a bare root (teach, kind), a root-plus-prefix form (unkind), or a root-plus-suffix form (teacher). There is no restriction that a base must be a root or must be a stem. The term 'base' simply describes the form that exists at the moment before the next affix is added. This is why 'base' is the most general term — it captures the recursive, step-by-step nature of word formation.",
+      "explanation": "This exercise illustrates the recursive nature of morphological derivation: each step creates a new form, which then serves as the base for the next step. In 'teachers': Step 1: teach (root/base) + -er → teacher (new base). Step 2: teacher (base) + -s → teachers. In 'unkindness': Step 1: kind (root/base) + un- → unkind (new base). Step 2: unkind (base) + -ness → unkindness. At each step, the current form is the base — no matter what its internal structure is.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    }
+  ]
+}

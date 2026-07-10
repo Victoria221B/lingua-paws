@@ -1,0 +1,101 @@
+{
+  "concept_id": 3,
+  "name_en": "Phone",
+  "name_zh": "音素",
+  "definition_en": "A phone is a physically produced speech sound — an actual, concrete realization of a sound — represented between square brackets [ ]. Phones are the physical tokens of abstract phonemes. Unlike phonemes, phones do not carry contrastive meaning by themselves; a single phoneme may correspond to infinitely many phones (each utterance is always slightly different), but all these phones are grouped into one phoneme by the listener's phonological system.",
+  "definition_zh": "音素是物理上发出的语音——声音的实际、具体实现——用方括号 [ ] 标记。音素是抽象音位的物理实例。与音位不同，音素本身不承担辨义功能——一个音位可以对应无限多个音素（每次发音都略有不同），但所有这些音素都被听者的音系系统归入同一个音位。没有两个人、甚至没有同一个人的两次发音会产生完全相同的phone。",
+  "mnemonic": "Phone → 就像具体的手写笔迹。你写100次字母'a'——每次写出来的形状都略有不同（墨迹的深浅、弯曲的弧度），但你大脑看到的所有这些a都自动归为同一个字母'a'。同样，每次你说/t/都产生一个稍微不同的phone——但所有听者的大脑都将它映射到同一个音位/t/。记住：[ ] 方括号=真实的声波(Phone)，/ / 斜线=大脑中的类别(Phoneme)。",
+  "story": "语言学家Peter Ladefoged曾用高速X光摄影拍摄人们发不同元音时舌头在口腔中的实时位置。他发现没有人两次发出完全相同的[i]——舌头位置总有微米级的差异。但听者永远把这些略有不同的声音全部正确识别为/iː/。这就是Phone与Phoneme的深刻区别：Phone是无穷无尽的物理变异，Phoneme是大脑对无穷变异进行'削峰填谷'后形成的稳定范畴。这也是语音识别系统面临的核心挑战——机器必须学会像人脑一样忽略无关的声学变异而提取出音位信息。",
+  "application_scenario": "ASR语音识别（如Whisper）的核心任务就是将无限变化的phone映射到有限的音位类别——这个过程叫做'声学建模'。传统方法用GMM-HMM（高斯混合模型-隐马尔可夫模型）对每个音位的phone分布进行概率建模，现代方法用端到端深度学习直接从phone级别的声学特征预测音位序列。",
+  "analogies": [
+    {
+      "text": "Phone像每一个具体的手写笔迹——你写100次'a'都不完全一样，但在任何读者眼中它们都是字母a。同样，你说100次/t/都产生略微不同的phone，但任何英语听者都将它们识别为同一个/t/。",
+      "type": "daily_life"
+    },
+    {
+      "text": "Phone之于Phoneme = 像素之于数字。一张数字照片(/t/)由无限个像素([t₁][t₂][t₃]...)组成，每个像素略有色差，但人眼看到的是一个统一的图像。Phonology就是人脑的'图像识别算法'——它在毫秒级从phone的海洋中重构出音位。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "[tʰɑp] (top) vs [stɑp] (stop)",
+      "meaning_zh": "同一个/t/音位的两个不同phone——[tʰ]是送气的物理实现（词首），[t]是不送气的物理实现（/s/后）。听者将两者都识别为/t/。",
+      "part_of_speech": "辅音对",
+      "morpheme_breakdown": "[tʰ]和[t]是同一音位/t/的不同物理实例",
+      "contemporary_sentence": "Hold a tissue in front of your mouth. Say 'top' — the tissue moves (the phone [tʰ] has aspiration). Say 'stop' — the tissue stays still (the phone [t] has no aspiration).",
+      "sentence_source": "语音学实验",
+      "is_youth_interest": 1,
+      "interest_topic": "科学DIY",
+      "youth_explanation": "用一张纸巾就能看到音素的差异——声带没有振动，但top的气流比stop强，因为top的[t]是送气的phone而stop的[t]是不送气的phone。同一个音位/t/，两个肉眼可见差异的物理实现。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "[p] in 'pit' [pʰɪt] vs [p] in 'spit' [spɪt]",
+      "meaning_zh": "同一个/p/音位的两个不同phone——送气[pʰ]和不送气[p]。在物理上是两个声音，在音系上属于同一个音位。",
+      "part_of_speech": "辅音对",
+      "morpheme_breakdown": "[pʰ]=phone1 /p/; [p]=phone2 /p/。两个phone→一个phoneme。",
+      "contemporary_sentence": "Record yourself saying 'pit' and 'spit' on your phone, then look at the waveform. The [p] in 'spit' has no aspiration burst — but your brain still hears it as /p/.",
+      "sentence_source": "手机实验",
+      "is_youth_interest": 1,
+      "interest_topic": "手机实验",
+      "youth_explanation": "用你手机上的录音App(任何一款都行)录下'pit'和'spit'——然后看波形图。'pit'的[p]有一个明显的爆破尖峰，'spit'的[p]没有。但你的耳朵听到的都是/p/。你的大脑是世界上最强大的音位归一化处理器。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "[i] each time you say 'me' — never identical phones",
+      "meaning_zh": "每次说'me'中的[i]都是不同的phone——因为你的舌头位置、声带张力、气流速度每次都有微米级差异。但每一次都被听者识别为同一个音位/iː/。",
+      "part_of_speech": "元音",
+      "morpheme_breakdown": "每次发/i/都是物理上不同的phone→但都被听者归类为/iː/音位。",
+      "contemporary_sentence": "High-speed X-ray footage shows that no human has ever produced the exact same [i] twice. The tongue is off by micrometers each time. Yet listeners never notice — their brains are built to ignore phonetic micro-variation.",
+      "sentence_source": "语音学研究",
+      "is_youth_interest": 1,
+      "interest_topic": "身体科学",
+      "youth_explanation": "高速X光摄影证明——你从来没有两次发出过完全相同的[i]音！舌头的微米级误差每次都在变化。但听众从来没有注意到过——因为你听者的脑子自动把这些微观差异全部'削平'了。你是用抽象的音位类别在听，不是在用物理声波在听。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "In phonology, the notation [tʰ] (as in 'top') represents a ____, while /t/ represents a ____.\n\nOptions:\n  A. phoneme / phone\n  B. phone / phoneme ✓\n  C. allophone / phoneme\n  D. phoneme / allophone",
+      "correct_answer": "B — [tʰ] is a phone (a specific physical pronunciation with aspiration), while /t/ is a phoneme (the abstract mental category that groups together [tʰ], [t], [ɾ], [t̚], and [ʔ]).",
+      "explanation": "[tʰ]是一个具体的物理发音实例(phone)，有送气。而/t/是一个抽象的心理类别(phoneme)，它包含了送气、不送气、闪音化、无闻除阻、声门化等所有变体。方括号=phone(物理)，斜线=phoneme(心理)。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "D「phoneme / allophone」",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "[tʰ]不是一个音位变体(allophone)吗？是的——[tʰ]既是一个phone（具体的物理发音），也同时是/t/的一个allophone（在'词首'这一特定环境下出现的变体）。但本题考察的是[tʰ]作为物理实现(phone)与/t/作为抽象类别(phoneme)之间的对比——这是phone/phoneme两个层次的区分，不是allophone/phoneme的区分。"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which of the following is a PHONE, not a PHONEME?\n\nOptions:\n  A. /t/ — the abstract mental category of 't'\n  B. [tʰ] — the aspirated [t] in 'top' ✓\n  C. /p/ — the phoneme that distinguishes 'pat' from 'bat'\n  D. /m/ — the bilabial nasal phoneme in 'mom'",
+      "correct_answer": "B — [tʰ] (aspirated [t] in 'top') is a specific physical pronunciation — a phone. /t/ (abstract mental category) would be a phoneme.",
+      "explanation": "[tʰ]有方括号——它是具体的物理实现，是一个phone。/t/有斜线——它是抽象的音位类别。一个音位可以对应多个phone（送气、不送气、闪音、无闻除阻、声门化）。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "A「选择/t/」",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "注意符——/t/用斜线标记，这是音位(phoneme)的标记方式。音素(phone)用方括号标记。所以[tʰ]是phone，/t/是phoneme。标记方式本身就是答案。"
+        }
+      ]
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "A single phoneme /t/ corresponds to ____ (one/many/infinite) phone(s). This relationship is called the ____ distinction.",
+      "correct_answer": "many/infinite; type-token(类型-实例)",
+      "explanation": "一个音位（类型/type）对应无穷多个phone（实例/token）。这是语言学中type-token区分的经典案例——每次你发出/t/都是一个新的、物理上独一无二的token，但它们全被归类为同一个type。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

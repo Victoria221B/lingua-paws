@@ -1,0 +1,41 @@
+{
+  "concept_id": 10,
+  "name_en": "Morphology",
+  "name_zh": "形态学",
+  "definition_en": "The study of the internal structure of words and the rules by which words are formed. Morphology analyzes how morphemes - the smallest meaningful units of language - combine to form words.",
+  "definition_zh": "研究词语内部结构以及词语构成规则的学科。形态学分析语素（语言中最小的有意义单位）如何组合形成词语。",
+  "mnemonic": "Words are like buildings. Phonetics studies bricks (sounds), phonology studies brick arrangement, morphology studies rooms and floors (word structure), syntax studies the whole building.",
+  "story": "'Morphology' comes from Greek 'morphe' (form) + 'logos' (study). Goethe coined it in biology; 19th-century linguists borrowed it. Bloomfield established the morpheme as the fundamental unit of morphological analysis.",
+  "application_scenario": "Breaking down 'antidisestablishmentarianism' into anti-dis-establish-ment-arian-ism is morphological analysis. Essential for NLP, spell-checkers, and machine translation.",
+  "analogies": [
+    {
+      "text": "Just as architects study how bricks and beams combine to form rooms and buildings, morphologists study how morphemes combine to form words. The architect knows what structures are stable; the morphologist knows what word structures are grammatical.",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Antidisestablishmentarianism",
+      "meaning_zh": "反对废除国教制度主义",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "anti- + dis- + establish + -ment + -arian + -ism",
+      "contemporary_sentence": "Antidisestablishmentarianism is often cited as one of the longest non-technical words in English.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Perfect demonstration of morphological complexity: a single root ('establish') expanded through multiple layers of affixation, each contributing a specific meaning.",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "short_answer",
+      "question_text": "What is reduplication?",
+      "correct_answer": "Reduplication is the process of repeating all or part of a form to indicate grammatical or semantic changes — for example, marking that a noun is plural or that a verb is in the future tense.",
+      "explanation": "Reduplication is a morphological process found in many languages (though rare in English outside of echo words like 'itsy-bitsy' and contrastive reduplication like 'Do you LIKE-like him?'). Examples: Ilocano tawtáwa 'windows' (from táwa 'window' — full reduplication for plural), Tagalog bibili 'will buy' (from bili 'buy' — partial reduplication for future). English has marginal examples like 'bye-bye' (baby talk) and contrastive reduplication for emphasis. This process is fundamentally different from affixation because it copies phonological material rather than adding new segments.",
+      "points": 2,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

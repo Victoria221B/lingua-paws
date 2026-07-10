@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Welcome to Moscow!</title>
+<link rel="stylesheet" href="../linguistic-journey/style.css">
+<style>body{overflow:hidden}</style>
+</head>
+<body>
+<div id="app"></div>
+<script>var CHAPTER=6;</script>
+<script src="../linguistic-journey/script.js"></script>
+<script>
+var _origInit = init;
+init = function() {
+  if (!ALL_DATA || ALL_DATA.length === 0) {
+    A.innerHTML = '<div style="text-align:center;padding:80px 20px"><p style="color:var(--red)">数据加载失败</p></div>';
+    return;
+  }
+  startChapter(6);
+};
+gameList = function() {
+  window.parent._playChapterMusic = true;
+  window.parent.closeGame();
+  window.parent.openChapter(6);
+};
+chapterSelect = function() { window.parent.closeGame(); };
+</script>
+</body>
+</html>

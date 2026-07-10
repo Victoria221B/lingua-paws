@@ -1,0 +1,83 @@
+{
+  "concept_id": 17,
+  "name_en": "Coarticulation",
+  "name_zh": "协同发音",
+  "definition_en": "Coarticulation is the overlapping of articulatory movements in the production of adjacent sounds during normal speech. While one sound is still being articulated, the vocal tract is already beginning to shape itself for the next sound. The two main effects are assimilation and elision.",
+  "definition_zh": "协同发音是正常语流中相邻语音的发音动作互相重叠。一个音还在发音过程中，声道已经在为下一个音做准备。两个主要效应是同化和省略。",
+  "mnemonic": "Coarticulation→Co(共同)+articulation(发音)=发音动作'叠加'。像做菜时左手关火的同时右手已经在拿盘子——动作不是严格串行的，而是时间上重叠的。这就是你每秒能发出10-15个音位的原因——串行处理永远达不到这个速度。",
+  "story": "电影配音中的音画同步问题——动画师需要为不同语言的协同发音模式调整角色的口型动画。英语的'I love you'口型动画与日语的'愛してる'完全不同——不仅因为音段不同，更因为两种语言的协同发音模式完全不同。",
+  "application_scenario": "高质量TTS的核心挑战就是协同发音建模——同一个/t/在'tea'、'stew'、'eighth'和'button'中听起来完全不同，因为它们被不同的邻居'拉偏'了。",
+  "analogies": [
+    {
+      "text": "协同发音像流水线工人——左手还在放零件的同时，右手已经伸向下一道工序。舌头和嘴唇也是在'还在发当前这个音的同时'就已经在为下一个音'做准备动作'。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "'did you' → [dɪdʒə] (coarticulation of /d/+/j/→[dʒ])",
+      "meaning_zh": "协同发音的典型产物——/d/(齿龈)受/j/(硬腭)的影响提前硬腭化，两者融合为[dʒ]。",
+      "part_of_speech": "短语",
+      "morpheme_breakdown": "did+you→/dɪd ju/→[dɪdʒə]（协同发音导致音段融合）",
+      "contemporary_sentence": "'Did you eat yet?'→'Jeet yet?' — Every generation thinks they invented casual shortcuts, but coarticulation has been compressing speech since humans started talking.",
+      "sentence_source": "日常口语",
+      "is_youth_interest": 1,
+      "interest_topic": "语言演变",
+      "youth_explanation": "年轻人说'Jeet yet?'被老一辈批评'懒'。但[d]+[j]→[dʒ]的协同发音压缩和古英语hlud→loud的本质完全一样——都是人类发音器官的高效流水线运作。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "'don't you'→[doʊntʃə]",
+      "meaning_zh": "协同发音的又一经典案例——/t/+/j/→[tʃ]。与did you→[dɪdʒə]平行——清浊版本的同一协同发音现象。",
+      "part_of_speech": "短语",
+      "morpheme_breakdown": "don't+you→/doʊnt ju/→[doʊntʃə]。/t/(齿龈塞音)+/j/(硬腭滑音)→融合为硬腭塞擦音[tʃ]。",
+      "contemporary_sentence": "'Don't you'→'Doncha' — the /t/+/j/→[tʃ] coarticulation is so universal in casual speech that 'doncha' almost deserves dictionary status.",
+      "sentence_source": "日常口语",
+      "is_youth_interest": 1,
+      "interest_topic": "日常发现",
+      "youth_explanation": "你说'don't you'的时候，实际的发音永远是'doncha'。/t/和/j/在你的嘴里自动融合成了[tʃ]——你从来没有'故意'这样做过。你的嘴巴在你还不知道音系学这个词的时候就一直在做协同发音了。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "'ten minutes'→[tɛm‿mɪnɪts]",
+      "meaning_zh": "跨词边界的部位同化——'ten'的齿龈/n/吸收后面'm'inutes'的双唇/m/的双唇特征→变成双唇音[m]。",
+      "part_of_speech": "短语",
+      "morpheme_breakdown": "ten+/n/+/m/inutes→[tɛm‿mɪnɪts]。",
+      "contemporary_sentence": "Say 'ten minutes' at normal speed. You just said 'tem minutes.' Your /n/ became [m] because the /m/ in 'minutes' reached across the word boundary and assimilated it.",
+      "sentence_source": "日常口语",
+      "is_youth_interest": 1,
+      "interest_topic": "自我实验",
+      "youth_explanation": "正常速度说'ten minutes'——你听到自己在说'tem minutes'了吗？/n/被/m/跨词同化了！连词边界都挡不住协同发音。你的舌头在两个词之间不停歇地流动——音系过程不尊重你人为画出的词典词界。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Coarticulation occurs because:\n\nOptions:\n  A. Speakers are lazy and skip sounds\n  B. Articulators move continuously and overlap in time ✓\n  C. It only happens in fast speech\n  D. It is a speech disorder",
+      "correct_answer": "B — The vocal tract moves continuously, not discretely. Articulators begin preparing for the next sound while still producing the current one.",
+      "explanation": "声道不是打字机——不是按一个键弹回来再按下一个。舌头、嘴唇、软腭在连续运动，前后音的动作在时间轴上重叠。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "The two main effects of coarticulation are ____ (one sound takes on features of its neighbor) and ____ (a sound segment is omitted entirely).",
+      "correct_answer": "assimilation(同化); elision(省略)",
+      "explanation": "协同发音→两大产物：同化（特征传递）和省略（音段消失）。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "给定短语'hand bag'→[hæm‿bæɡ]在日常口语中和'hambag'的发音。请分析这里发生的具体音系过程及其原因。",
+      "correct_answer": "发生逆行部位同化——'hand'的齿龈/n/和/d/都被后面'bag'的双唇/b/同化为双唇音——/n/→[m],/d/→[b](后者被/b/吸收/省略,导致两个[b]合并为一个延长的[bː])。最终结果[hæm‿bæɡ]。这是三重协同发音效应同时作用：(1)/n/被/b/同化为[m]——部位同化(2)/d/在/m/和/b/的夹击下被省略——这是辅音丛简化(3)两个b合并为延长的[bː]——这也是同化。这个例子展示了协同发音往往不是单独一个过程，而是多个过程同时并发、叠加的效果。",
+      "explanation": "出色的分析应识别出所有同时发生的音系过程——同化和省略经常协同发生，使音段序列大幅偏离其谨慎发音形式。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

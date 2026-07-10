@@ -1,0 +1,66 @@
+{
+  "concept_id": 19,
+  "name_en": "Vowels",
+  "name_zh": "元音",
+  "definition_en": "Vowels are speech sounds produced with a relatively free flow of air through the oral cavity — there is no obstruction or narrowing sufficient to produce audible friction. All vowels are voiced. They are classified along three dimensions: height (high, mid, low — how high the tongue body is), backness (front, central, back — how far forward or back the tongue is), and roundedness (rounded or unrounded — the shape of the lips). English vowels include [iː] (bead), [ɪ] (bid), [ɛ] (bed), [æ] (bad), [ə] (schwa — above), [ʌ] (but), [uː] (boo), [ʊ] (book), [ɔː] (born), and [ɑː] (Bob).",
+  "definition_zh": "元音是气流在口腔中相对自由地通过、没有产生可听摩擦的阻塞或窄化的语音。所有元音都是浊音。元音沿三个维度分类：高低（高、中、低——舌体的高度）、前后（前、央、后——舌头在口腔中的前后位置）、圆唇度（圆唇或不圆唇——嘴唇形状）。英语元音包括[iː](bead)、[ɪ](bid)、[ɛ](bed)、[æ](bad)、[ə](schwa/above)、[ʌ](but)、[uː](boo)、[ʊ](book)、[ɔː](born)和[ɑː](Bob)。",
+  "mnemonic": "元音=气流无障碍通过口腔，声带持续振动。记住元音四边形的四个角：左上[i]（咧嘴笑）、左下[æ]（大张嘴）、右上[u]（嘟嘴吹口哨）、右下[ɑ]（医生让你张嘴说啊——）。所有英语元音都落在这个四边形内部的某个位置。",
+  "story": "英语元音的拼写是世界上最混乱的拼写-发音对应之一——仅一个字母组合'ough'就有至少六种发音：through[uː]、though[oʊ]、tough[ʌf]、cough[ɒf]、thought[ɔː]、thorough[ə]。这不是因为英语「疯了」，而是因为在元音大推移(Great Vowel Shift, 1400-1600)期间所有长元音的发音都上移了——但1467年印刷术的引入把旧的拼写固定了下来。结果是：写法还是那个古老的写法，读音已经走了几百年。每一个学英语的人都在这几百年累积下来的正字法混乱中挣扎。",
+  "application_scenario": "元音共振峰(Formants)——F1对应舌位高低(越低F1越高)，F2对应舌位前后(越前F2越高)——是语音识别和合成中最核心的声学参数。Siri和Alexa「听」到的元音不是你舌头的位置，而是共振峰频率的数学组合。在法庭语音学中，共振峰测量可以用来判断一段录音中的元音是否与嫌疑人匹配/",
+  "analogies": [
+    {
+      "text": "元音四边形像一个音乐均衡器——高元音[i][u]=点击高频段（F1低，声音尖）；低元音[æ][ɑ]=点击低频段（F1高，声音沉）。你的舌头就是均衡器上的推子——往上推→高元音；往下拉→低元音。",
+      "type": "daily_life"
+    },
+    {
+      "text": "元音分类的三维坐标系=[x=前后, y=高低, z=圆唇]——完美对应3D建模中的坐标轴。如果你在Blender里给口腔建模，元音就是在(x,y,z)坐标空间内舌头和嘴唇的特定配置。前高不圆唇[i]=(+前, +高, -圆)，后高圆唇[u]=(-前, +高, +圆)。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "bead /biːd/ ↔ bid /bɪd/ ↔ bed /bɛd/ ↔ bad /bæd/",
+      "meaning_zh": "四个前元音的高低渐变——展示了元音四边形中沿着「前元音列」从上到下的滑动。舌位逐渐降低、下颌逐渐张开。",
+      "part_of_speech": "名词序列",
+      "morpheme_breakdown": null,
+      "contemporary_sentence": "Say 'bead, bid, bed, bad' while watching your jaw in a mirror — it drops progressively lower with each word. Your jaw position IS the vowel height.",
+      "sentence_source": "语音学课堂",
+      "is_youth_interest": 1,
+      "interest_topic": "身体实验",
+      "youth_explanation": "对着手机前置摄像头说bead→bid→bed→bad——你能不能看到你的下颌在一步步往下掉？下颌位置=元音高低。这是你可以用自拍验证的语音学定律。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "schwa [ə] in 'about', 'sofa', 'China'",
+      "meaning_zh": "非重读央元音(schwa)——英语中最常见的元音。舌头和嘴唇完全放松，像发呆时无意中发出的'呃'。只出现在非重读音节。",
+      "part_of_speech": "元音",
+      "morpheme_breakdown": "schwa = 英语中频率最高的元音（出现在所有非重读音节中）",
+      "contemporary_sentence": "The schwa is the lazy vowel — your mouth just goes to neutral. It's the sound you make when you can't remember what to say: 'uhhh...'",
+      "sentence_source": "语音学课堂",
+      "is_youth_interest": 1,
+      "interest_topic": "语言冷知识",
+      "youth_explanation": "你知道英语里最常见的元音是谁吗？不是你每天说无数次的'i'或'a'——是那个你从来没注意过的[ə]（schwa）。它藏在你说的每一个非重读音节里，像空气一样无处不在却看不见。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "fill_blank",
+      "question_text": "In terms of vowel classification, [iː] is a ____ (high/mid/low), ____ (front/central/back), ____ (rounded/unrounded) vowel. [uː] is a ____, ____, ____ vowel.",
+      "correct_answer": "[iː] = high, front, unrounded; [uː] = high, back, rounded",
+      "explanation": "[iː]和[uː]都是高元音（舌位最高），共享高度维度。区别在于：[iː]的舌位在最前方且双唇展开(unrounded)；[uː]的舌位在最后方且双唇收圆(rounded)。这是元音四边形两个最极点之间的对比——展示了前后和圆唇度两个独立维度。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "Why is schwa [ə] considered the most important vowel in English? Explain its distribution and function.",
+      "correct_answer": "Schwa是英语中频率最高的元音，但它有严格的功能限制：只出现在非重读音节中。它本质上是元音在失去重音后的「弱化产物」——任何完整的英语元音在失去重音后都可能被缩减为schwa。例如：'photograph'[ˈfoʊtəɡræf]中第二音节是schwa，但在'photography'[fəˈtɑɡrəfi]中重音位置改变，第一和第三音节都变成了schwa。Schwa是英语节奏(stress-timed rhythm)的核心机制——通过将非重音元音压缩为最短最省力的schwa来制造重音和非重音之间的巨大时长和音质对比。",
+      "explanation": "Schwa的存在是英语「重音时间型」节奏(stress-timed rhythm)的直接后果。英语母语者在说一句话时，只在重读音节上花时间，非重读音节全部被压缩成schwa而快速略过。这就是为什么英语母语者的正常语速听起来这么快——不是因为他们每个词都快，而是他们只发了重音节的音。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

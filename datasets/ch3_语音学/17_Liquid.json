@@ -1,0 +1,53 @@
+{
+  "concept_id": 17,
+  "name_en": "Liquid",
+  "name_zh": "流音",
+  "definition_en": "A liquid is a consonant produced with a partial obstruction of the airflow in the mouth, but without creating friction. The airflow is redirected — either around the sides of the tongue (lateral liquid [l]) or over the curled tongue tip (rhotic liquid [r]). Both English liquids are voiced and produced at the alveolar place of articulation. Together with glides, they are called approximants because the articulators approach each other but do not create turbulent airflow.",
+  "definition_zh": "流音是口腔中有部分阻塞但不产生摩擦的辅音。气流被重新导向——要么绕过舌头两侧（边流音[l]），要么从卷起的舌尖上方通过（卷舌流音[r]）。英语两个流音都是浊音且都在齿龈部位发出。与滑音一起，流音被称为近音(approximants)，因为发音器官互相接近但不产生湍流。",
+  "mnemonic": "Liquid='流'动的音=气流遇到舌头这个障碍物，像水流遇到石头——不是撞上去（塞音），不是挤过去（擦音），也不是绕道鼻子（鼻音），而是优雅地绕到石头两旁([l]=边流)或从石头上方滑过([r]=卷舌流)。",
+  "story": "东亚语言学习者最著名的难关就是英语[l]/[r]的区分——日语、韩语、多数汉语方言中只有一个流音音位。日本英语学习者会把'election'和'erection'发成同一个词——在英语母语者听来这是喜剧效果，但对学习者来说这是真实的音系盲区。更有趣的是：日语中[l]和[r]之间的感知边界几乎不存在——行为实验表明，日语母语者区分英语[l]和[r]的准确率仅在60%左右（接近随机猜测），因为他们的母语音系系统从未要求他们注意这两个音的差异。这不是「听不出来」，而是「大脑从来没有学会去听」。",
+  "application_scenario": "语音识别系统在东亚市场还需要专门的[l]/[r]消歧模块——因为在中文、日语和韩语使用者的英语发音中，这两个音的声学实现高度重叠。系统不能仅凭声学模型来判断，还需要结合语言模型（这个词更可能是'election'还是'erection'？）来做出最终决定。",
+  "analogies": [
+    {
+      "text": "流音=舌头在口腔里摆出一个姿势引导水流绕过。发[l]：舌尖顶住齿龈中间，左右两侧各开一条通道让气流溜过去——像河流中间放了块石头。发[r]：舌尖卷起来靠近齿龈但不接触，气流从舌尖上方光滑的弧面滑过去——像风滑过沙丘的脊线。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "lip /lɪp/ ↔ rip /rɪp/",
+      "meaning_zh": "lip=唇(边流音[l]) vs rip=撕(卷舌流音[r])。仅以流音的类型(边音vs卷舌)区分的最小对立对。",
+      "part_of_speech": "名词/动词对",
+      "morpheme_breakdown": "l/r + ip",
+      "contemporary_sentence": "The lip/rip minimal pair is the bane of East Asian English learners — it tests the single most difficult phonological contrast in English for over a billion L1 speakers.",
+      "sentence_source": "ESL教学",
+      "is_youth_interest": 1,
+      "interest_topic": "发音挑战",
+      "youth_explanation": "lip和rip——一个舌头在齿龈堵住中间(i like licking my lips)，一个舌尖卷起不碰到(i like ripping paper)。东亚学习者最怕的英语词对，没有之一。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "clear [l] in 'light' vs dark [ɫ] in 'call'",
+      "meaning_zh": "清晰[l]（词首/元音前）vs 模糊[ɫ]/dark l（词尾/元音后）——边流音的两个主要变体。",
+      "part_of_speech": "辅音变体",
+      "morpheme_breakdown": "[l]和[ɫ]是/l/音位的两个条件变体",
+      "contemporary_sentence": "English has two [l] sounds: the 'light l' at the beginning of 'light' and the 'dark l' at the end of 'call'. Most native speakers never realize they use two different sounds until a linguist tells them.",
+      "sentence_source": "语音学课堂",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "In English, both [l] and [r] are produced at which place of articulation?\n\nOptions:\n  A. Bilabial\n  B. Dental\n  C. Alveolar (✓ correct)\n  D. Velar",
+      "correct_answer": "Alveolar",
+      "explanation": "英语的[l]和[r]都在齿龈位置发出。[l]是舌尖接触齿龈而气流从舌两侧逸出(边流音)；[r]在多数英语变体中实际上是齿龈近音[ɹ]——舌尖卷向齿龈但不接触，气流从舌面上方通过。两者共享同一个发音部位但使用不同的气流通道。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

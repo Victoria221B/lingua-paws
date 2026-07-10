@@ -1,0 +1,13 @@
+{
+  "concept_id": 6,
+  "name_en": "Labiodental",
+  "name_zh": "唇齿音",
+  "definition_en": "A consonant produced by placing the upper teeth against the lower lip. English labiodental sounds are [f] (voiceless fricative) and [v] (voiced fricative).",
+  "definition_zh": "由上齿接触下唇发出的辅音。英语唇齿音包括[f]（清擦音）和[v]（浊擦音）。英语仅有两个唇齿音，且都是擦音。",
+  "mnemonic": "Labio-(唇) + dental(齿) = 牙齿碰嘴唇。咬下唇的动作——发[f]像吹蜡烛，发[v]像嗡嗡叫。记住这个「咬唇」动作就记住了labiodental。",
+  "story": "日语中没有/v/音，日本品牌常把'V'发成'B'——'Village Vanguard'→'Birejji Banguado'。这不是日语母语者'偷懒'，而是日语音系系统中不存在唇齿浊擦音这个音位。二战后日本外来词暴增，日语甚至为此创造了一个新的假名「ヴ」(vu)来努力发这个音。一个音位可以因为语言接触而被硬生生创造出来。",
+  "application_scenario": "英语母语者可能在日常中不自觉地把/f/和/v/丢失在特定语境中——比如伦敦口音中'think'发成'fink'（齿音变唇齿音），这是发音部位前移。",
+  "analogies": [],
+  "examples": [],
+  "exercises": []
+}

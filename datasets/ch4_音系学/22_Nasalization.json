@@ -1,0 +1,83 @@
+{
+  "concept_id": 22,
+  "name_en": "Nasalization",
+  "name_zh": "鼻化",
+  "definition_en": "Nasalization is the pronunciation of a sound (typically a vowel) with air flowing through both the nose and the mouth simultaneously because the velum is lowered. In English, vowels are nasalized allophonically before nasal consonants — e.g., [æ̃] in 'man' vs. oral [æ] in 'mat'. This is non-contrastive in English but phonemic in French, Portuguese, and Polish.",
+  "definition_zh": "鼻化是软腭下降导致气流同时通过鼻腔和口腔发出某个音（通常是元音）。英语中元音在鼻辅音前被自动鼻化——如'man'中的[æ̃]vs'mat'中的口腔[æ]。鼻化在英语中属音位变体层面，在法语/葡萄牙语/波兰语中属音位层面。",
+  "mnemonic": "鼻化=口腔+鼻腔'双通道'同时开放——软腭这个'活门'在发元音的时候就提前下降了。捏住鼻子发'bean'——你会发现哪怕还没说到/n/，元音部分鼻腔就在振动。再捏住鼻子发'bead'——鼻腔全程静默。你的母语'预判'到后面有个鼻辅音，提前在元音上就开放了鼻腔——英语中鼻化是免费的，法语中鼻化是付费的（必须学会的、区分词义的）。",
+  "story": "法语中[o]vs[õ]的区别能在'beau'(帅)vs'bon'(好)中决定一句话是赞美还是误会。非法语母语者在法国餐厅点餐时说'C'est bon!'如果鼻化不到位就变成了'C'est beau!'——意思完全变了。鼻化音位是许多L2学习者的幽灵——他们可能听不出[o]和[õ]的区别，因为母语音系系统从未要求他们注意这种差异。",
+  "application_scenario": "AI发音训练中，系统通过分析音频频谱检测学习者的鼻化程度——鼻化元音在频谱上F1带宽变宽、在低频区域出现额外的鼻音共鸣峰。系统可实时反馈'你的元音鼻化程度不够，软腭需要再提前下降'。",
+  "analogies": [
+    {
+      "text": "鼻化像打喷嚏前那个不可避免的'阿——'预热——元音靠近鼻辅音时，鼻腔已经'提前开放'了，就像喷嚏来之前鼻孔已经先扩张了。英语母语者在发'man'的[æ]时，软腭就已经在向下运动为后面的[n]做准备了。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "man [mæ̃n] vs mat [mæt] — allophonic nasalization in English",
+      "meaning_zh": "鼻化[æ̃]在鼻辅音/n/前出现——英语元音在鼻辅音前自动鼻化（音位变体层面）。口腔[æ]在口辅音/t/前保持完全口腔音。",
+      "part_of_speech": "名词对",
+      "morpheme_breakdown": "man=/mæ̃n/; mat=/mæt/。[æ̃]和[æ]是同一音位/æ/的allophone。",
+      "contemporary_sentence": "Hold your nose and say 'man'—you'll feel nasal vibration even during the vowel, before /n/. Now say 'mat'—no nasal vibration. Your brain anticipated the nasal consonant.",
+      "sentence_source": "语音学实验",
+      "is_youth_interest": 1,
+      "interest_topic": "身体实验",
+      "youth_explanation": "捏住鼻子说'man'——在你还说在元音部分的时候鼻腔就已经在嗡嗡响了！你的大脑提前知道/n/要来了，所以在元音阶段就'预开放'了鼻腔。你的大脑是一个预判机。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "French: beau [bo]'帅' ↔ bon [bõ]'好' — phonemic nasalization",
+      "meaning_zh": "法语的音位性鼻化——口腔[o]和鼻化[õ]区分词义。",
+      "part_of_speech": "形容词对",
+      "morpheme_breakdown": "beau和bon。鼻化在法语中是区别性特征。",
+      "contemporary_sentence": "In French, [o]vs[õ] is the difference between 'handsome' and 'delicious.' English speakers learning French often fail to hear this phonemic distinction.",
+      "sentence_source": "L2学习",
+      "is_youth_interest": 1,
+      "interest_topic": "语言学习",
+      "youth_explanation": "学法语时bon(好)和beau(帅)的差别就在鼻化上。你对法国朋友说'C'est beau!'但你想说的是'C'est bon!'——鼻子漏了一点点气，意思就跑了。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Portuguese: 'mão'[mɐ̃w̃]'hand' vs 'mau'[maw]'bad'",
+      "meaning_zh": "葡萄牙语的音位性鼻化——鼻化元音[ɐ̃]和口腔元音[a]区分词义。与法语一样，鼻化在葡语中是音位特征。",
+      "part_of_speech": "名词/形容词对",
+      "morpheme_breakdown": "mão(手,鼻化[ɐ̃]) vs mau(坏的,口腔[a])。鼻化=区别性特征。",
+      "contemporary_sentence": "In Portuguese, 'mão'(hand) and 'mau'(bad) differ only in nasalization — the difference between reaching out to help and calling someone evil.",
+      "sentence_source": "葡语学习",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "In English, vowel nasalization is:\n\nOptions:\n  A. Phonemic — nasalized vowels distinguish word meanings\n  B. Non-existent — English has no nasalized vowels\n  C. Allophonic — it occurs before nasal consonants but is non-contrastive ✓\n  D. Orthographic — it only exists in spelling",
+      "correct_answer": "C — Allophonic — it occurs automatically before nasal consonants but does not distinguish word meanings.",
+      "explanation": "英语鼻化=音位变体层面——自动发生但不区分词义。找不到仅以鼻化元音vs口腔元音区分的英语最小对立对（不像法语beau/bon）。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "Nasalization occurs when the ____ is lowered, allowing air to flow through both the ____ and ____ cavities simultaneously. In English, vowels are nasalized before ____ consonants (e.g., [æ̃] in 'man').",
+      "correct_answer": "velum/soft palate(软腭); oral(口腔); nasal(鼻腔); nasal(鼻)",
+      "explanation": "鼻化的生理机制=软腭下降+口腔鼻腔同时开放。英语鼻化=鼻辅音前的自动伴随效应。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "一个英语母语者搬到巴西学葡萄牙语，在区分'mão'(手)和'mau'(坏的)时遇到巨大困难。请用音系学概念解释原因。",
+      "correct_answer": "英语母语者的音系系统中鼻化是音位变体层面的特征——[æ̃]和[æ]在英语中不区分词义，它们被大脑自动归为'同一个音'。在英语的整个语言习得关键期内，这位学习者的听觉皮层从未被训练去将鼻化作为独立的区别性特征来编码——鼻化在原语音系统中是'不重要的附加信息'。当该学习者接触葡萄牙语时，他必须：(1)意识到鼻化在葡萄牙语中是音位(2)建立口腔-鼻化元音之间的感知边界(3)在发音层面上准确控制软腭下降的时机以产生目标语言的鼻化对比。这是成人L2语音习得中最困难的挑战之一——重建婴儿期被修剪掉的感知区分。",
+      "explanation": "这道题融合了音位变体vs音位、关键期假说、感知窄化(perceptual narrowing)和L2语音习得——是综合应用音系学概念的优良测试题。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

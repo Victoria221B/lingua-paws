@@ -1,0 +1,119 @@
+{
+  "concept_id": 23,
+  "name_en": "Inflectional Morphology",
+  "name_zh": "屈折形态学",
+  "definition_en": "The branch of morphology dealing with grammatical categories: number, tense, aspect, person, case, gender. Inflectional affixes do NOT create new lexemes; they produce different word-forms of the same lexeme. English has only eight inflectional affixes.",
+  "definition_zh": "形态学中研究语法范畴（数、时态、体、人称、格、性）的分支。屈折词缀不创造新词位，只产生同一词位的不同词形。英语仅有八个屈折词缀。",
+  "mnemonic": "Like adjusting your posture. Same person different positions: stand (present), sit (progressive), lean (past). 'walks,' 'walking,' 'walked' are different postures of WALK.",
+  "story": "Old English had rich inflections with elaborate case endings. Language contact and natural change eroded most inflections. Modern English is weakly inflected (analytic) compared to Russian or Latin, relying on word order rather than case endings.",
+  "application_scenario": "English's 8 inflections: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Limited inflection means heavy reliance on auxiliaries and word order.",
+  "analogies": [],
+  "examples": [
+    {
+      "word_form": "Walked",
+      "meaning_zh": "走了",
+      "part_of_speech": "Verb (past tense)",
+      "morpheme_breakdown": "walk (root) + -ed (inflectional: past tense)",
+      "contemporary_sentence": "We walked through the park after dinner.",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "Not a new word - just past tense of WALK. Defining property of inflection: produces different grammatical forms of the SAME lexeme. Compare with 'walker' (derivational, new lexeme).",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Children's",
+      "meaning_zh": "孩子们的",
+      "part_of_speech": "Noun (plural possessive)",
+      "morpheme_breakdown": "child (root) + -ren (irregular plural) + -'s (possessive)",
+      "contemporary_sentence": "The children's books are on that shelf.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Two inflectional suffixes stacked: plural (-ren) before possessive (-'s). Fixed order in English. Also shows irregular allomorphy.",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "identification",
+      "question_text": "What are the inflectional morphemes in these expressions?\n(a) Have you eaten yet?\n(b) Do you know how long I've been waiting?\n(c) She's younger than me and always dresses in the latest style.\n(d) We looked through my grandmother's old photo albums.",
+      "correct_answer": "(a) -en (past participle on 'eaten')\n(b) -ing (progressive on 'waiting')\n(c) -er (comparative on 'younger'), -es (3rd singular present on 'dresses')\n(d) -ed (past tense on 'looked'), -'s (possessive on 'grandmother's'), -s (plural on 'albums')",
+      "explanation": "English has only 8 inflectional morphemes. This question tests recognition of 6 of them. Key: inflectional affixes do NOT create new lexemes — they only mark grammatical information (tense, number, person, comparison) on the same word. All 8 English inflections: -s (plural), -'s (possessive), -s (3rd singular present), -ing (progressive), -ed (past tense), -en (past participle), -er (comparative), -est (superlative).",
+      "points": 4,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    },
+    {
+      "question_type": "identification",
+      "question_text": "What are the allomorphs of the morpheme 'plural' in this set of English words: criteria, dogs, oxen, deer, judges, stimuli?",
+      "correct_answer": "criteria: -a (Greek -on → -a pattern)\ndogs: -s (/z/ allomorph — after voiced non-sibilant)\noxen: -en (irregular Germanic plural)\ndeer: ∅ (zero allomorph — no change, singular and plural are identical)\njudges: -es (/ɪz/ allomorph — after sibilant)\nstimuli: -i (Latin -us → -i pattern)",
+      "explanation": "The English plural morpheme has multiple allomorphs. Regular allomorphs are phonologically conditioned: /s/ after voiceless sounds (cats), /z/ after voiced sounds (dogs), /ɪz/ after sibilants (judges). Irregular allomorphs include -en (oxen, children), zero (sheep, deer), and borrowed patterns from Latin/Greek (-us→-i, -on→-a). ALL of these are the SAME underlying morpheme — just different surface realizations. Native speakers acquire this unconsciously by age 4.",
+      "points": 4,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "What is 'suppletion'? Was there an example of an English suppletive form described in this chapter?",
+      "correct_answer": "Suppletion is the use of one word as the inflected form of another word when the two words are not historically cognate (i.e., they come from different roots). It occurs when a gap in a paradigm is filled by a form 'supplied' by a different paradigm. English example: go → went (past tense). 'Went' comes from the past tense of the archaic verb 'wend,' not from 'go.' Other English examples: good → better → best; be → am → is → are → was → were.",
+      "explanation": "Suppletion is overwhelmingly restricted to the most commonly used lexical items in a language — words for 'go,' 'be,' 'good,' and 'come' are suppletive across many languages. This is because high-frequency items resist regularization (they're used so often that children learn the irregular forms before they can apply regular rules). The term implies that a missing form was 'supplied' from another paradigm, filling a morphological gap.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Using Tagalog reference examples, create the correct verb forms for (1-10):\n\nRoot verbs: basag (break), bili (buy), hanap (look for), kain (eat)\nReference: sumulat (Write!), sumusulat (is writing), sinulat (was written), sinusulat (is being written)\n\n(1) Buy! (2) was bought (3) was broken (4) was looked for (5) is looking for (6) is eating (7) is breaking (8) is being broken (9) is being looked for (10) is being eaten",
+      "correct_answer": "(1) bibili (Buy!)\n(2) binili (was bought)\n(3) binasag (was broken)\n(4) hinanap (was looked for)\n(5) humahanap (is looking for)\n(6) kumakain (is eating)\n(7) bumabasag (is breaking)\n(8) binabasag (is being broken)\n(9) hinahanap (is being looked for)\n(10) kinakain (is being eaten)",
+      "explanation": "Tagalog uses a complex interplay of infixation, prefixation, and reduplication to mark grammatical relationships. Key patterns from the reference data:\n\n1. Partial reduplication of the first syllable marks the contemplated/future aspect (bibili 'will buy,' bumabasag 'is breaking').\n\n2. Infix -in- marks object focus for completed/past actions. Inserted after the first consonant: b-in-ili 'was bought,' b-in-asag 'was broken,' h-in-anap 'was looked for.'\n\n3. Infix -um- marks actor focus for progressive actions. Inserted after the first consonant: k-um-akain 'is eating,' h-um-ahanap 'is looking for,' b-um-abasag 'is breaking.'\n\n4. Object focus progressive combines reduplication with the -in- infix: b-in-abasag 'is being broken,' h-in-ahanap 'is being looked for,' k-in-akain 'is being eaten.'\n\nThis focus system has no direct English equivalent — it shows how languages can organize grammar around fundamentally different categories.",
+      "points": 10,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "In English, 'mice-infested' and 'rat-infested' are acceptable, but *'rats-infested' is not. Similarly: teethmarks/clawmarks (both OK), but *clawsmarks (not OK). What rule accounts for these patterns?",
+      "correct_answer": "Rule: All English nouns revert to their singular base form when used inside compound words.\n\n1. Irregular plurals (mouse→mice, foot→feet, louse→lice, person→people) retain their irregular stem in compounds because the singular root is already altered in the plural form.\n2. Regular plural nouns ending in -s must DROP the -s plural suffix before compounding. This explains why *clawsmarks, *fingers-cruncher, *roaches-infested, *dogs-mover are ungrammatical — they contain the regular plural -s inside a compound.",
+      "explanation": "This phenomenon reveals a deeper principle of English morphology: regular inflection (add -s) applies LATE, after compounding and derivation. Irregular forms (mice, feet, teeth) are stored as separate lexical entries, so they can appear inside compounds. But regular plurals are created by a rule that applies after compounding, so they cannot appear inside compounds. This is evidence for level-ordering in morphology: derivation and compounding occur at Level 1, regular inflection at Level 2. The same principle explains why 'harder' (hard + -er) is OK but 'happinesser' (happiness + -er) is not — derivational suffixes (-ness) occur before inflectional ones (-er).",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying derivational suffixes as inflectional, or vice versa",
+          "error_type": "Conceptual confusion between derivational and inflectional morphology",
+          "frequency": "Very High",
+          "corrective_feedback": "The most important distinction in morphology. FIVE DIAGNOSTIC TESTS: (1) NEW LEXEME TEST: Does the affix create a NEW WORD for the dictionary? 'Teach' and 'teacher' are different lexemes -> derivational. 'Walk' and 'walked' are same lexeme -> inflectional. (2) POS TEST: Does it change part of speech? 'Happy' Adj -> 'Happiness' N -> derivational. (3) PRODUCTIVITY: Can it apply to almost every category member? Plural -s applies to nearly all count nouns -> inflectional. (4) POSITION: Derivational affixes are closer to the root: nation-al-ize-ation-s. (5) MEMORIZE THE 8: English has only 8 inflectional affixes: -s (plural), -'s (possessive), -s (3rd sing.), -ing (progressive), -ed (past), -en (past participle), -er (comparative), -est (superlative). Everything else is derivational. WHY STUDENTS ERR: Both are bound and add meaning. Explicit criteria overcomes unreliable intuition."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "concept_id": 16,
+  "name_en": "Nasal",
+  "name_zh": "鼻音",
+  "definition_en": "A nasal consonant is produced with the velum (soft palate) lowered, allowing air to flow through the nasal cavity while the oral cavity is completely blocked at some point. All nasal consonants are voiced in English. The three English nasals are [m] (bilabial), [n] (alveolar), and [ŋ] (velar — 'angma'). They are the only consonants in English that involve the nasal cavity as a resonance chamber.",
+  "definition_zh": "鼻音是软腭下降、气流通过鼻腔逸出、同时口腔中某处完全闭塞的辅音。英语中所有鼻音都是浊音。三个英语鼻音为：[m]（双唇）、[n]（齿龈）和[ŋ]（软腭——angma）。它们是英语中唯一涉及鼻腔作为共鸣腔的辅音。",
+  "mnemonic": "Nasal→鼻子(nose)+al=用鼻子的声音。捏住鼻子就发不出[m][n][ŋ]——当场试试！口腔中堵住→气流绕路走鼻子。英语的三个鼻音恰好分别对应三个发音部位：双唇[m]↔[b]、齿龈[n]↔[d]、软腭[ŋ]↔[g]。三对都是：同部位、同浊音、仅鼻音vs口腔塞音的区别。",
+  "story": "感冒鼻塞时[m]变[b]、[n]变[d]、[ŋ]变[g]——'my name is no one'变成'by dabe is doh wuh'。这是因为鼻塞堵住了鼻腔通道，气流无法从鼻子出去。软腭本来应该降下开放鼻腔——但现在鼻腔另一端被鼻涕堵住了——气流还是出不去，所以鼻音全部降级为对应发音部位的口腔塞音。这是用自己的感冒体验音系学的最直接途径。更深刻的一点是：鼻塞演示了为什么口腔塞音和鼻音本质上是「同一家公司（同一发音部位），不同的通风系统」。",
+  "application_scenario": "腭裂儿童的言语康复中，鼻音化过度(Hypernasality)是指在发口腔辅音时鼻腔也有气流逃逸——软腭无法完全闭合腭咽门。语言治疗师用鼻息检测仪(Nasometer)量化鼻音化程度，并设计训练方案帮助儿童增强软腭的闭合控制。",
+  "analogies": [
+    {
+      "text": "口腔=主高速公路，鼻腔=辅道。发鼻音时：主高速某处被封死（口腔某处闭合），车流被迫走辅道（鼻腔）。怎么切换？软腭就是控制这个「车道切换」的活门——上升=上高速（口腔音），下降=走辅道（鼻音）。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "sum /sʌm/ ↔ sun /sʌn/ ↔ sung /sʌŋ/",
+      "meaning_zh": "英语三个鼻音的最小对立组——仅以鼻音发音部位区分：[m]双唇、[n]齿龈、[ŋ]软腭。三个不同的词，三个不同的鼻音，展示了鼻音跨部位的系统性。",
+      "part_of_speech": "名词/动词",
+      "morpheme_breakdown": "sum/sun/sung各自独立，不相干。对比的是结尾鼻音的部位差异。",
+      "contemporary_sentence": "Say 'sum, sun, sung' — your tongue moves backward with each word: lips for /m/, tongue tip at alveolar ridge for /n/, tongue back at velum for /ŋ/. Three stops along the nasal highway.",
+      "sentence_source": "语音学课堂",
+      "is_youth_interest": 1,
+      "interest_topic": "发音游戏",
+      "youth_explanation": "sum→sun→sung，你的舌头在往后退——从嘴唇到齿龈再到软腭。录下来发朋友圈让你朋友猜你在说什么，看他们能不能通过口型分辨出三个鼻音。",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "fill_blank",
+      "question_text": "The three English nasal consonants are [m], [n], and [ŋ]. Their oral stop counterparts (same place, same voicing, but ORAL instead of NASAL) are ___, ___, and ___ respectively.",
+      "correct_answer": "[b], [d], [g]",
+      "explanation": "[m]和[b]都是双唇浊音——区别仅在于鼻音性：[m]软腭下降（鼻腔出气），[b]软腭上升（口腔出气）。同理[n]↔[d]（齿龈浊音对）、[ŋ]↔[g]（软腭浊音对）。这三对辅音在所有方面相同，仅在[+/-nasal]特征上有差异。这就是区别性特征的威力：一个特征开关可以系统性地关联三对不同部位的辅音。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "[p], [t], [k]",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "[p][t][k]是清塞音——而鼻音全是浊音。对应的口腔塞音应该是浊的：[b][d][g]。试比较：/m/和/p/（部位相同但清浊不同），/m/和/b/（部位相同、清浊相同、仅鼻音性不同）。/m/↔/b/才是真正的「最小差别对比」，因为它们仅以鼻音性区分。"
+        }
+      ]
+    }
+  ]
+}

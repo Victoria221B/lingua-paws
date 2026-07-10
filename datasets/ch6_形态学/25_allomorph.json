@@ -1,0 +1,156 @@
+{
+  "concept_id": 25,
+  "name_en": "Allomorph",
+  "name_zh": "语素变体 / 同位词素",
+  "definition_en": "A variant phonetic form of a morpheme occurring in specific phonological or morphological contexts. The English plural has three regular allomorphs: /s/ (cats), /z/ (dogs), /ɪz/ (horses), plus irregular ones like -en (oxen).",
+  "definition_zh": "语素在特定语音或形态环境下出现的不同语音变体。英语复数有三个规则变体：/s/（cats）、/z/（dogs）、/ɪz/（horses），以及不规则变体如 -en（oxen）。",
+  "mnemonic": "Clark Kent and Superman - different surface appearances, same underlying identity. /s/, /z/, and /ɪz/ are just the plural morpheme dressed differently depending on the phonological neighborhood.",
+  "story": "Allomorphy was inspired by the allophone concept in phonology. The choice between plural allomorphs is phonologically predictable: /s/ after voiceless non-sibilants, /z/ after voiced non-sibilants, /ɪz/ after sibilants. Native-speaking children acquire this rule unconsciously by age 4.",
+  "application_scenario": "The negative prefix 'in-' appears as 'im-' (impossible), 'il-' (illegal), 'ir-' (irregular), 'in-' (inactive). These are allomorphs of one morpheme, conditioned by the following consonant. Understanding allomorphy is crucial for teaching pronunciation and designing speech recognition.",
+  "analogies": [
+    {
+      "text": "Clark Kent and Superman are the same person (same underlying morpheme), but they look different (different allomorphs). Clark wears glasses and a suit (/s/ in 'cats'); Superman wears a cape (/z/ in 'dogs'). Context determines which appearance you see.",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Plural -s: /s/, /z/, /ɪz/",
+      "meaning_zh": "复数标记的三个变体",
+      "part_of_speech": "Inflectional suffix (allomorphs)",
+      "morpheme_breakdown": "cat + -s = /kæts/ (allomorph /s/); dog + -s = /dɒɡz/ (allomorph /z/); horse + -s = /hɔːrsɪz/ (allomorph /ɪz/)",
+      "contemporary_sentence": "The cats are sleeping. / The dogs are playing. / The horses are running.",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Three allomorphs of the SAME plural morpheme. Phonologically conditioned: /s/ after voiceless, /z/ after voiced, /ɪz/ after sibilants. Acquired unconsciously by age 4.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Negative in-: in-, im-, il-, ir-",
+      "meaning_zh": "否定前缀的四个变体",
+      "part_of_speech": "Derivational prefix (allomorphs)",
+      "morpheme_breakdown": "in- + active; im- + possible; il- + legal; ir- + regular",
+      "contemporary_sentence": "The account is inactive. / That seems impossible. / Parking here is illegal. / These verbs are irregular.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Four allomorphs of the SAME negative prefix. Assimilation to following consonant: im- before /p,b/, il- before /l/, ir- before /r/, in- elsewhere.",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "morpheme_analysis",
+      "question_text": "(a) List the bound morphemes in these words: fearlessly, misleads, previewer, unhappier, shortened.\n(b) Which of these words has a bound stem: construct, deceive, introduce, repeat?\n(c) Which of these words contains an allomorph of the morpheme 'past tense': are, have, must, sitting, waits?",
+      "correct_answer": "(a) fearlessly: -less, -ly | misleads: mis-, -s | previewer: pre-, -er | unhappier: un-, -er | shortened: -en, -ed\n(b) construct (con- + -struct), deceive (de- + -ceive), introduce (intro- + -duce) — these contain bound roots. repeat is a single free morpheme (re- here is not a separable prefix in English).\n(c) 'have' — the past tense allomorph is the irregular suppletive form 'had' that alternates with 'have,' parallel to how -ed is the regular past tense allomorph.",
+      "explanation": "Bound morphemes cannot stand alone. In 'fearlessly': fear (free) + -less (bound) + -ly (bound). 'Repeat' consists of a single free morpheme — re- here is part of the root from Latin, not a productive prefix. A bound stem is a root that never occurs as an independent word: -struct, -ceive, -duce must always appear with a prefix. For (c), 'have/had' represents suppletive allomorphy of the past tense morpheme, parallel to how -ed marks past tense regularly.",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    },
+    {
+      "question_type": "identification",
+      "question_text": "What are the allomorphs of the morpheme 'plural' in this set of English words: criteria, dogs, oxen, deer, judges, stimuli?",
+      "correct_answer": "criteria: -a (Greek -on → -a pattern)\ndogs: -s (/z/ allomorph — after voiced non-sibilant)\noxen: -en (irregular Germanic plural)\ndeer: ∅ (zero allomorph — no change, singular and plural are identical)\njudges: -es (/ɪz/ allomorph — after sibilant)\nstimuli: -i (Latin -us → -i pattern)",
+      "explanation": "The English plural morpheme has multiple allomorphs. Regular allomorphs are phonologically conditioned: /s/ after voiceless sounds (cats), /z/ after voiced sounds (dogs), /ɪz/ after sibilants (judges). Irregular allomorphs include -en (oxen, children), zero (sheep, deer), and borrowed patterns from Latin/Greek (-us→-i, -on→-a). ALL of these are the SAME underlying morpheme — just different surface realizations. Native speakers acquire this unconsciously by age 4.",
+      "points": 4,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Provide equivalent forms in the listed languages for the English translations:\n\nGanda: omulongo 'twin' → twins = ?\nIlocano: tawtáwa 'windows' → window = ?\nKanuri: nəmkəji 'sweetness' → sweet = ?\nTagalog: bili 'buy' → will buy = ?\nTagalog: kain 'eat' → Eat! (imperative) = ?",
+      "correct_answer": "Ganda: abalongo (twins) — omu- singular → aba- plural prefix\nIlocano: táwa (window) — full reduplication marks plural, so removing it gives singular\nKanuri: nəmkə (sweet) — the suffix -ji derives the abstract noun nəmkəji ('sweetness') from the adjective nəmkə\nTagalog: bibili (will buy) — partial reduplication of first syllable marks future/contemplated aspect\nTagalog: kainin (Eat!) — -in suffix marks imperative/object focus",
+      "explanation": "This question tests recognition of morphological patterns across languages. Each language uses a different strategy: Ganda (prefix alternation for number), Ilocano (full reduplication for plural), Kanuri (suffixation for abstract nouns: nəmkə 'sweet' + -ji → nəmkəji 'sweetness'), Tagalog (partial reduplication for future/contemplated aspect, suffixation for imperative). The key skill is identifying the recurring morpheme and deducing its function by comparing minimal pairs. Note: Tagalog 'bibili' is the contemplated aspect form (often translated as future); the imperative 'Buy!' would more precisely be 'bumili' following the -um- infix paradigm shown in the reference table, but the textbook answer key lists 'bibili.'",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "What is 'suppletion'? Was there an example of an English suppletive form described in this chapter?",
+      "correct_answer": "Suppletion is the use of one word as the inflected form of another word when the two words are not historically cognate (i.e., they come from different roots). It occurs when a gap in a paradigm is filled by a form 'supplied' by a different paradigm. English example: go → went (past tense). 'Went' comes from the past tense of the archaic verb 'wend,' not from 'go.' Other English examples: good → better → best; be → am → is → are → was → were.",
+      "explanation": "Suppletion is overwhelmingly restricted to the most commonly used lexical items in a language — words for 'go,' 'be,' 'good,' and 'come' are suppletive across many languages. This is because high-frequency items resist regularization (they're used so often that children learn the irregular forms before they can apply regular rules). The term implies that a missing form was 'supplied' from another paradigm, filling a morphological gap.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    },
+    {
+      "question_type": "classification",
+      "question_text": "The selection of appropriate allomorphs is based on three different effects: lexical conditioning, morphological conditioning, or phonological conditioning. What type of conditioning is involved in each pair?\n\n1. stitch – stitches\n2. exclaim – exclamation\n3. child – children\n4. conclude – conclusion\n5. cliff – cliffs\n6. tooth – teeth",
+      "correct_answer": "1. stitch – stitches: Phonological conditioning (/ɪz/ allomorph after sibilant)\n2. exclaim – exclamation: Morphological conditioning (-ation selects a particular allomorph of the root: exclaim- → exclam-)\n3. child – children: Lexical conditioning (the plural of 'child' must be learned as a specific lexical item)\n4. conclude – conclusion: Morphological conditioning (-ion triggers a specific root allomorph: conclud- → conclus-)\n5. cliff – cliffs: Phonological conditioning (/s/ allomorph after voiceless consonant)\n6. tooth – teeth: Lexical conditioning (vowel change is unpredictable; must be learned per word)",
+      "explanation": "Three types of allomorphic conditioning:\n1. Phonological conditioning: The choice of allomorph is predictable from the phonological environment (regular plural -s allomorphs).\n2. Morphological conditioning: A particular morpheme selects a specific allomorph of the base (Latinate suffixes like -ation/-ion trigger Latinate root allomorphs).\n3. Lexical conditioning: The form is idiosyncratic and must be learned word-by-word (irregular plurals like children, teeth).",
+      "points": 6,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Using Tagalog reference examples, create the correct verb forms for (1-10):\n\nRoot verbs: basag (break), bili (buy), hanap (look for), kain (eat)\nReference: sumulat (Write!), sumusulat (is writing), sinulat (was written), sinusulat (is being written)\n\n(1) Buy! (2) was bought (3) was broken (4) was looked for (5) is looking for (6) is eating (7) is breaking (8) is being broken (9) is being looked for (10) is being eaten",
+      "correct_answer": "(1) bibili (Buy!)\n(2) binili (was bought)\n(3) binasag (was broken)\n(4) hinanap (was looked for)\n(5) humahanap (is looking for)\n(6) kumakain (is eating)\n(7) bumabasag (is breaking)\n(8) binabasag (is being broken)\n(9) hinahanap (is being looked for)\n(10) kinakain (is being eaten)",
+      "explanation": "Tagalog uses a complex interplay of infixation, prefixation, and reduplication to mark grammatical relationships. Key patterns from the reference data:\n\n1. Partial reduplication of the first syllable marks the contemplated/future aspect (bibili 'will buy,' bumabasag 'is breaking').\n\n2. Infix -in- marks object focus for completed/past actions. Inserted after the first consonant: b-in-ili 'was bought,' b-in-asag 'was broken,' h-in-anap 'was looked for.'\n\n3. Infix -um- marks actor focus for progressive actions. Inserted after the first consonant: k-um-akain 'is eating,' h-um-ahanap 'is looking for,' b-um-abasag 'is breaking.'\n\n4. Object focus progressive combines reduplication with the -in- infix: b-in-abasag 'is being broken,' h-in-ahanap 'is being looked for,' k-in-akain 'is being eaten.'\n\nThis focus system has no direct English equivalent — it shows how languages can organize grammar around fundamentally different categories.",
+      "points": 10,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Turkish Plural & Suffix Morphology — Based on the data below, answer questions (i)-(vi):\n\nSingular – Plural: adam/adamlar (man/men), top/toplar (gun/guns), ders/dersler (lesson/lessons), yer/yerler (place/places), yol/yollar (road/roads), kilit/kilitler (lock/locks), ok/? (arrow/arrows), el/? (hand/hands), kol/kollar (arm/arms), ?/ziller (bell/bells), ?/dostlar (friend/friends), elma/elmalar (apple/apples)\n\n(i) Provide the missing forms.\n(ii) What are the two plural morphs?\n(iii) State the vowel harmony conditions for each plural morph.\n(iv) Based on: dishin (your tooth), topun (your gun), okun (your arrow), dersin (your lesson), kushun (your bird), kibritlerin (your matches) — describe the Turkish 'your' suffix and its conditions.\n(v) Based on locative examples, identify the three 'location' suffix versions and their conditions: kitap→kitapta, koltuk→koltukta, oda→odada, lokanta→lokantada, ev→evde, yer→yerlerde, el→ellerimde, yol→yollarda\n(vi) How would Turkish express 'in an appointment' (randevu, borrowed from French)?",
+      "correct_answer": "(i) Missing forms: ok → oklar (arrows); el → eller (hands); zil → ziller (bell); dost → dostlar (friend)\n\n(ii) Two plural allomorphs: -lar and -ler\n\n(iii) Turkish Vowel Harmony Rule:\n• Back vowels (a, ı, o, u) in the final syllable of the root → plural suffix -lar\n• Front vowels (e, i, ö, ü) in the final syllable of the root → plural suffix -ler\n\n(iv) Second person possessive suffix: -in / -ın / -un / -ün. Four allomorphs governed by vowel harmony matching the final vowel of the noun root. For plural nouns, the plural suffix is added first, then the possessive suffix.\n\n(v) Three locative case allomorphs:\n• -ta: after voiceless consonants with back vowels (kitap-ta, koltuk-ta)\n• -da: after voiced consonants/vowels with back vowels (oda-da, lokanta-da, yol-lar-da)\n• -de: after front-vowel words (ev-de, yer-ler-de, el-ler-im-de)\n(Note: consonant voicing assimilation also applies — -ta/-te after voiceless, -da/-de after voiced)\n\n(vi) randevu → randevuda (back vowel 'u' in final syllable + voiced final = -da)",
+      "explanation": "Turkish vowel harmony is a classic example of phonological conditioning in morphology. The vowel of the suffix assimilates to match the [±back] feature of the vowel in the preceding syllable. This is a long-distance phonological process — the vowel of the suffix 'harmonizes' with the root vowel.\n\nAdditionally, Turkish demonstrates agglutination: multiple suffixes stack linearly in a fixed order (root + plural + possessive + case). Each suffix is a distinct morpheme with a distinct function, unlike fusional languages where one affix carries multiple meanings.\n\nFor (vi), randevu takes -da because: (a) final vowel 'u' is a back vowel → back-vowel suffix series; (b) final segment is a vowel (voiced) → voiced variant -da (not -ta). This shows that vowel harmony applies even to borrowed words — a powerful demonstration of how phonological rules extend to new vocabulary.",
+      "points": 10,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "concept_id": 6,
+  "name_en": "Backformation",
+  "name_zh": "逆生法 / 逆构词法",
+  "definition_en": "The process of creating a new word (typically a verb) by removing an affix (real or supposed) from an existing word. Backformation reverses the normal derivational process.",
+  "definition_zh": "通过从一个现有单词中移除词缀来创造新词（通常是动词）的过程。逆生法颠倒了正常的派生过程。",
+  "mnemonic": "Like untying a shoelace - reversing the original action. 'Television' existed first; speakers 'untied' it to create 'televise.'",
+  "story": "'Editor' entered English first from Latin; later speakers created 'edit' by removing '-or.' Similarly: 'babysitter' -> 'babysit,' 'burglar' -> 'burgle,' 'donation' -> 'donate.' 'Pea' was backformed from 'pease' (mistaken for a plural).",
+  "application_scenario": "'Enthuse' (enthusiasm), 'liaise' (liaison), 'escalate' (escalator), 'diagnose' (diagnosis). Tech: 'automate' (automation), 'curate' (curation).",
+  "analogies": [
+    {
+      "text": "Someone tied a knot (added '-or' to create 'editor'), and later someone untied it (removed '-or' to create 'edit'). The original 'knot' (the base verb 'edit') didn't actually exist before the untying!",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Edit",
+      "meaning_zh": "编辑",
+      "part_of_speech": "Verb",
+      "morpheme_breakdown": "Edit (backformed from 'editor': supposed 'edit' + '-or')",
+      "contemporary_sentence": "I need to edit my essay before submitting it.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "'Editor' entered English first from Latin. Speakers later analyzed it as 'edit + -or' and created 'edit.' Historically incorrect but linguistically legitimate.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Babysit",
+      "meaning_zh": "临时照看孩子",
+      "part_of_speech": "Verb",
+      "morpheme_breakdown": "Baby + sit (backformed from 'babysitter')",
+      "contemporary_sentence": "Can you babysit my kids this Saturday evening?",
+      "sentence_source": "Authentic modern English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "'Babysitter' came first (1930s). Speakers reanalyzed it as 'babysit + -er' following 'teach-er,' 'work-er' patterns, even though the original was 'baby + sitter.'",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Donate",
+      "meaning_zh": "捐赠",
+      "part_of_speech": "Verb",
+      "morpheme_breakdown": "Donate (backformed from 'donation')",
+      "contemporary_sentence": "Many alumni donate money to the university every year.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "'Donation' entered first from Latin 'donatio.' Speakers backformed 'donate' by removing '-ation' following 'create/creation' pattern.",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "Identify the different word-formation processes involved in each underlined word:\n(a) Don't you ever worry that you might get AIDS?\n(b) Do you have a xerox machine?\n(c) That's really fandamtastic!\n(d) Shiel still parties every Saturday night.\n(e) These new skateboards from Zee Designs are kickass.\n(f) When I'm ill, I want to see a doc, not a vet.\n(g) The house next door was burgled when I was babysitting the Smiths' children.\n(h) I like this old sofa – it's nice and comfy.",
+      "correct_answer": "(a) AIDS: acronym (Acquired Immune Deficiency Syndrome)\n(b) xerox: eponym (from the brand name Xerox, coined from Greek 'xeros' meaning dry)\n(c) fandamtastic: blending (fantastic + fabulous/damn)\n(d) parties: conversion (noun 'party' → verb)\n(e) skateboards: compounding (skate + board); kickass: compounding (kick + ass) and conversion (verb phrase → adjective)\n(f) doc: clipping (doctor); vet: clipping (veterinarian)\n(g) burgled: backformation (from burglar); babysitting: compounding (baby + sitting)\n(h) sofa: borrowing (from Arabic suffa); comfy: hypocorism (clipping of comfortable + -y suffix)",
+      "explanation": "This comprehensive question tests 8+ word-formation processes: acronym, eponym/coinage, blending, conversion, compounding, clipping, backformation, borrowing, and hypocorism. Key distinction: burgled ← burglar is backformation (longer word existed first), while parties ← party is conversion (same form, different POS). Skateboards = compound (two whole words), fandamtastic = blend (parts of words fused).",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        },
+        {
+          "common_wrong_answer": "Calling clipping 'backformation' or vice versa",
+          "error_type": "Conceptual confusion between clipping and backformation",
+          "frequency": "Medium",
+          "corrective_feedback": "Both shorten words, but fundamentally differently: (1) POS TEST: Clipping preserves POS (advertisement N -> ad N); backformation usually CHANGES POS (babysitter N -> babysit V). (2) AFFIX TEST: Backformation removes a real/supposed AFFIX; clipping removes PHONOLOGICAL MATERIAL (syllables, not morphemes). (3) DIRECTIONALITY: In backformation, the longer word historically existed FIRST (editor before edit). (4) MEANING: Clipping never changes meaning (ad = advertisement); backformation may shift it slightly. WHY STUDENTS ERR: Both shorten words, so they are grouped together. Explicit comparison with clear criteria disambiguates them."
+        }
+      ]
+    }
+  ]
+}

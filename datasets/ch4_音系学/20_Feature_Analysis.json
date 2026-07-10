@@ -1,0 +1,90 @@
+{
+  "concept_id": 20,
+  "name_en": "Feature Analysis",
+  "name_zh": "特征分析",
+  "definition_en": "Feature analysis is a method of characterizing speech sounds using binary features marked as + or -. These features capture the phonetic properties of sounds: [+/-voice], [+/-nasal], [+/-continuant], etc. Sounds sharing a set of features form natural classes. E.g., /p,t,k/ share [-voice,-continuant] and form the natural class of voiceless stops.",
+  "definition_zh": "特征分析是用标记为+或-的二元特征表征语音的方法。特征捕捉语音的发音属性：[+/-voice]、[+/-nasal]、[+/-continuant]等。共享一组特征的音构成自然类。如/p,t,k/共享[-voice,-continuant]，构成清塞音自然类。",
+  "mnemonic": "特征分析=给每个音位配一张'身份卡'——上面打了若干个+/-标签。判断一组音是否属于同一自然类，只需要比对它们身份卡上有哪些标签相同。/p,t,k/三张卡上都写着[-voice]和[-continuant]→它们是清塞音自然类。[p]和[b]只有一张标签不同——[voice]:前者-,后者+——这一个标签的差异就是最小的音位对立。",
+  "story": "Jakobson,Fant&Halle(1952)提出了仅12对区别性特征的体系。后来Chomsky&Halle(1968)在《The Sound Pattern of English》中扩展到了30+对特征。五十多年后，音系学家仍在争论：到底需要多少对特征？特征应该是二元的还是多值的？至今没有共识。",
+  "application_scenario": "语音识别系统的声学模型——现代端到端模型（如Whisper）虽然没有显式建模区别性特征，但研究表明其隐藏层学习到的内部表征与语言学家提出的区别性特征空间高度一致——神经网络自己'重新发现'了语言学特征。",
+  "analogies": [
+    {
+      "text": "特征分析像给每个音做'DNA检测'——[+/-voice][+/-nasal][+/-continuant]这些标签就像基因标记。共享关键基因的一组音构成一个'基因家族'(自然类)，在音系规则中表现出相同的'家族行为'。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "/p/=[-voice,-continuant,+bilabial]; /t/=[-voice,-continuant,+alveolar]; /k/=[-voice,-continuant,+velar]",
+      "meaning_zh": "三个清塞音的区别性特征矩阵——共享[-voice,-continuant](=自然类)，仅在[place]特征上不同。",
+      "part_of_speech": "特征矩阵",
+      "morpheme_breakdown": "每个音位=一组区别性特征值的向量。",
+      "contemporary_sentence": "Feature matrices turn phonemes into vectors — and phonological rules become operations on vectors. This mathematical elegance is why feature theory has survived 70 years.",
+      "sentence_source": "理论音系学",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "/b,d,ɡ/ = [+voice,-continuant] — voiced stops natural class",
+      "meaning_zh": "浊塞音自然类的特征规格——与清塞音/p,t,k/共享[-continuant]，但在[voice]特征上取相反值。",
+      "part_of_speech": "特征矩阵",
+      "morpheme_breakdown": "/b,d,ɡ/共享[+voice,-continuant]；差异在[place]。",
+      "contemporary_sentence": "/p,t,k/=[-voice,-continuant] vs /b,d,ɡ/=[+voice,-continuant] — six consonants, two natural classes, divided by a single feature: [voice].",
+      "sentence_source": "音系学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "/m,n,ŋ/=[+nasal,+voice,-continuant] — nasal stops natural class",
+      "meaning_zh": "鼻音的特征规格——共享[+nasal]特征。三个鼻音都是浊音、都是塞音（口腔闭合）。",
+      "part_of_speech": "特征矩阵",
+      "morpheme_breakdown": "/m,n,ŋ/共享[+nasal,+voice,-continuant]；差异在[place]。",
+      "contemporary_sentence": "Nasals are [+nasal,+voice,-continuant] — they are technically 'nasal stops' because the oral cavity is completely closed. They are the only English consonants with [+nasal].",
+      "sentence_source": "音系学冷知识",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "matching",
+      "question_text": "Match each consonant to its feature specification: /p/, /z/, /ŋ/, /ʃ/.",
+      "correct_answer": "/p/=[-voice,+bilabial,-continuant]; /z/=[+voice,+alveolar,+continuant]; /ŋ/=[+voice,+velar,-continuant,+nasal]; /ʃ/=[-voice,+palatal,+continuant]",
+      "explanation": "每个特征规格捕捉了该辅音的关键发音参数（清浊+部位+方法/附加特征）。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "/z/指定为[-voice]",
+          "error_type": "confusion_with_other",
+          "frequency": "Very High",
+          "corrective_feedback": "/z/是浊音([+voice])而非清音。手摸喉结：发/s/(不振动)→/z/(振动)。/s/和/z/的区别性特征矩阵仅在[voice]这一个特征上有差异——这是最小的音位对立。"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Using feature analysis, why are /m,n,ŋ/ considered a natural class?\n\nOptions:\n  A. They all share the same place of articulation\n  B. They are the only English consonants with [+nasal] ✓\n  C. They are all voiceless\n  D. They all occur at the same position in words",
+      "correct_answer": "B — They are the only English consonants that share the feature [+nasal].",
+      "explanation": "[+nasal]在英语辅音中是独占特征——没有其他辅音拥有此特征。三者在音系规则中一致行动（都使前接元音鼻化，都处于互补分布等）。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "Feature analysis represents speech sounds as bundles of ____ features. Each feature has a ____ or ____ value. Sounds that share a set of features form a ____ class.",
+      "correct_answer": "binary(二元); plus/+; minus/-; natural(自然)",
+      "explanation": "区别性特征=二元规格（+/-）。共享特征→自然类。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

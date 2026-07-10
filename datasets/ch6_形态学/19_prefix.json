@@ -1,0 +1,71 @@
+{
+  "concept_id": 19,
+  "name_en": "Prefix",
+  "name_zh": "前缀",
+  "definition_en": "A bound morpheme attached to the beginning of a base to modify its meaning. In English, prefixes are typically derivational. Common examples: un-, re-, pre-, dis-, mis-, anti-.",
+  "definition_zh": "附着在词基开头的黏着语素，用于修改其含义。在英语中，前缀通常是派生性的。常见例子：un-、re-、pre-、dis-、mis-、anti-。",
+  "mnemonic": "Like a hat you put on someone's head. The person (base) is the same underneath, but the hat (prefix) changes their overall appearance. 'un-' + 'happy' = frown-hat on a smiley face.",
+  "story": "Many English prefixes come from Latin/Greek prepositions. 'sub-' (under): submarine, subterranean, subordinate. 'trans-' (across): transport, translate, transatlantic. Understanding these etymologies makes vocabulary systematic.",
+  "application_scenario": "Academic prefixes: 'de-' (deactivate, debug, deforest), 'micro-' (microscope, microchip, microaggression). Medical prefixes: 'hyper-' (above), 'hypo-' (below), 'endo-' (inside), 'exo-' (outside).",
+  "analogies": [
+    {
+      "text": "A prefix is like pinning a badge on someone's chest (front). A suffix is pinning it on their back. An infix is sticking it inside their jacket! English mainly uses front and back; other languages sometimes stick things inside.",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Un- (in 'unhappy')",
+      "meaning_zh": "不 / 非（否定前缀）",
+      "part_of_speech": "Derivational prefix",
+      "morpheme_breakdown": "un- (bound derivational prefix: negative) + happy (free root)",
+      "contemporary_sentence": "She was unhappy with her exam results.",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "Most frequent derivational prefix. Attaches to adjectives without changing part of speech (both 'happy' and 'unhappy' are adjectives).",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Re- (in 'redo')",
+      "meaning_zh": "再次 / 重新",
+      "part_of_speech": "Derivational prefix",
+      "morpheme_breakdown": "re- (bound derivational prefix: again) + do (free root)",
+      "contemporary_sentence": "I made too many mistakes, so I had to redo the entire assignment.",
+      "sentence_source": "Authentic English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Means 'again' and attaches productively to verbs: redo, rewrite, replay, rethink, recharge, even playful 're-Google.'",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "morpheme_analysis",
+      "question_text": "Identify the prefixes and suffixes used in these words: misfortune, terrorism, carelessness, disagreement, ineffective, unfaithful, prepackaged, biodegradable, reincarnation, decentralization",
+      "correct_answer": "Prefixes: mis-, dis-, in-, re-, un-, pre-, bio-, de-\nSuffixes: -ism, -less, -ness, -ment, -ive, -ful, -ed, -able, -tion",
+      "explanation": "Prefixes attach at the beginning of a base (mis-fortune, dis-agreement, in-effective, re-incarnation, un-faithful, pre-packaged, bio-degradable, de-centralization). Suffixes attach at the end (terror-ism, care-less, care-less-ness has two suffixes, disagree-ment, effect-ive, faith-ful, packag-ed, biodegrad-able, reincarna-tion, decentraliza-tion). Note: carelessness = care + less + ness (root + suffix + suffix).",
+      "points": 4,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Indonesian circumfix exercise — Part 1: The following table shows Indonesian derived nouns formed from base words. Can you provide the missing forms?\n\nbesar (big) → kebesaran (bigness)\nindah (beautiful) → keindahan (beauty)\nsehat (healthy) → kesehatan (health)\nbebas (free) → kebebasan (freedom)\nbaik (kind) → kebaikan (kindness)\njujur (honest) → kejujuran (honesty)\n\n(1) What is the circumfix illustrated here?\n(2) For what type of word-formation process is this circumfix being used?\n(3) Given tersedia ('available'), sulit ('difficult'), sesuai ('suitable'), seimbang ('balanced'), how would you translate: availability, difficulty, suitability, balance?",
+      "correct_answer": "(1) The circumfix is ke-...-an\n(2) Derivational affixation (derivational morphology) — it creates abstract nouns from adjectives\n(3) availability = ketersediaan; difficulty = kesulitan; suitability = kesesuaian; balance = keseimbangan",
+      "explanation": "A circumfix is a combination of a prefix and a suffix that work together as a single morphological unit. Indonesian ke-...-an wraps around an adjective root to create an abstract noun meaning 'the quality of [adjective].' This is similar to English -ness (kindness, happiness) but uses two parts instead of one. Understanding circumfixes broadens students' awareness of morphological diversity beyond English's prefix/suffix system.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Provide equivalent forms in the listed languages for the English translations:\n\nGanda: omulongo 'twin' → twins = ?\nIlocano: tawtáwa 'windows' → window = ?\nKanuri: nəmkəji 'sweetness' → sweet = ?\nTagalog: bili 'buy' → will buy = ?\nTagalog: kain 'eat' → Eat! (imperative) = ?",
+      "correct_answer": "Ganda: abalongo (twins) — omu- singular → aba- plural prefix\nIlocano: táwa (window) — full reduplication marks plural, so removing it gives singular\nKanuri: nəmkə (sweet) — the suffix -ji derives the abstract noun nəmkəji ('sweetness') from the adjective nəmkə\nTagalog: bibili (will buy) — partial reduplication of first syllable marks future/contemplated aspect\nTagalog: kainin (Eat!) — -in suffix marks imperative/object focus",
+      "explanation": "This question tests recognition of morphological patterns across languages. Each language uses a different strategy: Ganda (prefix alternation for number), Ilocano (full reduplication for plural), Kanuri (suffixation for abstract nouns: nəmkə 'sweet' + -ji → nəmkəji 'sweetness'), Tagalog (partial reduplication for future/contemplated aspect, suffixation for imperative). The key skill is identifying the recurring morpheme and deducing its function by comparing minimal pairs. Note: Tagalog 'bibili' is the contemplated aspect form (often translated as future); the imperative 'Buy!' would more precisely be 'bumili' following the -um- infix paradigm shown in the reference table, but the textbook answer key lists 'bibili.'",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

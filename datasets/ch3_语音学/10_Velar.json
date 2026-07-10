@@ -1,0 +1,13 @@
+{
+  "concept_id": 10,
+  "name_en": "Velar",
+  "name_zh": "软腭音",
+  "definition_en": "A consonant produced with the back of the tongue raised against the velum (soft palate). English velar sounds are [k] (voiceless stop), [g] (voiced stop), and [ŋ] (voiced nasal — 'angma'). The velum can also be lowered to allow nasal airflow (as in [ŋ]) or raised to block the nasal cavity (as in [k] and [g]).",
+  "definition_zh": "由舌后部抬起接触软腭（口腔顶部柔软的靠后部分）发出的辅音。英语软腭音包括[k]（清塞音）、[g]（浊塞音）和[ŋ]（浊鼻音——angma）。软腭可以下降开放鼻腔（如[ŋ]）或上升阻断鼻腔（如[k]和[g]）。",
+  "mnemonic": "Velar='为了'抬舌根——舌根向上顶软腭，感觉像要发'咳'或'嘎'。感冒鼻塞时说good morning变成good bordig——因为软腭无法降下开放鼻腔，所有鼻音变成口腔音。[ŋ]是英语中唯一不能出现在词首的辅音——你的母语在你还不会说话的时候就教会了你这条规则。",
+  "story": "感冒时鼻塞说'good morning'变成'good bordig'，是因为软腭被鼻塞困住无法正常下降开放鼻腔。本来软腭是口腔和鼻腔之间的'活门'——它上升时大门关闭（气流从口出），下降时大门打开（气流从鼻出）。感冒时的鼻塞相当于活门被卡住了——气流找不到鼻子出口，所以[m][n][ŋ]全变成了对应的口腔音[b][d][g]。这是体验语音学最直观的方式——用你自己的感冒。",
+  "application_scenario": "软腭功能评估是腭裂儿童言语康复中的核心指标——语言治疗师用鼻息检测仪判断软腭能否在口腔塞音和鼻音之间正常切换。",
+  "analogies": [],
+  "examples": [],
+  "exercises": []
+}

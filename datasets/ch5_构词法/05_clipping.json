@@ -1,0 +1,100 @@
+{
+  "concept_id": 5,
+  "name_en": "Clipping",
+  "name_zh": "截短法 / 缩略法",
+  "definition_en": "The process of shortening a longer word by removing one or more syllables, while the meaning remains the same. Three types: fore-clipping, back-clipping, and middle-clipping.",
+  "definition_zh": "通过删除一个或多个音节来缩短较长词语的过程，其含义保持不变。共有三种类型：前截短、后截短和中间截短。",
+  "mnemonic": "Think of getting a haircut - same person, just shorter. 'advertisement' -> 'ad' is still the same word, just shorter.",
+  "story": "'Phone' (telephone), 'plane' (airplane), 'bus' (omnibus), 'piano' (pianoforte) are clippings that became standard. Many speakers don't know 'exam' comes from 'examination' or 'flu' from 'influenza.'",
+  "application_scenario": "Tech clippings: 'app' (application), 'blog' (weblog), 'sync' (synchronization). Academic: 'math' (mathematics), 'chem' (chemistry), 'bio' (biology), 'prof' (professor).",
+  "analogies": [
+    {
+      "text": "Elizabeth becomes Liz, Robert becomes Rob. The nickname is shorter and more casual but refers to exactly the same person. Just as close friends use nicknames, informal English uses clipped forms like 'ad' for 'advertisement.'",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Ad",
+      "meaning_zh": "广告",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "Ad (clipped from 'advertisement')",
+      "contemporary_sentence": "I saw an ad for the new iPhone on Instagram.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "Back-clipping of 'advertisement.' The clipped form is now more common than the full form in everyday speech.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "App",
+      "meaning_zh": "应用程序",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "App (clipped from 'application')",
+      "contemporary_sentence": "There is an app for almost everything these days.",
+      "sentence_source": "Authentic modern English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Clipped from 'application (software)' and popularized by Apple's 'App Store' in 2008. Using 'application' in casual speech now sounds overly formal.",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Flu",
+      "meaning_zh": "流感",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "Flu (clipped from 'influenza')",
+      "contemporary_sentence": "I missed a week of classes because I had the flu.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "Middle-clipping of 'influenza.' Many English speakers do not know or rarely use the full form. 'Influenza' is now mainly medical/scientific.",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "Identify the different word-formation processes involved in each underlined word:\n(a) Don't you ever worry that you might get AIDS?\n(b) Do you have a xerox machine?\n(c) That's really fandamtastic!\n(d) Shiel still parties every Saturday night.\n(e) These new skateboards from Zee Designs are kickass.\n(f) When I'm ill, I want to see a doc, not a vet.\n(g) The house next door was burgled when I was babysitting the Smiths' children.\n(h) I like this old sofa – it's nice and comfy.",
+      "correct_answer": "(a) AIDS: acronym (Acquired Immune Deficiency Syndrome)\n(b) xerox: eponym (from the brand name Xerox, coined from Greek 'xeros' meaning dry)\n(c) fandamtastic: blending (fantastic + fabulous/damn)\n(d) parties: conversion (noun 'party' → verb)\n(e) skateboards: compounding (skate + board); kickass: compounding (kick + ass) and conversion (verb phrase → adjective)\n(f) doc: clipping (doctor); vet: clipping (veterinarian)\n(g) burgled: backformation (from burglar); babysitting: compounding (baby + sitting)\n(h) sofa: borrowing (from Arabic suffa); comfy: hypocorism (clipping of comfortable + -y suffix)",
+      "explanation": "This comprehensive question tests 8+ word-formation processes: acronym, eponym/coinage, blending, conversion, compounding, clipping, backformation, borrowing, and hypocorism. Key distinction: burgled ← burglar is backformation (longer word existed first), while parties ← party is conversion (same form, different POS). Skateboards = compound (two whole words), fandamtastic = blend (parts of words fused).",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        },
+        {
+          "common_wrong_answer": "Calling clipping 'backformation' or vice versa",
+          "error_type": "Conceptual confusion between clipping and backformation",
+          "frequency": "Medium",
+          "corrective_feedback": "Both shorten words, but fundamentally differently: (1) POS TEST: Clipping preserves POS (advertisement N -> ad N); backformation usually CHANGES POS (babysitter N -> babysit V). (2) AFFIX TEST: Backformation removes a real/supposed AFFIX; clipping removes PHONOLOGICAL MATERIAL (syllables, not morphemes). (3) DIRECTIONALITY: In backformation, the longer word historically existed FIRST (editor before edit). (4) MEANING: Clipping never changes meaning (ad = advertisement); backformation may shift it slightly. WHY STUDENTS ERR: Both shorten words, so they are grouped together. Explicit comparison with clear criteria disambiguates them."
+        }
+      ]
+    },
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "More than one process was involved in creating the underlined forms. Identify ALL processes in each case:\n(a) Are you still using that old car-phone?\n(b) Can you FedEx the books to me today?\n(c) Police have reported an increase in carjackings in recent months.\n(d) Welcome, everyone, to karaokenight at Cathy's Bar and Grill!\n(e) Jeeves, could you tell the maid to be sure to hoover the bedroom carpet?\n(f) Would you prefer a decaf?",
+      "correct_answer": "(a) car-phone: clipping (from telephone) + compounding\n(b) FedEx: blending (Federal + Express) + conversion (noun → verb)\n(c) carjackings: blending (car + hijack) + conversion (verb → noun)\n(d) karaokenight: borrowing (from Japanese 'karaoke') + compounding\n(e) hoover: eponym (from William Hoover) + conversion (noun → verb)\n(f) decaf: clipping (from decaffeinated coffee, which itself is a blend of decaffeinated + coffee)",
+      "explanation": "Many English words are formed through MULTIPLE processes applied in sequence. FedEx: first blending to create the company name, then conversion to use it as a verb. Carjackings: blend 'car' + 'hijack', then convert verb to noun, then add plural -s. Understanding layered word formation is essential for advanced morphological analysis. Note: the order of processes matters — each step creates the base for the next.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        },
+        {
+          "common_wrong_answer": "Calling clipping 'backformation' or vice versa",
+          "error_type": "Conceptual confusion between clipping and backformation",
+          "frequency": "Medium",
+          "corrective_feedback": "Both shorten words, but fundamentally differently: (1) POS TEST: Clipping preserves POS (advertisement N -> ad N); backformation usually CHANGES POS (babysitter N -> babysit V). (2) AFFIX TEST: Backformation removes a real/supposed AFFIX; clipping removes PHONOLOGICAL MATERIAL (syllables, not morphemes). (3) DIRECTIONALITY: In backformation, the longer word historically existed FIRST (editor before edit). (4) MEANING: Clipping never changes meaning (ad = advertisement); backformation may shift it slightly. WHY STUDENTS ERR: Both shorten words, so they are grouped together. Explicit comparison with clear criteria disambiguates them."
+        }
+      ]
+    }
+  ]
+}

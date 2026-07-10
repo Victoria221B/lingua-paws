@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>语言秘境 · Linguistics Quest</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="login-page hidden" id="loginPage" style="display:none">
+  <div class="login-bg-particles" id="loginParticles"></div>
+  <div class="login-card">
+    <span class="lc-mascot">🦉</span>
+    <h2>语言<span>秘境</span>探险</h2>
+    <p class="lc-sub">LinguaQuest · 语言学智能教学平台</p>
+    <div class="login-field">
+      <label>🏫 班级</label>
+      <input type="text" id="loginClass" placeholder="例如：英语2101班" maxlength="30">
+    </div>
+    <div class="login-field">
+      <label>👤 姓名</label>
+      <input type="text" id="loginName" placeholder="请输入你的姓名" maxlength="20">
+    </div>
+    <div class="login-field">
+      <label>🎓 学号</label>
+      <input type="text" id="loginId" placeholder="请输入你的学号" maxlength="20">
+    </div>
+    <button class="login-btn" id="loginBtn" onclick="doLogin()">🗺️ 进入语言秘境</button>
+    <div class="login-error" id="loginError"></div>
+    <div class="lc-footer">基于《The Study of Language》(Yule, 4th ed.)<br>六大章节 · 42个知识点 · 83道练习题</div>
+  </div>
+</div>
+
+
+<nav class="top-bar">
+  <div class="logo-row"><div class="logo-icon">🗺️</div><span class="logo-text">语言秘境</span></div>
+  <div class="top-actions">
+    <span class="streak-display" id="streakDisplay">🔥 1天</span>
+    <span class="xp-display">💎<span id="xpDisplay">0</span></span>
+    <button class="top-btn" onclick="openPage('backpack')" title="闯关背包">🎒</button>
+    <button class="top-btn" onclick="openPage('achievements')" title="成就墙">🏆</button>
+  </div>
+</nav>
+
+<div class="page active" id="page-map">
+  <video id="bgVideo" src="assets/bg-video.mp4" autoplay loop muted playsinline></video>
+  <div class="world-map-container">
+    <div class="world-title">
+      <img src="assets/title-logo.png" alt="汪言探世界" class="title-logo">
+      <p class="w-sub">带上你的小狗伙伴，环游世界学语言</p>
+    </div>
+  </div>
+  <!-- 六国国旗导航 -->
+  <div class="flag-nav">
+    <a class="flag-item" style="left:20%" href="javascript:openBeijingWelcome()"><img src="assets/flags/china.png" alt="中国"><img class="flag-tip" src="assets/flags/tip-china.png" alt="北京_语音学"></a>
+    <a class="flag-item" style="left:32%" href="javascript:openBerlinWelcome()"><img src="assets/flags/germany.png" alt="德国"><img class="flag-tip" src="assets/flags/tip-germany.png" alt="柏林_音系学"></a>
+    <a class="flag-item" style="left:44%" href="javascript:openParisWelcome()"><img src="assets/flags/france.png" alt="法国"><img class="flag-tip" src="assets/flags/tip-france.png" alt="巴黎_构词法"></a>
+    <a class="flag-item" style="left:56%" href="javascript:openMoscowWelcome()"><img src="assets/flags/russia.png" alt="俄罗斯"><img class="flag-tip" src="assets/flags/tip-russia.png" alt="莫斯科_形态学"></a>
+    <a class="flag-item" style="left:68%" href="javascript:openLondonWelcome()"><img src="assets/flags/uk.png" alt="英国"><img class="flag-tip" src="assets/flags/tip-uk.png" alt="伦敦_语义学"></a>
+    <a class="flag-item" style="left:80%" href="javascript:openRomeWelcome()"><img src="assets/flags/italy.png" alt="意大利"><img class="flag-tip" src="assets/flags/tip-italy.png" alt="罗马_语用学"></a>
+  </div>
+</div>
+<div class="page" id="page-chapter">
+  <div class="chapter-top" id="chapterTop"></div>
+  <div class="stages-row" id="stagesRow"></div>
+  <div class="section-label">知识图鉴（点击查看完整知识卡）</div>
+  <div class="concept-list" id="conceptList"></div>
+</div>
+
+<div class="page" id="page-backpack">
+  <div style="max-width:700px;margin:0 auto;padding:24px 20px">
+    <h2 style="font-weight:900;font-size:1.5rem;margin-bottom:16px">🎒 闯关背包</h2>
+    <div id="backpackItems" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px"></div>
+  </div>
+</div>
+
+<div class="page" id="page-achievements">
+  <div style="max-width:700px;margin:0 auto;padding:24px 20px">
+    <h2 style="font-weight:900;font-size:1.5rem;margin-bottom:16px">🏆 成就墙</h2>
+    <div id="achievementList" style="display:flex;flex-direction:column;gap:10px"></div>
+  </div>
+</div>
+
+<nav class="bottom-nav">
+  <button class="nav-item active" data-page="map" onclick="openPage('map')"><span class="nav-icon">🌍</span>世界探索</button>
+  <button class="nav-item" data-page="chapter" onclick="openPage('chapter')"><span class="nav-icon">📖</span>当前地点</button>
+  <button class="nav-item" data-page="backpack" onclick="openPage('backpack')"><span class="nav-icon">🎒</span>背包</button>
+  <button class="nav-item" data-page="achievements" onclick="openPage('achievements')"><span class="nav-icon">🏆</span>成就</button>
+</nav>
+
+<button id="musicToggle" onclick="toggleMusic()" style="position:fixed;bottom:80px;right:12px;z-index:9999;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:1.2rem;cursor:pointer;border:none;transition:all .2s" title="音乐开关">🔊</button>
+<div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+<div class="drawer" id="drawer"><div class="drawer-handle"></div><div id="drawerContent"></div></div>
+<audio id="bgmAudio" preload="auto" style="display:none"></audio>
+<div class="game-overlay" id="gameOverlay"><div class="game-panel" id="gamePanel"></div></div>
+<div class="dog-feedback-overlay" id="dogFeedback" onclick="dismissDogFeedback()">
+  <img id="dogFeedbackImg" src="" alt="">
+</div>
+<div class="toast" id="toast"></div>
+
+
+  <script src="concepts-data.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+{
+  "concept_id": 20,
+  "name_en": "Diphthongs",
+  "name_zh": "双元音",
+  "definition_en": "A diphthong is a combination of two vowel sounds produced within a single syllable — the tongue moves from one vowel position to another in a continuous glide. Unlike pure vowels (monophthongs) which maintain a steady tongue position, diphthongs involve a perceptible change in quality during their production. English has five major diphthongs: [aɪ] (buy, my), [aʊ] (how, now), [ɔɪ] (boy, coin), [eɪ] (say, make), and [oʊ]/[əʊ] (go, home). In each, the first element is more prominent than the second.",
+  "definition_zh": "双元音是在一个音节内产生的两个元音的连续组合——舌头从一个元音位置连续滑向另一个元音位置。与单元音保持舌位稳定不同，双元音在发音过程中有可感知的音质变化。英语有五个主要双元音：[aɪ](buy, my)、[aʊ](how, now)、[ɔɪ](boy, coin)、[eɪ](say, make)和[oʊ]/[əʊ](go, home)。每个双元音中第一个成分比第二个更突出。",
+  "mnemonic": "Dip(双)+thong(音)=两个元音挨在一起像滑滑梯——从第一个元音滑到第二个元音，舌头在滑动中不停止。[aɪ]=从'啊'滑向'衣'，像被人踩脚时的'哎呦'前半段。五个双元音可以按终点分类：终点是[ɪ]的有[eɪ][aɪ][ɔɪ]三个；终点是[ʊ]的有[aʊ][oʊ]两个。",
+  "story": "美国南部口音以「南部元音拖长」(Southern Drawl)闻名——本质上就是把单元音变成双元音甚至三元音。'Cat'[kæt]在南部的某些口音中会变成[kæjət]（三个元音成分），把一个音节硬生生拉出三个元音的滑动。另一方面，苏格兰英语的许多变体完全没有双元音——所有标准英语的双元音都被单元音替代（'house'[hus]而不是[haʊs]）。这就是为什么苏格兰口音听起来如此与众不同——他们用一个元音发标准英语需要两个元音完成的音。",
+  "application_scenario": "语音识别系统在处理不同英语口音时需要灵活处理双元音的实现——在某些美国南部口音中[aɪ]可能变成[aː]（单元音化），在某些英国北部口音中[eɪ]可能变成[eː]。AI需要将所有变体映射到同一个底层的双元音音位类别。",
+  "analogies": [
+    {
+      "text": "双元音像滑滑梯——你不是直接从滑梯顶端跳到地面，而是沿着滑道一路滑下去。你的舌头就是滑梯上的人——从起点元音的位置一路滑到终点元音的位置。[aɪ]就是从'啊'开始、舌头一路向上向前滑到'衣'。如果单元音是站在原地——双元音就是边走边唱。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "[aɪ] — buy /baɪ/, my /maɪ/, high /haɪ/",
+      "meaning_zh": "从低央[a]滑向高前[ɪ]，舌头向上向前运动。最典型的英语双元音。",
+      "part_of_speech": "双元音",
+      "morpheme_breakdown": null,
+      "contemporary_sentence": "Say 'bye bye' slowly — you can feel your jaw closing and your tongue rising as you move through the [aɪ] diphthong. The slide IS the vowel.",
+      "sentence_source": "发音教学",
+      "is_youth_interest": 1,
+      "interest_topic": "发音观察",
+      "youth_explanation": "说bye bye的时候对着镜子看——你的嘴从张得很大([a])到逐渐闭合接近微笑([ɪ])。这就是[aɪ]的视觉痕迹——一个元音变成了两个「表情」。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "[oʊ] — go /ɡoʊ/, no /noʊ/, home /hoʊm/",
+      "meaning_zh": "从中后[o]滑向高后[ʊ]，嘴唇逐渐收得更圆更小。美式英语的典型双元音。",
+      "part_of_speech": "双元音",
+      "morpheme_breakdown": null,
+      "contemporary_sentence": "American 'no' is [noʊ] — try saying it as a pure vowel [noː] instead and you suddenly sound Scottish or Canadian.",
+      "sentence_source": "口音观察",
+      "is_youth_interest": 1,
+      "interest_topic": "口音模仿",
+      "youth_explanation": "把go发成[ɡoː]（单元音）=苏格兰口音。把go发成[ɡoʊ]（双元音）=美国口音。就是这个滑不滑动尾巴的区别，让你从苏格兰一秒穿越到阿拉巴马。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which of the following English words contains a diphthong?\n\nOptions:\n  A. cat [kæt]\n  B. bed [bɛd]\n  C. boy [bɔɪ] (✓ correct)\n  D. moon [muːn]",
+      "correct_answer": "boy [bɔɪ]",
+      "explanation": "boy含有[ɔɪ]——从[ɔ]滑向[ɪ]的双元音。cat[kæt]和bed[bɛd]含有纯单元音[æ]和[ɛ]——舌头位置稳定不滑动。moon[muːn]含有高后圆唇单元音[uː]。判断双元音的简便方法：把手放在下巴上发这个元音——如果下巴位置在发同一个元音期间有明显移动，那就是双元音。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "D「moon」",
+          "error_type": "misanalysis",
+          "frequency": "Occasional",
+          "corrective_feedback": "[uː]是纯单元音——发muːn时舌头保持在高后位置不动，嘴唇保持收圆。没有从[uː]滑向另一个元音的动作。虽然[uː]在英语中通常有轻微的滑动（特别是在一些口音中），但它在音系学上被归类为单元音——它的滑动成分是语音层面的细微现象而非音系层面的双元音结构。"
+        }
+      ]
+    }
+  ]
+}

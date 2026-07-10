@@ -1,0 +1,83 @@
+{
+  "concept_id": 19,
+  "name_en": "Elision",
+  "name_zh": "省略",
+  "definition_en": "Elision is the process of not pronouncing a sound segment that would be present in the careful pronunciation of a word in isolation. It is a normal feature of efficient, connected speech — not 'sloppiness.' E.g., 'friendship'→[frɛnʃɪp] (loss of /d/); 'every'→[ɛvri] (loss of vowel); 'you and me'→[ju‿ən‿mi] (loss of /d/).",
+  "definition_zh": "省略是在词的单独谨慎发音中本应存在的音段在连贯语流中不被发音的过程。它是高效连贯口语的正常特征——不是'懒散'。如'friendship'→[frɛnʃɪp](/d/脱落)；'every'→[ɛvri](元音脱落)；'you and me'→[ju‿ən‿mi](/d/脱落)。",
+  "mnemonic": "Elision→一个音被'省略/删掉'了。像打字时的缩写——不是你不会拼完整单词，而是为了速度跳过了某个字母。'friendship'在日常口语中几乎从不带[d]——不是懒，而是/-ndʃ-/这个三辅音丛要舌头在毫秒级内从[n]到[d]到[ʃ]——中间的[d]因为和[n]同部位而成了冗余信息。",
+  "story": "英国人对美国人有一个刻板印象——美国人说'inneresting'而不是'interesting'，因为词中/t/在鼻音和流音之间的辅音丛中被省略了。实际上这不是美国人的专利——世界各地的自然英语口语都在做同样的事。古英语中的许多辅音就是在千年的省略累积中消失的（如hlud→loud——词首/h/被省略）。",
+  "application_scenario": "听力理解训练——让学习者理解省略是自然口语的核心组成部分。'Whaddaya wanna do?'的完整形式'What do you want to do?'没有任何母语者会实际说出口。",
+  "analogies": [
+    {
+      "text": "省略像手机键盘上的输入预测——你不是忘了打某个字母，而是系统为了提高整体速度自动跳过了那个字母。'friendship'里的[d]在日常口语中就像被自动纠错机制吃掉了一样。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "friendship → [frɛnʃɪp] (loss of /d/)",
+      "meaning_zh": "辅音丛简化——/-ndʃ-/中同部位的/d/在/n/和/ʃ/之间被省略。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "friend+ship。词中/d/在/n/后/ʃ/前的辅音丛中被省略。",
+      "contemporary_sentence": "No native English speaker pronounces the /d/ in 'friendship' in normal conversation. It's the phonological system automatically simplifying a complex three-consonant cluster.",
+      "sentence_source": "口语观察",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "you and me → [ju‿ən‿mi] (loss of /d/)",
+      "meaning_zh": "功能词缩减——连词'and'中的/d/在日常口语中几乎从不发音。",
+      "part_of_speech": "代词短语",
+      "morpheme_breakdown": "you+and+me→[ju‿ən‿mi]。and的/d/被省略，元音缩减为schwa。",
+      "contemporary_sentence": "'You and me against the world' is never sung with a /d/ in 'and.' Elision makes the rhythm work.",
+      "sentence_source": "流行音乐",
+      "is_youth_interest": 1,
+      "interest_topic": "音乐/歌词",
+      "youth_explanation": "你听过哪首情歌把'you and me'里的and完整唱出/d/的吗？一首都没有。因为[d]会把节奏拖慢——省略让旋律流畅。所有流行歌手都在本能地使用音系学。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "'government'→[ɡʌvɚmənt] or even [ɡʌvmənt]",
+      "meaning_zh": "省略的又一经典案例——government中的/n/在/m/和/ə/之间被省略。三音节→两音节。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "govern+ment。/n/在/m/和/ə/的连续中省略。许多英语母语者已经将其拼写心理表征更新为'govemment'。",
+      "contemporary_sentence": "Many native speakers pronounce 'government' as 'govemment' — the /n/ is elided between /m/ and /ə/. Some even write 'govemment' by mistake, proving the elision has altered their mental representation.",
+      "sentence_source": "语言演变",
+      "is_youth_interest": 1,
+      "interest_topic": "语言变化",
+      "youth_explanation": "很多母语者把'government'念成'govemment'——词中的/n/被省略了。更震撼的是：有些人甚至开始拼写'govemment'——省略不仅改变了发音，还开始改变拼写心理表征。今天的省略就是明天的标准拼写。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "fill_blank",
+      "question_text": "The word 'friendship' is normally pronounced without the __ sound. This process is called ____.",
+      "correct_answer": "d; elision (省略)",
+      "explanation": "在谨慎发音中'friendship'是/frɛndʃɪp/(有/d/)，但在日常连贯口语中/d/被省略了——因为/d/在/n/和/ʃ/之间的三辅音丛中成为可省略的冗余辅音。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which of the following involves ELISION (not assimilation)?\n\nOptions:\n  A. 'have to'→[hæftə]\n  B. 'did you'→[dɪdʒə]\n  C. 'camera'→[kæmrə] ✓\n  D. 'because'→[bɪkəz]",
+      "correct_answer": "C — 'camera'→[kæmrə] (loss of the unstressed vowel /ə/).",
+      "explanation": "省略=音段消失。[kæmrə]中第二个音节的元音完全消失——原位置不再有任何声音。A是同化(/v/→[f])。B是协同发音导致的融合。D是元音弱化但不是完全消失。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "Elision is the complete ____ of a sound segment in connected speech, typically occurring in complex ____ clusters or in ____ syllables. It is a ____ feature of natural speech, not a speech error.",
+      "correct_answer": "disappearance/omission(消失/脱落); consonant(辅音); unstressed(非重读); normal(正常的)",
+      "explanation": "省略=音段完全消失。常见于辅音丛中（如friendship中/d/的脱落）和非重读音节中（如every→[ɛvri]）。省略是正常口语的特征，不是错误。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

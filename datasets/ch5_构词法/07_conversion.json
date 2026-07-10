@@ -1,0 +1,83 @@
+{
+  "concept_id": 7,
+  "name_en": "Conversion",
+  "name_zh": "转类法 / 词性转换 / 零派生",
+  "definition_en": "The process of changing the part of speech of a word without adding any affix. Also called 'zero derivation.' Extremely productive in modern English, especially noun-to-verb conversion.",
+  "definition_zh": "在不添加任何词缀的情况下改变一个词的词性的过程。也称为'零派生'。在现代英语中极其能产，尤其是名词到动词的转换。",
+  "mnemonic": "A person changing jobs without changing appearance - same person, different role. 'Email' = noun ('I sent an email') or verb ('I will email you').",
+  "story": "Shakespeare was a master: 'He childed as I fathered' uses 'child' as a verb. Modern: we 'Google' information, 'friend' someone on Facebook, 'text' a message, 'binge-watch' shows.",
+  "application_scenario": "Digital: 'to bookmark,' 'to blog,' 'to tweet,' 'to Uber,' 'to Zoom.' Business: 'to action an item,' 'to task someone.' Bottle (N) -> to bottle (V).",
+  "analogies": [
+    {
+      "text": "Professor Smith also coaches the debate team - same person, same name, different role. 'Email' is the same word-form whether functioning as a noun ('I sent an email') or a verb ('I will email you').",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Bottle",
+      "meaning_zh": "瓶子（名）/ 装瓶（动）",
+      "part_of_speech": "Noun -> Verb",
+      "morpheme_breakdown": "Bottle (single morpheme; zero derivation)",
+      "contemporary_sentence": "She bought a bottle of water. / The company bottles spring water at its factory.",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "Classic noun-to-verb conversion. The noun names a container; the verb means 'to put into that container.' Similar: can, bag, box, pocket.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Google",
+      "meaning_zh": "谷歌（名）/ 用谷歌搜索（动）",
+      "part_of_speech": "Noun (proper) -> Verb",
+      "morpheme_breakdown": "Google (coined word converted without change)",
+      "contemporary_sentence": "I googled the professor's name to find her publications.",
+      "sentence_source": "Authentic modern English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "A coined proper noun that converted to a verb. The company discourages generic use (trademark erosion risk, as happened with 'aspirin' and 'escalator').",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Friend",
+      "meaning_zh": "朋友（名）/ 加好友（动）",
+      "part_of_speech": "Noun -> Verb",
+      "morpheme_breakdown": "Friend (single morpheme; zero derivation)",
+      "contemporary_sentence": "She friended me on Facebook after we met at the party.",
+      "sentence_source": "Authentic modern English (social media)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Social media-driven conversion. 'Unfriend' was later created by adding a prefix, showing how conversion and derivation interact.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "Identify the different word-formation processes involved in each underlined word:\n(a) Don't you ever worry that you might get AIDS?\n(b) Do you have a xerox machine?\n(c) That's really fandamtastic!\n(d) Shiel still parties every Saturday night.\n(e) These new skateboards from Zee Designs are kickass.\n(f) When I'm ill, I want to see a doc, not a vet.\n(g) The house next door was burgled when I was babysitting the Smiths' children.\n(h) I like this old sofa – it's nice and comfy.",
+      "correct_answer": "(a) AIDS: acronym (Acquired Immune Deficiency Syndrome)\n(b) xerox: eponym (from the brand name Xerox, coined from Greek 'xeros' meaning dry)\n(c) fandamtastic: blending (fantastic + fabulous/damn)\n(d) parties: conversion (noun 'party' → verb)\n(e) skateboards: compounding (skate + board); kickass: compounding (kick + ass) and conversion (verb phrase → adjective)\n(f) doc: clipping (doctor); vet: clipping (veterinarian)\n(g) burgled: backformation (from burglar); babysitting: compounding (baby + sitting)\n(h) sofa: borrowing (from Arabic suffa); comfy: hypocorism (clipping of comfortable + -y suffix)",
+      "explanation": "This comprehensive question tests 8+ word-formation processes: acronym, eponym/coinage, blending, conversion, compounding, clipping, backformation, borrowing, and hypocorism. Key distinction: burgled ← burglar is backformation (longer word existed first), while parties ← party is conversion (same form, different POS). Skateboards = compound (two whole words), fandamtastic = blend (parts of words fused).",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "In Kamhmu, the word 'sal' means 'to put an ornament in the ear.' What would be the word for 'an ear ornament'?",
+      "correct_answer": "sal (the same form serves as both the verb 'to put an ornament in the ear' and the noun 'an ear ornament' — there is no change in form).",
+      "explanation": "This tests morphological pattern recognition. In Kamhmu, the same form 'sal' functions as both a verb and a noun without any morphological change — similar to English conversion (zero derivation) where a word changes part of speech without adding an affix (e.g., 'email' as both noun and verb). The key insight is that not all languages use overt affixation to signal category change; some, like Kamhmu in this example, rely on context.",
+      "points": 2,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "More than one process was involved in creating the underlined forms. Identify ALL processes in each case:\n(a) Are you still using that old car-phone?\n(b) Can you FedEx the books to me today?\n(c) Police have reported an increase in carjackings in recent months.\n(d) Welcome, everyone, to karaokenight at Cathy's Bar and Grill!\n(e) Jeeves, could you tell the maid to be sure to hoover the bedroom carpet?\n(f) Would you prefer a decaf?",
+      "correct_answer": "(a) car-phone: clipping (from telephone) + compounding\n(b) FedEx: blending (Federal + Express) + conversion (noun → verb)\n(c) carjackings: blending (car + hijack) + conversion (verb → noun)\n(d) karaokenight: borrowing (from Japanese 'karaoke') + compounding\n(e) hoover: eponym (from William Hoover) + conversion (noun → verb)\n(f) decaf: clipping (from decaffeinated coffee, which itself is a blend of decaffeinated + coffee)",
+      "explanation": "Many English words are formed through MULTIPLE processes applied in sequence. FedEx: first blending to create the company name, then conversion to use it as a verb. Carjackings: blend 'car' + 'hijack', then convert verb to noun, then add plural -s. Understanding layered word formation is essential for advanced morphological analysis. Note: the order of processes matters — each step creates the base for the next.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

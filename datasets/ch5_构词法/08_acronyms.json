@@ -1,0 +1,74 @@
+{
+  "concept_id": 8,
+  "name_en": "Acronyms",
+  "name_zh": "首字母缩略词",
+  "definition_en": "The process of forming new words from the initial letters of a set of other words. True acronyms are pronounced as single words (NASA, NATO); initialisms are spelled letter by letter (FBI, CIA).",
+  "definition_zh": "从一组其他词的首字母构成新词的过程。真正的首字母缩略词作为单个单词发音（NASA），首字母连写词逐字母发音（FBI）。",
+  "mnemonic": "Take first letters and pronounce as a word: 'RADAR' from Radio Detection And Ranging. If spelled letter by letter ('F-B-I'), it's an initialism.",
+  "story": "WWII spawned many acronyms. 'RADAR,' 'SCUBA,' and 'LASER' are now ordinary words - many users don't know they stand for anything. 'LASER' = Light Amplification by Stimulated Emission of Radiation.",
+  "application_scenario": "Digital: 'LOL,' 'BRB,' 'FAQ,' 'YOLO,' 'FOMO,' 'TL;DR,' 'ASAP,' 'PIN,' 'CAPTCHA.' Chinese internet: 'YYDS' (永远的神), 'xswl' (笑死我了).",
+  "analogies": [
+    {
+      "text": "NBA (National Basketball Association) - take the first letter of each word and create a short, punchy name. People say 'I'm watching the NBA' without thinking about what the letters stand for, just as 'Laser' and 'Radar' have become ordinary words.",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "NASA",
+      "meaning_zh": "美国国家航空航天局",
+      "part_of_speech": "Noun (proper)",
+      "morpheme_breakdown": "N-A-S-A (National Aeronautics and Space Administration)",
+      "contemporary_sentence": "NASA launched the James Webb Space Telescope in 2021.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "A true acronym - pronounced as a single word, not letter by letter. This distinguishes it from initialisms like 'FBI.'",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "LOL",
+      "meaning_zh": "大笑 / 哈哈",
+      "part_of_speech": "Interjection / Verb",
+      "morpheme_breakdown": "L-O-L (Laugh Out Loud)",
+      "contemporary_sentence": "That meme made me LOL in the middle of the library.",
+      "sentence_source": "Authentic modern English (digital)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Technically an initialism (pronounced letter by letter). Has undergone conversion ('I LOLed') and is listed in major dictionaries.",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "YOLO",
+      "meaning_zh": "你只活一次",
+      "part_of_speech": "Interjection / Noun",
+      "morpheme_breakdown": "Y-O-L-O (You Only Live Once)",
+      "contemporary_sentence": "I bought the expensive concert tickets because YOLO.",
+      "sentence_source": "Authentic modern English (pop culture)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Popularized by Drake in 2011. Demonstrates how acronyms encapsulate entire philosophies and function as more than abbreviations.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "Identify the different word-formation processes involved in each underlined word:\n(a) Don't you ever worry that you might get AIDS?\n(b) Do you have a xerox machine?\n(c) That's really fandamtastic!\n(d) Shiel still parties every Saturday night.\n(e) These new skateboards from Zee Designs are kickass.\n(f) When I'm ill, I want to see a doc, not a vet.\n(g) The house next door was burgled when I was babysitting the Smiths' children.\n(h) I like this old sofa – it's nice and comfy.",
+      "correct_answer": "(a) AIDS: acronym (Acquired Immune Deficiency Syndrome)\n(b) xerox: eponym (from the brand name Xerox, coined from Greek 'xeros' meaning dry)\n(c) fandamtastic: blending (fantastic + fabulous/damn)\n(d) parties: conversion (noun 'party' → verb)\n(e) skateboards: compounding (skate + board); kickass: compounding (kick + ass) and conversion (verb phrase → adjective)\n(f) doc: clipping (doctor); vet: clipping (veterinarian)\n(g) burgled: backformation (from burglar); babysitting: compounding (baby + sitting)\n(h) sofa: borrowing (from Arabic suffa); comfy: hypocorism (clipping of comfortable + -y suffix)",
+      "explanation": "This comprehensive question tests 8+ word-formation processes: acronym, eponym/coinage, blending, conversion, compounding, clipping, backformation, borrowing, and hypocorism. Key distinction: burgled ← burglar is backformation (longer word existed first), while parties ← party is conversion (same form, different POS). Skateboards = compound (two whole words), fandamtastic = blend (parts of words fused).",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "What are 'initialisms'? Were there any examples in this chapter?",
+      "correct_answer": "Initialisms are abbreviations made up of the first letters of words that cannot be pronounced as a single word — they must be spelled out letter by letter. Examples: FBI (Federal Bureau of Investigation), CIA (Central Intelligence Agency). In contrast, NASA is an acronym because it IS pronounced as a word ('nah-suh'). The chapter included examples of acronyms (AIDS, NASA) but not explicit initialisms.",
+      "explanation": "The key distinction: acronyms are pronounced as words (NASA, laser, scuba, AIDS); initialisms are spelled out letter by letter (FBI, CIA, BBC, USA). Both are formed from initial letters, but pronunciation determines the category. Students often confuse these two terms. Interestingly, some acronyms like 'laser' become so common that people forget they stand for anything at all.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

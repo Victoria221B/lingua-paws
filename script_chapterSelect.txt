@@ -1,0 +1,52 @@
+At pos 26880111:
+tle) {
+  return '<div class="topbar">' +
+    '<button class="back-btn" onclick="chapterSelect()">← 选章节</button>' +
+    '<button class="back-btn" onclick="gameList()" style="ma
+
+At pos 26883318:
+24:25 };
+
+// ========== PAGE: Destination Cards (Main Home) ==========
+function chapterSelect() {
+  A.style.maxWidth = '';
+  A.style.padding = '';
+  document.body.style.backgr
+
+At pos 26888254:
+px">🚀 开始探索 · Start Exploring</button>' +
+    '<button class="back-btn" onclick="chapterSelect()" style="margin-top:12px">← 返回选择章节</button>' +
+    '</div>';
+}
+
+// ========== PA
+
+At pos 26889225:
+5-mode');
+    document.body.classList.remove('ch6-mode');
+  }
+  if (!CHAPTER) { chapterSelect(); return; }
+  var cfg = CHAPTERS[CHAPTER];
+  var html = '<div class="topbar">' +
+
+At pos 26889360:
+];
+  var html = '<div class="topbar">' +
+    '<button class="back-btn" onclick="chapterSelect()">← 选章节</button>' +
+    '<button class="back-btn" onclick="startChapter(' + CHAP
+
+At pos 26916677:
+= 0) {
+    A.innerHTML = '<div class="topbar"><button class="back-btn" onclick="chapterSelect()">← 选章节</button><button class="back-btn" onclick="gameList()" style="margin-left
+
+At pos 26925699:
+20px"><p style="color:var(--red)">⚠️ 数据加载失败，请刷新页面</p></div>';
+    return;
+  }
+  chapterSelect();
+}
+
+// Boot
+window.onload = function() { init(); };
+
+

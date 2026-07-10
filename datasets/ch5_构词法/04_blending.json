@@ -1,0 +1,122 @@
+{
+  "concept_id": 4,
+  "name_en": "Blending",
+  "name_zh": "混成法 / 拼缀法",
+  "definition_en": "The process of combining the beginning of one word with the end of another to form a new word. Unlike compounding, blending involves reduction of at least one source word. Blends are sometimes called 'portmanteau words.'",
+  "definition_zh": "将一个词的开头部分与另一个词的结尾部分组合在一起形成新词的过程。与复合法不同，混成法通常涉及至少缩短一个源词。",
+  "mnemonic": "Think of making a smoothie - take part of a banana and part of a strawberry, blend them. 'smog' = 'smoke' + 'fog'. You lose the original shape of both ingredients.",
+  "story": "Lewis Carroll coined the term 'portmanteau' in Through the Looking-Glass (1871) and created 'chortle' (chuckle+snort). Modern blends: 'brunch,' 'motel,' 'infomercial,' 'staycation.'",
+  "application_scenario": "Social media blends: 'vlog' (video+blog), 'webinar' (web+seminar), 'podcast' (iPod+broadcast), 'frenemy' (friend+enemy), 'glamping' (glamorous+camping).",
+  "analogies": [
+    {
+      "text": "Making a smoothie: you do not use whole fruits - you blend part of a banana with part of a strawberry. 'Brunch' blends 'breakfast' + 'lunch' the same way. You lose the original shape but create a new flavor.",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Brunch",
+      "meaning_zh": "早午餐",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "br- (from breakfast) + -unch (from lunch)",
+      "contemporary_sentence": "We slept in and went out for brunch around 11 AM.",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "The classic blend example. So well-established that many speakers do not realize it is a blend.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Podcast",
+      "meaning_zh": "播客",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "pod- (from iPod) + -cast (from broadcast)",
+      "contemporary_sentence": "I listen to a linguistics podcast on my way to campus.",
+      "sentence_source": "Authentic modern English (tech)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Blends 'iPod' with 'broadcast.' Although podcasts are no longer primarily consumed on iPods, the blend has stuck, outliving the original referent.",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Frenemy",
+      "meaning_zh": "亦敌亦友的人",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "fr- (from friend) + -enemy (from enemy)",
+      "contemporary_sentence": "She is my frenemy - we act friendly but compete constantly.",
+      "sentence_source": "Authentic modern English (pop culture)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Blends 'friend' and 'enemy' to describe a person who pretends friendship but acts like an enemy. Popularized by Sex and the City.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "Identify the different word-formation processes involved in each underlined word:\n(a) Don't you ever worry that you might get AIDS?\n(b) Do you have a xerox machine?\n(c) That's really fandamtastic!\n(d) Shiel still parties every Saturday night.\n(e) These new skateboards from Zee Designs are kickass.\n(f) When I'm ill, I want to see a doc, not a vet.\n(g) The house next door was burgled when I was babysitting the Smiths' children.\n(h) I like this old sofa – it's nice and comfy.",
+      "correct_answer": "(a) AIDS: acronym (Acquired Immune Deficiency Syndrome)\n(b) xerox: eponym (from the brand name Xerox, coined from Greek 'xeros' meaning dry)\n(c) fandamtastic: blending (fantastic + fabulous/damn)\n(d) parties: conversion (noun 'party' → verb)\n(e) skateboards: compounding (skate + board); kickass: compounding (kick + ass) and conversion (verb phrase → adjective)\n(f) doc: clipping (doctor); vet: clipping (veterinarian)\n(g) burgled: backformation (from burglar); babysitting: compounding (baby + sitting)\n(h) sofa: borrowing (from Arabic suffa); comfy: hypocorism (clipping of comfortable + -y suffix)",
+      "explanation": "This comprehensive question tests 8+ word-formation processes: acronym, eponym/coinage, blending, conversion, compounding, clipping, backformation, borrowing, and hypocorism. Key distinction: burgled ← burglar is backformation (longer word existed first), while parties ← party is conversion (same form, different POS). Skateboards = compound (two whole words), fandamtastic = blend (parts of words fused).",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        },
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    },
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "More than one process was involved in creating the underlined forms. Identify ALL processes in each case:\n(a) Are you still using that old car-phone?\n(b) Can you FedEx the books to me today?\n(c) Police have reported an increase in carjackings in recent months.\n(d) Welcome, everyone, to karaokenight at Cathy's Bar and Grill!\n(e) Jeeves, could you tell the maid to be sure to hoover the bedroom carpet?\n(f) Would you prefer a decaf?",
+      "correct_answer": "(a) car-phone: clipping (from telephone) + compounding\n(b) FedEx: blending (Federal + Express) + conversion (noun → verb)\n(c) carjackings: blending (car + hijack) + conversion (verb → noun)\n(d) karaokenight: borrowing (from Japanese 'karaoke') + compounding\n(e) hoover: eponym (from William Hoover) + conversion (noun → verb)\n(f) decaf: clipping (from decaffeinated coffee, which itself is a blend of decaffeinated + coffee)",
+      "explanation": "Many English words are formed through MULTIPLE processes applied in sequence. FedEx: first blending to create the company name, then conversion to use it as a verb. Carjackings: blend 'car' + 'hijack', then convert verb to noun, then add plural -s. Understanding layered word formation is essential for advanced morphological analysis. Note: the order of processes matters — each step creates the base for the next.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        },
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "Who invented the term 'portmanteau words'? How many examples were included in this chapter?",
+      "correct_answer": "Lewis Carroll coined the term 'portmanteau words' in Through the Looking-Glass (1871). He created examples including 'chortle' (chuckle + snort) and 'galumph' (gallop + triumph). The chapter included: gasohol, smog, smaze, telemark, bit, brunch, motel, telecast, Franglais, Spanglish, telex, infotainment, simulcast, modem.",
+      "explanation": "A portmanteau (or blend) combines portions of two or more separate words. Humpty Dumpty explained: 'It's like a portmanteau — there are two meanings packed into one word.' Interestingly, 'portmanteau' itself is a blend, from French 'porter' (to carry) + 'manteau' (cloak). Carroll's ability to invent enduring blends demonstrates the creative power of this word-formation process.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        },
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    }
+  ]
+}

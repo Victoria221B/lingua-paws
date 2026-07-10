@@ -1,0 +1,84 @@
+{
+  "concept_id": 3,
+  "name_en": "Voiced and Voiceless Sounds",
+  "name_zh": "清音与浊音（清浊对立）",
+  "definition_en": "Voiced sounds are produced with the vocal folds drawn together, vibrating as air passes through them (can be felt by placing a finger on the Adam's apple). Voiceless sounds are produced with the vocal folds spread apart, allowing air to pass through unimpeded without vibration. The voiced/voiceless distinction is the single most important binary feature in consonant classification. In English, many consonants come in voiced-voiceless pairs differing only in this feature: /p/-/b/, /t/-/d/, /k/-/g/, /f/-/v/, /θ/-/ð/, /s/-/z/, /ʃ/-/ʒ/, /tʃ/-/dʒ/.",
+  "definition_zh": "浊音：声带靠拢，气流通过时声带振动（可用手指摸喉结感受到）。清音：声带分开，气流自由通过，声带不振动。清浊对立是辅音分类中最重要的二元特征。英语中许多辅音成对出现，仅以清浊区分：/p/-/b/、/t/-/d/、/k/-/g/、/f/-/v/、/θ/-/ð/、/s/-/z/、/ʃ/-/ʒ/、/tʃ/-/dʒ/。所有元音和鼻音都是浊音。",
+  "mnemonic": "手摸喉结法——发「ssssss」（清音）手指无振动，发「zzzzzz」（浊音）手指嗡嗡响。这就是区分清浊的全部秘密。在英语中，所有鼻音[m][n][ŋ]都是浊音，唯一无声带振动的擦音中[h]很特殊因为它根本没有口腔动作。",
+  "story": "声带的振动频率决定了音高——男性的声带更长更厚，振动频率约120Hz（低音），女性约210Hz（中音），儿童约300Hz（高音）。这就是为什么不同性别和年龄听起来音高不同。但有趣的是：在清辅音（如[s]）中，声带完全打开，此时声带不起任何作用——这就意味着一个发音[s]的人「此刻没有使用他/她的声带」。在声带上做过手术的人往往被要求只发清辅音来让声带休息。",
+  "application_scenario": "语音识别系统最基础的声学特征之一就是「声带振动检测」——通过分析声波中是否有周期性脉冲来判断当前帧是清音还是浊音。日本母语者学英语时最经典的口音特征就是混淆清浊——他们用送气/不送气来替代英语的清浊区分，导致 'boat' 和 'vote' 难以区分。AI发音评测系统需要专门针对L1日语的学习者添加清浊检测模块。",
+  "analogies": [
+    {
+      "text": "声带像两扇滑动门。清音=两扇门完全打开，风（气流）安静穿过，门不震动。浊音=两扇门微微闭合，风穿过时门帘震动发出嗡嗡声。把手指放在喉结上交替发[ssss]和[zzzz]——[s]安静无声带振动，[z]像喉结里有一个小马达在运转。",
+      "type": "daily_life"
+    },
+    {
+      "text": "清浊对立就像电灯开关——只能是开或关，没有中间状态。在音系学的二元特征体系中，这个开关被标记为[+voice]（浊）或[-voice]（清）。世界上所有语言的辅音系统都使用这个开关，尽管具体哪些音位在这个开关上的取值因语言而异。",
+      "type": "cross_discipline"
+    },
+    {
+      "text": "摇滚乐中的「嘶吼嗓」(Growl)和「清嗓」(Clean vocal)——死亡金属主唱的深喉嘶吼是声带极度紧张的浊音；而黑金属的「黑腔」(Shriek)更接近清擦音的极端延伸。金属乐的主唱们在不自知的情况下，用声带做着语音学实验。",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "fan /fæn/ ↔ van /væn/",
+      "meaning_zh": "/f/（清唇齿擦音）vs /v/（浊唇齿擦音）——两者唯一的区别是声带振动。上齿碰下唇的动作完全一样，但/f/不振动声带，/v/振。",
+      "part_of_speech": "名词对",
+      "morpheme_breakdown": "fan = f + an; van = v + an。唯一差异：词首辅音的清浊。",
+      "contemporary_sentence": "Being a 'fan' of someone vs. driving a 'van' — one tiny voicing distinction carries a massive meaning difference across the English lexicon.",
+      "sentence_source": "ESL教学经典",
+      "is_youth_interest": 1,
+      "interest_topic": "发音笑话",
+      "youth_explanation": "你是某人的'fan'（粉丝）还是开着'van'（货车）——这个清浊差异决定你是追星还是送货。很多英语学习者在口语中把二者全发成/f/，导致 every fan feels like driving every van。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "sip /sɪp/ ↔ zip /zɪp/",
+      "meaning_zh": "/s/（清齿龈擦音）vs /z/（浊齿龈擦音）。sip=小口喝，zip=拉链/快速移动。",
+      "part_of_speech": "动词对",
+      "morpheme_breakdown": "s/z + ip。唯一差异：词首辅音的清浊。",
+      "contemporary_sentence": "You sip your drink (轻轻啜饮) vs. you zip your jacket (拉上拉链). One phoneme. The difference is purely in your larynx, not your mouth.",
+      "sentence_source": "发音教学",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which of the following English consonant pairs is distinguished ONLY by voicing?\n\nOptions:\n  A. /p/ and /t/\n  B. /f/ and /θ/\n  C. /s/ and /z/ (✓ correct)\n  D. /m/ and /b/",
+      "correct_answer": "/s/ and /z/",
+      "explanation": "/s/ and /z/ are both alveolar fricatives — same place (alveolar ridge), same manner (fricative). The ONLY difference is that /s/ is voiceless and /z/ is voiced. In contrast: /p/ vs /t/ differ in PLACE (bilabial vs alveolar); /f/ vs /θ/ differ in PLACE (labiodental vs dental); /m/ vs /b/ differ in MANNER (nasal vs stop).",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "D「/m/ and /b/」",
+          "error_type": "confusion_with_other",
+          "frequency": "High",
+          "corrective_feedback": "/m/ 和 /b/ 都是双唇浊音，但区别在于发音方法：/m/是鼻音（软腭降下，气流从鼻腔出），/b/是口腔塞音（软腭上升，气流从口腔爆破而出）。它们不是清浊对——两者都是浊音（[+voice]）。清浊对指的是仅以声带振动区分、发音部位和方法完全相同的两个音。"
+        }
+      ]
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "Place your finger on your Adam's apple. When you say [ssss], there is ____ vibration. When you say [zzzz], there is ____ vibration. This test distinguishes ____ sounds from ____ sounds.",
+      "correct_answer": "no; clear/audible; voiceless; voiced（或：无；有；清；浊）",
+      "explanation": "手指放在喉结上交替发 [sssss] 和 [zzzzz]——这是每个语音学课堂第一节课必做的经典实验。声带振动的有无就是清浊的物理基础。这是人类语音系统中最基本的二元对立。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "认为发清音也有振动",
+          "error_type": "misanalysis",
+          "frequency": "Occasional",
+          "corrective_feedback": "你感觉到的可能不是声带振动，而是气流的冲击或者口腔肌肉的紧张。清音的定义就是声带不振动。再试一次：用手指紧紧按住喉结，慢慢发 [sssss]——你应该只感觉到气流声，喉结内部完全静止。"
+        }
+      ]
+    }
+  ]
+}

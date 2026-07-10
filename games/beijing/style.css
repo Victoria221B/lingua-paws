@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', system-ui, sans-serif;
+  background: #1a1a2e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.launch-container {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.launch-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.launch-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.2);
+  z-index: 1;
+}
+
+.launch-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.launch-emoji {
+  font-size: 6rem;
+  animation: bounce 2s infinite;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.launch-badge {
+  display: inline-block;
+  padding: 6px 20px;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+  background: rgba(192, 57, 43, 0.1);
+  color: #c0392b;
+}
+
+.launch-title {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 6px;
+  letter-spacing: -1px;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.launch-desc {
+  font-size: 1rem;
+  color: #fff;
+  margin-bottom: 8px;
+  max-width: 500px;
+  line-height: 1.5;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.launch-stats {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin: 16px 0 24px;
+  flex-wrap: wrap;
+}
+
+.launch-stat {
+  text-align: center;
+}
+
+.launch-stat-num {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.launch-stat-lbl {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.85);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.launch-btn {
+  display: inline-block;
+  padding: 18px 48px;
+  border-radius: 99px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #fff;
+  background: #c0392b;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+  font-family: inherit;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.launch-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.3);
+}
+
+.launch-btn:active {
+  transform: scale(0.97);
+}
+
+.launch-btn .arrow {
+  display: inline-block;
+  transition: transform 0.3s;
+  margin-left: 6px;
+}
+
+.launch-btn:hover .arrow {
+  transform: translateX(4px);
+}
+
+.launch-footer {
+  margin-top: 12px;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.launch-footer a {
+  color: #fff;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* 国旗符号 */
+.launch-flag {
+  font-size: 3rem;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 4px;
+  letter-spacing: 2px;
+}
+
+/* 欢迎语 */
+.launch-welcome {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 16px;
+}

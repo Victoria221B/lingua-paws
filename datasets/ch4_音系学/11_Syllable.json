@@ -1,0 +1,83 @@
+{
+  "concept_id": 11,
+  "name_en": "Syllable",
+  "name_zh": "音节",
+  "definition_en": "A syllable is a unit of spoken language consisting of a vowel-like sound (the nucleus), optionally preceded by one or more consonants (onset) and/or followed by one or more consonants (coda). The nucleus and coda together form the rhyme. Every syllable must have a nucleus. The most common syllable type across all human languages is CV (consonant + vowel).",
+  "definition_zh": "音节是口语单位，包含一个元音般的音（韵核），可前面加辅音（节首）和/或后面跟辅音（韵尾）。韵核+韵尾=韵。每个音节必须有韵核。跨语言最常见的音节类型是CV。",
+  "mnemonic": "Syllable → 一个音节像一根糖葫芦串：左边山楂(onset节首)+中间大果(nucleus韵核)+右边山楂(coda韵尾)。韵核是必备的——没有山楂的棍子不叫糖葫芦。'a'=只有大果没有山楂；'strengths'=左边三个小山楂+大果+右边三个小山楂的超级糖葫芦。",
+  "story": "世界上最简单的音节在夏威夷语中——严格CV结构，绝无辅音丛。这就是为什么'Merry Christmas'在夏威夷语中变成'Mele Kalikimaka'——每个英语辅音丛都被拆成独立的CV音节。",
+  "application_scenario": "音节计数是语音评测中判断流利度的基础指标——AI评测系统通过检测韵核来计数音节、识别重音音节、计算学习者的语速和节奏模式。",
+  "analogies": [
+    {
+      "text": "音节像一串糖葫芦——左边山楂=节首onset(辅音，可有可无)，中间大果=韵核nucleus(元音，必须存在)，右边山楂=韵尾coda(辅音，可有可无)。'a'=只有大果没有山楂；'strengths'=超级糖葫芦。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "CV: 'go' /ɡoʊ/ — onset + nucleus",
+      "meaning_zh": "最简单的完整英语音节。CV是跨语言最常见的音节类型。",
+      "part_of_speech": "动词",
+      "morpheme_breakdown": "/ɡ/=onset + /oʊ/=nucleus。韵尾为零。",
+      "contemporary_sentence": "CV is the universal default syllable — every human language allows CV syllables.",
+      "sentence_source": "语言共性",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "CCCVCCC: 'strengths' /strɛŋkθs/",
+      "meaning_zh": "英语最长单音节词之一——一个韵核元音被七个辅音包围。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "Onset=/str-/(3辅音), Nucleus=/ɛ/, Coda=/-ŋkθs/(4辅音)",
+      "contemporary_sentence": "'Strengths' is the longest one-syllable word in English — one vowel carrying seven consonants.",
+      "sentence_source": "词汇冷知识",
+      "is_youth_interest": 1,
+      "interest_topic": "语言极限",
+      "youth_explanation": "strengths——一个元音扛着7个辅音。试着连说5遍——你的舌头在那瞬间做了多少次急转弯？这是英语音节的终极挑战。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Hawaiian 'Mele Kalikimaka' ← English 'Merry Christmas'",
+      "meaning_zh": "夏威夷语的音节严格遵循CV模板——所有辅音丛都通过插入元音来拆解为CV开音节。Me-le Ka-li-ki-ma-ka=Mer-ry Christ-mas。",
+      "part_of_speech": "专有名词",
+      "morpheme_breakdown": "Merry→Mele(插入元音); Christmas→Kalikimaka(每个辅音→CV音节)",
+      "contemporary_sentence": "'Mele Kalikimaka' is proof that syllable structure is language-specific — Hawaiian CV-only phonotactics reshape even borrowed Christmas into five open syllables.",
+      "sentence_source": "语言接触",
+      "is_youth_interest": 1,
+      "interest_topic": "圣诞/文化",
+      "youth_explanation": "夏威夷人说'圣诞快乐'是'Mele Kalikimaka'——不是他们'发不准'Merry Christmas，而是夏威夷语的音节模板只允许CV结构。所以这个英语词被塞进了夏威夷语的音节'模具'里——每一个辅音都被配了一个元音。语言接触=模具重铸。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "fill_blank",
+      "question_text": "The English word 'splash' /splæʃ/ has ____ consonant(s) in its onset and ____ consonant(s) in its coda. Its syllable structure is ____.",
+      "correct_answer": "3; 1; CCCVCC",
+      "explanation": "splash=/spl/(3辅音onset)+ /æ/(nucleus)+ /ʃ/(1辅音coda)=CCCVCC结构。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Every syllable must contain:\n\nOptions:\n  A. An onset (consonant)\n  B. A nucleus (vowel or syllabic consonant) ✓\n  C. Both an onset and a coda\n  D. A coda (consonant)",
+      "correct_answer": "B — A nucleus (typically a vowel, sometimes a syllabic consonant). Onset and coda are optional.",
+      "explanation": "韵核是音节的必备部件——没有韵核就没有音节。节首和韵尾都是可选的。例如'a'(只有韵核，无节首无韵尾)，'go'(C+V，无韵尾)。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "An ____ syllable ends with a vowel (no coda), like 'go'/ɡoʊ/. A ____ syllable ends with one or more consonants (has a coda), like 'cat'/kæt/.",
+      "correct_answer": "open(开); closed(闭)",
+      "explanation": "开音节=韵尾为零（元音直接结束）。闭音节=有韵尾辅音（元音被辅音'关闭'）。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

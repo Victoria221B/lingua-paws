@@ -1,0 +1,83 @@
+{
+  "concept_id": 7,
+  "name_en": "Contrastive Distribution",
+  "name_zh": "对比分布",
+  "definition_en": "Contrastive distribution is the relationship between two sounds that can occur in the same phonetic environment, with the substitution of one for the other resulting in a change of word meaning. Sounds in contrastive distribution are separate phonemes in that language. This is the defining diagnostic for phoneme status: if two sounds contrast (produce different words) in the same environment, they must belong to different phonemes.",
+  "definition_zh": "对比分布是指两个音可以在同一语音环境中出现、且替换会改变词义的关系。处于对比分布中的音是该语言中的不同音位。这是判定音位身份的'金标准'：如果两个音在同一环境中形成对立（产生不同的词），它们必然属于不同的音位。对比分布是音系学最基本也最重要的分析工具——没有它，我们无从判断哪些声音差别是'算数的'。",
+  "mnemonic": "对比分布 = 两个音'互相竞争同一个位置'——谁站上去，谁就改变词义。像篮球场上同一个位置换上不同球员——换控卫还是换中锋，整套战术（词义）就变了。/l/和/r/在[_ɪp]这个位置形成对比分布：lip(唇)≠rip(撕)——证明它们在英语中是不同音位。记住：判定对比分布只需找到至少一对最小对立对。",
+  "story": "英语中/l/和/r/处于对比分布(lip/rip, lead/read)——但在韩语中[l]和[r]是同一个音位的变体！韩国人在词首发[r]（如'ramyun'拉面），在词尾发[l]（如'Seoul'首尔），[l]和[r]从不出现在同一位置互相竞争——它们处于互补分布而非对比分布。这就是为什么韩国人学英语时最难区分lip和rip——在他们的母语音系系统中，这两个音'本来就是一个音'。一个韩国人的大脑从来没有被训练过去注意[l]和[r]之间的差异。",
+  "application_scenario": "AI自适应学习引擎的核心逻辑——系统首先分析学习者的L1音位库存，自动预测哪些英语音位对最可能被感知为'同一个音'（因为学习者的L1中这两个音处于互补分布而非对比分布）。然后系统为这些高危音位对自动生成针对性的最小对立对训练。",
+  "analogies": [
+    {
+      "text": "对比分布像足球场的同一个位置——换上不同的球员，整个战术就变了。[_ɪp]这个位置换上/l/(lip=唇)→换上/r/(rip=撕)→两个完全不同的'战术意图'(词义)。两个球员永远在争同一个位置=两个音位永远在同一个环境中形成对立。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "/l/ and /r/ in 'lip' /lɪp/ vs 'rip' /rɪp/",
+      "meaning_zh": "唇↔撕——/l/和/r/在[_ɪp]环境中形成对比分布，证明它们是英语中不同的音位。",
+      "part_of_speech": "名词/动词对",
+      "morpheme_breakdown": "l/r(仅以流音类型区分) + ɪp(共享)",
+      "contemporary_sentence": "'Lip' and 'rip' differ only in the liquid consonant type — lateral vs. rhotic. That single articulatory feature split creates a contrastive distribution that proves /l/ and /r/ are separate English phonemes.",
+      "sentence_source": "音系学课堂",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "/s/ and /z/ in 'sip' /sɪp/ ↔ 'zip' /zɪp/",
+      "meaning_zh": "/s/和/z/在[_ɪp]环境中形成对比分布——仅在清浊上有差异，但产生不同词义。证明/s/≠/z/。",
+      "part_of_speech": "动词/名词对",
+      "morpheme_breakdown": "s/z(仅清浊差异)+ɪp(共享词框)。",
+      "contemporary_sentence": "You sip your drink vs. you zip your jacket — the only difference is vocal fold vibration during the first 20 milliseconds.",
+      "sentence_source": "发音教学",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "/θ/ and /ð/ in 'thigh' /θaɪ/ ↔ 'thy' /ðaɪ/",
+      "meaning_zh": "清浊齿擦音在[_aɪ]环境中的对比分布——英语中仅以清浊区分的齿擦音最小对立对。'thy'是古语'thou'(你)的所有格形式。",
+      "part_of_speech": "名词/代词对",
+      "morpheme_breakdown": "θ/ð(仅清浊差异)+aɪ(共享词框)。/θ/和/ð/在英语齿擦音音位中是最少对立对的。",
+      "contemporary_sentence": "'Thigh' (body part) vs 'thy' (archaic 'your') — English's rarest minimal pair for the dental fricatives. Most ESL learners can't hear or produce this distinction at all.",
+      "sentence_source": "音系学冷知识",
+      "is_youth_interest": 1,
+      "interest_topic": "语言冷知识",
+      "youth_explanation": "英语中最罕见的最小对立对之一——thigh(大腿)和thy(古英语'你的')。大多数英语学习者根本听不出[θ]和[ð]的区别——但在古英语里这个清浊之分区分了身体部位和所有权。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Two sounds X and Y are in contrastive distribution if:\n\nOptions:\n  A. They never occur in the same environment\n  B. They can occur in the same environment but substituting does not change meaning\n  C. They can occur in the same environment and substituting changes meaning ✓\n  D. They cannot occur in any environment",
+      "correct_answer": "C — They can occur in the same environment and substituting one for the other changes word meaning.",
+      "explanation": "对比分布=同环境+替换改变词义→不同音位。A描述互补分布。B描述自由变异。D描述音位配列约束。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "In English, /l/ and /r/ are in ____ distribution because they can occur in the same environment (e.g., [_ɪp]) and produce different words (____ vs. ____). This proves they are ____ phonemes.",
+      "correct_answer": "contrastive(对比); lip; rip; separate/different(不同的)",
+      "explanation": "[_ɪp]+/l/=lip(唇), [_ɪp]+/r/=rip(撕)。同环境+替换改变词义→对比分布→不同音位。这是音位身份判定的金标准。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "Explain why the contrastive distribution test is considered the 'gold standard' for establishing phoneme status, and give one scenario where it CANNOT be applied.",
+      "correct_answer": "对比分布测试之所以是'金标准'，因为它直接操作化了音位的定义：音位=在相同环境中替换会改变词义的最小单位。最小对立对=对比分布测试的具体实现。然而该测试无法在以下场景应用：(1)一个音位有音位配列限制，永远不会出现在某些位置（如/ŋ/不出现在英语节首——你无法测试/ŋ/在节首是否与/n/形成对比分布，因为它们永远不会在那个位置'相遇'）；(2)两个音在所有环境中都互补——这时需要依赖其他证据（如母语者直觉、形态音位交替、历史演变等）来判断它们是独立音位还是同一音位的变体。",
+      "explanation": "这道题同时测试了'什么时候方法有效'和'方法的局限性'——比单纯问定义更能检验深度理解。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

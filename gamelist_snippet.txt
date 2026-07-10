@@ -1,0 +1,85 @@
+function gameList() {
+  A.style.maxWidth = '';
+  A.style.padding = '';
+  if (CHAPTER === 6) {
+    document.body.style.backgroundImage = 'url(data:image/png;base64,' + IMG_MOSCOW_GAME_BG + ')';
+    document.body.style.backgroundSize = 'cover';
+    document.body.style.backgroundPosition = 'center';
+    document.body.style.backgroundAttachment = 'fixed';
+    document.body.classList.add('ch6-mode');
+    document.body.classList.remove('ch5-mode');
+  } else if (CHAPTER === 5) {
+    document.body.style.backgroundImage = 'url(data:image/png;base64,' + IMG_PARIS_GAME_BG + ')';
+    document.body.style.backgroundSize = 'cover';
+    document.body.style.backgroundPosition = 'center';
+    document.body.style.backgroundAttachment = 'fixed';
+    document.body.classList.add('ch5-mode');
+    document.body.classList.remove('ch6-mode');
+  }
+  if (!CHAPTER) { chapterSelect(); return; }
+  var cfg = CHAPTERS[CHAPTER];
+  var html = '<div class="topbar">' +
+    '<button class="back-btn" onclick="chapterSelect()">← 选章节</button>' +
+    '<button class="back-btn" onclick="startChapter(' + CHAPTER + ')" style="margin-left:4px">← ' + cfg.city + ' 欢迎页</button>' +
+    '<div style="font-weight:700">Chapter ' + CHAPTER + ': ' + cfg.name + '</div>' +
+    '</div>';
+
+  html += '<h2 style="text-align:center;margin:20px 0;color:#5d3a1a">' + cfg.flagImg === 'FR' ? '🇫🇷 ' : '🇷🇺 ';
+  html += cfg.city + ' · Chapter ' + CHAPTER + '</h2>';
+  html += '<p style="text-align:center;color:var(--muted);font-size:.9rem;margin-bottom:24px">' + cfg.ids.length + ' 个语言学概念</p>';
+
+  html += '<div class="game-grid">';
+  for (var i = 0; i < cfg.games.length; i++) {
+    var g = cfg.games[i];
+    html += '<div class="game-tile" onclick="goGame(\'' + g.id + '\')">' +
+      '<div class="emoji">' + g.emoji + '</div>' +
+      '<h3>' + g.name + '</h3>' +
+      '<div class="desc">' + g.desc + '</div>' +
+      '</div>';
+  }
+  html += '</div>';
+
+  A.innerHTML = html;
+}
+
+// ========== GAME DISPATCH ==========
+function goGame(type) {
+  reset();
+  ST.game = type;
+  if (type === 'arena') { genArena(); arenaRound(); }
+  else if (type === 'tt') { genTT(); ttSelectDeck(); }
+  else if (type === 'intruder') { genIntruder(); intruderRound(); }
+  else if (type === 'compare') { genCompare(); matchRound(); }
+  else if (type === 'surgery') { genSurgery(); surgeryRound(); }
+}
+
+// ========== GAME 1: CONCEPT ARENA ==========
+function genArena() {
+  ST.rounds = shuffle(ALL_DATA.filter(function(c) {
+    if (CHAPTER === 5) return c.concept_id <= 9;
+    return c.concept_id >= 10;
+  }));
+}
+
+function arenaRound() {
+  if (ST.ri >= ST.rounds.length) { summary(); return; }
+  var c = ST.rounds[ST.ri];
+  var confuseId = CONFUSE_MAP[c.concept_id] || (c.concept_id === 1 ? 2 : 1);
+  var confuseC = getC(confuseId);
+  if (!confuseC) confuseC = c;
+
+  // Randomly decide which cards are correct
+  var defOK = Math.random() < 0.5;
+  var zhOK = Math.random() < 0.5;
+  var ex1OK = Math.random() < 0.5;
+  var ex2OK = Math.random() < 0.5;
+
+  var ex1 = c.examples && c.examples.length > 0 ? c.examples[0] : null;
+  var ex2 = c.examples && c.examples.length > 1 ? c.examples[1] : null;
+  var confuseEx = confuseC.examples && confuseC.examples.length > 0 ? confuseC.examples[0] : null;
+
+  var cards = [
+    { label: 'Definition (EN)', text: defOK ? c.definition_en : (confuseC.definition_en || c.definition_en), ok: defOK, ex: defOK ? '' : '这是 ' + confuseC.name_en + ' 的定义' },
+    { label: 'Definition (ZH)', text: zhOK ? c.definition_zh : (confuseC.definition_zh || c.definition_zh), ok: zhOK, ex: zhOK ? '' : '这是 ' + confuseC.name_zh + ' 的定义' },
+    { label: 'Example', text: ex1OK && ex1 ? (ex1.word_form + ' — ' + ex1.contemporary_sentence) : (confuseEx ? (confuseEx.word_form + ' — ' + confuseEx.contemporary_sentence) : (ex1 ? ex1.word_form + ' — ' + ex1.contemporary_sentence : 'No example')), ok: ex1OK, ex: ex1OK ? '' : (confuseEx ? (confuseEx.word_form + ' 是 ' + confuseC.name_en + ' 的例子') : '不是当前概念的例子') },
+    { label: 'Example', text: ex2OK && ex2 ? 

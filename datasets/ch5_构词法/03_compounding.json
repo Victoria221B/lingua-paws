@@ -1,0 +1,136 @@
+{
+  "concept_id": 3,
+  "name_en": "Compounding",
+  "name_zh": "复合法 / 合成",
+  "definition_en": "The process of combining two or more free morphemes (independent words) to create a new word. The meaning of the compound is often more than the sum of its parts. Compounding is the most productive word-formation process in English.",
+  "definition_zh": "将两个或多个自由语素（独立词语）组合在一起创造新词的过程。复合词的含义往往不仅仅是各部分含义的简单相加。复合法是英语中最能产的构词方式。",
+  "mnemonic": "Think of Lego blocks - each block is a complete unit on its own (a free morpheme), but when you snap two together, you build something new. 'black' + 'board' = 'blackboard'.",
+  "story": "A 'greenhouse' is not just a green house - it's a structure for growing plants. Modern compounds like 'smartphone,' 'laptop,' 'hashtag,' and 'screen time' continuously create words for new concepts.",
+  "application_scenario": "Social media compounds: 'influencer marketing,' 'doomscrolling,' 'clickbait,' 'crowdfunding.' Chinese: '电脑' (electric+brain=computer), '手机' (hand+machine=phone).",
+  "analogies": [
+    {
+      "text": "Each Lego brick is a complete object on its own (a free morpheme). Snap two together - a red brick ('black') and a blue brick ('board') - and you create something new ('blackboard'). The new structure is more than just two bricks side by side.",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Blackboard",
+      "meaning_zh": "黑板",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "black (free, adjective) + board (free, noun)",
+      "contemporary_sentence": "The teacher wrote the equation on the blackboard.",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "A prototypical endocentric compound. The meaning has become specialized - a blackboard can be green or white and still be called a blackboard.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Smartphone",
+      "meaning_zh": "智能手机",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "smart (free, adjective) + phone (free, noun)",
+      "contemporary_sentence": "Most students now complete their assignments on a smartphone.",
+      "sentence_source": "Authentic modern English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Illustrates how compounding creates words for new technologies. 'Smart' shifted from 'intelligent' (beings) to 'computationally sophisticated' (devices).",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Doomscrolling",
+      "meaning_zh": "末日刷屏（不停浏览负面新闻）",
+      "part_of_speech": "Noun / Verb",
+      "morpheme_breakdown": "doom (free, noun) + scrolling (free, gerund)",
+      "contemporary_sentence": "I stayed up until 2 AM doomscrolling through bad news on Twitter.",
+      "sentence_source": "Authentic modern English (social media)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Emerged around 2020 describing compulsive consumption of negative news online. A textbook example of compounding for new social phenomena.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "Identify the different word-formation processes involved in each underlined word:\n(a) Don't you ever worry that you might get AIDS?\n(b) Do you have a xerox machine?\n(c) That's really fandamtastic!\n(d) Shiel still parties every Saturday night.\n(e) These new skateboards from Zee Designs are kickass.\n(f) When I'm ill, I want to see a doc, not a vet.\n(g) The house next door was burgled when I was babysitting the Smiths' children.\n(h) I like this old sofa – it's nice and comfy.",
+      "correct_answer": "(a) AIDS: acronym (Acquired Immune Deficiency Syndrome)\n(b) xerox: eponym (from the brand name Xerox, coined from Greek 'xeros' meaning dry)\n(c) fandamtastic: blending (fantastic + fabulous/damn)\n(d) parties: conversion (noun 'party' → verb)\n(e) skateboards: compounding (skate + board); kickass: compounding (kick + ass) and conversion (verb phrase → adjective)\n(f) doc: clipping (doctor); vet: clipping (veterinarian)\n(g) burgled: backformation (from burglar); babysitting: compounding (baby + sitting)\n(h) sofa: borrowing (from Arabic suffa); comfy: hypocorism (clipping of comfortable + -y suffix)",
+      "explanation": "This comprehensive question tests 8+ word-formation processes: acronym, eponym/coinage, blending, conversion, compounding, clipping, backformation, borrowing, and hypocorism. Key distinction: burgled ← burglar is backformation (longer word existed first), while parties ← party is conversion (same form, different POS). Skateboards = compound (two whole words), fandamtastic = blend (parts of words fused).",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        }
+      ]
+    },
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "More than one process was involved in creating the underlined forms. Identify ALL processes in each case:\n(a) Are you still using that old car-phone?\n(b) Can you FedEx the books to me today?\n(c) Police have reported an increase in carjackings in recent months.\n(d) Welcome, everyone, to karaokenight at Cathy's Bar and Grill!\n(e) Jeeves, could you tell the maid to be sure to hoover the bedroom carpet?\n(f) Would you prefer a decaf?",
+      "correct_answer": "(a) car-phone: clipping (from telephone) + compounding\n(b) FedEx: blending (Federal + Express) + conversion (noun → verb)\n(c) carjackings: blending (car + hijack) + conversion (verb → noun)\n(d) karaokenight: borrowing (from Japanese 'karaoke') + compounding\n(e) hoover: eponym (from William Hoover) + conversion (noun → verb)\n(f) decaf: clipping (from decaffeinated coffee, which itself is a blend of decaffeinated + coffee)",
+      "explanation": "Many English words are formed through MULTIPLE processes applied in sequence. FedEx: first blending to create the company name, then conversion to use it as a verb. Carjackings: blend 'car' + 'hijack', then convert verb to noun, then add plural -s. Understanding layered word formation is essential for advanced morphological analysis. Note: the order of processes matters — each step creates the base for the next.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        }
+      ]
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "When Hmong speakers settled in the USA, they created new words for unfamiliar objects. Match these Hmong expressions to their English equivalents by analyzing morpheme-by-morpheme translations:\n\nchaw (place) + kho (fix) + mob (sickness)\nchaw (place) + nres (stand) + tsheb (vehicle)\nchaw (place) + zaum (sit) + tos (wait)\ndav (bird) + hlau (iron)\nhnab (bag) + loj (cover) + tes (hand)\nkev (way) + cai (right)\nkev (way) + kho (fix) + mob (sickness)\nkev (way) + nqaj (rail) + hlau (iron)\nkws (expert) + hlau (iron)\nkws (expert) + kho (fix) + hniav (teeth)\nkws (expert) + ntaus (hit) + ntawv (paper)\nkws (expert) + ntoo (wood)\nkws (expert) + kho (fix) + tsheb (vehicle)\nkws (expert) + tshuaj (medicine)\ntsheb (vehicle) + nqaj (rail) + hlau (iron)\ndaim (flat) + ntawv (paper) + muas (buy) + tshuaj (medicine)",
+      "correct_answer": "1. chawkhomob = hospital (place-fix-sickness)\n2. chawnrestsheb = parking station / bus station (place-stand-vehicle)\n3. chawzaumtos = waiting room (place-sit-wait)\n4. davhlau = airplane (bird-iron)\n5. hnabloojtes = glove (bag-cover-hand)\n6. kevcai = law (way-right)\n7. kevkhomob = healthcare system (way-fix-sickness)\n8. kevnqajhlau = railway (way-rail-iron)\n9. kwshlau = blacksmith (expert-iron)\n10. kwskhohniav = dentist (expert-fix-teeth) [Note: the compound uses 'kho' (fix), though the textbook's root glossary lists 'loj' as 'cover'; contextually, 'teeth-fixing expert' = dentist]\n11. kwntausntawv = typist (expert-hit-paper)\n12. kwsntoo = carpenter (expert-wood)\n13. kwskhotsheb = mechanic (expert-fix-vehicle)\n14. kwstshuaj = doctor (expert-medicine)\n15. tshebnqajhlau = train (vehicle-rail-iron)\n16. daimntawvmuastshuaj = prescription / pharmacy slip (flat-paper-buy-medicine)",
+      "explanation": "This exercise demonstrates how compounding works in Hmong. Each new word is built descriptively from existing morphemes — the same process as English compounding. Note the pattern: Hmong uses transparent descriptive compounds (e.g., 'place-fix-sickness' = hospital, 'bird-iron' = airplane) rather than borrowing English terms. This shows compounding is a universal word-formation strategy. The morpheme 'kws' (expert) functions like English '-er' or '-ist' — a derivational pattern indicating professions.",
+      "points": 16,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "When we form compounds in English, how do we know whether to join the words (hairspray), join them with a hyphen (hair-spray), or leave a space between them (hair spray)? Using the examples below, try to decide if there are any typical patterns.\n\nbackpack, back-pedal, back seat, blackboard, black hole, black-tie affair, bulletin board, double bed, double-cross, house husband, house-warming, housewife, life-saving, lifestyle, life insurance, mother-in-law, mother tongue, postcard, Post-its, post office, workbook, work experience, work-to-rule",
+      "correct_answer": "Three patterns:\n1. Solid one-word compounds: Lexicalized, high-frequency fixed terms (backpack, blackboard, housewife, lifestyle, postcard, workbook)\n2. Hyphenated compounds: Temporary attributive compounds before nouns, compound verbs, complex bound terms (back-pedal, double-cross, house-warming, life-saving, mother-in-law, Post-its, work-to-rule)\n3. Open spaced compounds: Noun phrases where each word retains independent meaning (back seat, black hole, bulletin board, double bed, house husband, life insurance, mother tongue, post office, work experience)",
+      "explanation": "Compound spelling in English is notoriously inconsistent and evolves over time. General tendencies: (1) High-frequency, well-established compounds tend to become solid (e.g., 'today' from 'to day'). (2) Hyphenation is common for compound modifiers before nouns and for complex multi-word units. (3) Compounds where the first element describes the second loosely tend to stay open. However, there are many exceptions, and different style guides have different conventions. The best rule: when in doubt, consult a dictionary.",
+      "points": 4,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "In English, 'mice-infested' and 'rat-infested' are acceptable, but *'rats-infested' is not. Similarly: teethmarks/clawmarks (both OK), but *clawsmarks (not OK). What rule accounts for these patterns?",
+      "correct_answer": "Rule: All English nouns revert to their singular base form when used inside compound words.\n\n1. Irregular plurals (mouse→mice, foot→feet, louse→lice, person→people) retain their irregular stem in compounds because the singular root is already altered in the plural form.\n2. Regular plural nouns ending in -s must DROP the -s plural suffix before compounding. This explains why *clawsmarks, *fingers-cruncher, *roaches-infested, *dogs-mover are ungrammatical — they contain the regular plural -s inside a compound.",
+      "explanation": "This phenomenon reveals a deeper principle of English morphology: regular inflection (add -s) applies LATE, after compounding and derivation. Irregular forms (mice, feet, teeth) are stored as separate lexical entries, so they can appear inside compounds. But regular plurals are created by a rule that applies after compounding, so they cannot appear inside compounds. This is evidence for level-ordering in morphology: derivation and compounding occur at Level 1, regular inflection at Level 2. The same principle explains why 'harder' (hard + -er) is OK but 'happinesser' (happiness + -er) is not — derivational suffixes (-ness) occur before inflectional ones (-er).",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        }
+      ]
+    }
+  ]
+}

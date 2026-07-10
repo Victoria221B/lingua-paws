@@ -1,0 +1,90 @@
+{
+  "concept_id": 21,
+  "name_en": "Natural Class",
+  "name_zh": "自然类",
+  "definition_en": "A natural class is a set of sounds that share one or more phonetic (distinctive) features and tend to pattern together as a group in phonological rules. Rather than listing individual sounds, phonological rules can refer to natural classes — making the rules more general and predictive. E.g., /p,t,k/ ([-voice,-continuant]) function as a unit in English phonotactics.",
+  "definition_zh": "自然类是共享一个或多个语音（区别性）特征、在音系规则中倾向于一致作为一组行动的音的集合。音系规则可以指称自然类而非逐个音位列举——使规则更具普遍性和预测力。如/p,t,k/([-voice,-continuant])在英语音位配列中作为单元运作。",
+  "mnemonic": "自然类='天生一伙'——不是你主观把它们归为一类，而是它们的发音特征天然就有共性，所以在音系规则中总是'抱团行动'。清塞音三兄弟/p,t,k/不管走到哪里都是清塞音——(1)都能跟在/s/后(sp,st,sk)；(2)都在词首送气；(3)都在/s/后不送气。",
+  "story": "英语音位配列限制中，/s/+清塞音+流音/滑音的三辅音丛要求/s/后必须跟清塞音——自然类[-voice,-continuant]。浊塞音永远不能出现在这个位置——*/sbr-/、*/sgw-/是不可能的英语节首。一条规则'CCC onset的第二音位必须是[-voice,-continuant]'就能排除无穷多非法组合。",
+  "application_scenario": "语音合成中，自然类知识让TTS引擎能用少数规则处理大量音位——告诉引擎'所有[-voice,-continuant]音段在/s/后不送气'比逐一告诉'p,t,k在/s/后不送气'更高效且能覆盖未来可能出现的新清塞音。",
+  "analogies": [
+    {
+      "text": "自然类像小说中的角色阵营——/p,t,k/是'清塞音三兄弟'，在剧情（音系规则）中总是同进退：都能跟在/s/后，都在词首送气，都在/s/后不送气。你不需要分别写三条规则——只需写一条给'清塞音家族'。",
+      "type": "pop_culture"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "/p,t,k/ — voiceless stops as a natural class [-voice,-continuant]",
+      "meaning_zh": "清塞音自然类——共享清音和塞音两个特征。英语中在多个音系规则中一致行动。",
+      "part_of_speech": "自然类",
+      "morpheme_breakdown": "成员=/p,t,k/；共享特征=[-voice,-continuant]；差异特征=[place]",
+      "contemporary_sentence": "English allows /sp-,st-,sk-/ but forbids */sb-,sd-,sg-/. The rule applies to the NATURAL CLASS of voiceless stops, not to three arbitrary consonants.",
+      "sentence_source": "音系学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "/m,n,ŋ/ — nasals as a natural class [+nasal]",
+      "meaning_zh": "鼻音自然类——共享鼻音性。英语中所有鼻音都导致前接元音鼻化。",
+      "part_of_speech": "自然类",
+      "morpheme_breakdown": "成员=/m,n,ŋ/；共享特征=[+nasal]；差异特征=[place]",
+      "contemporary_sentence": "Nasals all nasalize the preceding vowel — [æ̃] in 'man',[ɪ̃] in 'pin',[ʌ̃] in 'sung'. The rule applies to [+nasal], not to individual consonants.",
+      "sentence_source": "音系学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "/p,t,k/ and /f,θ,s,ʃ/ — two natural classes sharing [-voice]",
+      "meaning_zh": "两个自然类共享[-voice]特征——清塞音类/p,t,k/和清擦音类/f,θ,s,ʃ/都带有[-voice]标签，在涉及清浊的音系规则中可能一起行动。",
+      "part_of_speech": "跨类比较",
+      "morpheme_breakdown": "Class1=[-voice,-continuant]; Class2=[-voice,+continuant]。共享[-voice]→在清浊相关规则中可能一起出现。",
+      "contemporary_sentence": "All English voiceless consonants share [-voice] — but they split into [-continuant] (stops/p,t,k/) and [+continuant] (fricatives/f,θ,s,ʃ,h/). Feature hierarchies explain both unity and division.",
+      "sentence_source": "音系学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "short_answer",
+      "question_text": "English allows /s/+stop onsets (/sp-,st-,sk-/) but NOT /s/+fricative onsets (*/sf-,*/sʃ-/). Explain using 'natural class.'",
+      "correct_answer": "/p,t,k/组成清塞音自然类——共享[-voice,-continuant]。/s/+辅音的节首配列规则作用域是整个自然类[-voice,-continuant]，而非/p,t,k/三个单独音位。/f,ʃ/是擦音([+continuant])，不属于该自然类，因此被自动排除。规则的'为什么'在于特征而非音位列表。",
+      "explanation": "自然类使得音系规则可以用特征来陈述——一条规则覆盖一类音。这比逐个音位列举更简洁且更具解释力。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "仅列举/p,t,k/三个音位而未解释自然类的理论意义",
+          "error_type": "underapplication",
+          "frequency": "High",
+          "corrective_feedback": "你只描述了现象但未解释原因——为什么是/p,t,k/这三个音？因为它们共享[-voice,-continuant]特征，构成清塞音自然类。规则针对的是这个特征集合，不是这三个特定音位。这个'为什么'才是自然类理论要回答的核心问题。"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Why are /f,θ,s,ʃ,h/ considered a natural class in English?\n\nOptions:\n  A. They all sound exactly the same\n  B. They share [-voice,+continuant] — voiceless fricatives ✓\n  C. They are all glottal sounds\n  D. They are all alveolar",
+      "correct_answer": "B — They share the features [-voice,+continuant], forming the class of voiceless fricatives.",
+      "explanation": "清擦音自然类=[-voice,+continuant]。A错误（[/h/不是口腔擦音但仍是擦音类成员]。C错误（以偏概全只提h不提其他成员）。D错误（/f/是唇齿音不是齿龈音）。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "A natural class is defined as a set of sounds that share one or more ____ features and pattern ____ in phonological rules. The class is 'natural' because the shared features reflect ____ phonetic properties.",
+      "correct_answer": "distinctive/phonetic(区别性/语音); together(一起/一致); shared/common(共享的/共同的)",
+      "explanation": "自然类的'自然性'来源于共享的生理/声学特征——不是任意分组的。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "concept_id": 15,
+  "name_en": "Affricate",
+  "name_zh": "塞擦音",
+  "definition_en": "An affricate is a consonant that begins as a stop (complete closure and air pressure build-up) but releases with a slow, fricative-like release with audible friction. It combines the articulation of a stop and a fricative produced at the same place of articulation. English has two affricates: [tʃ] (voiceless, as in 'church') and [dʒ] (voiced, as in 'judge'). Both are palatal — the stop portion is alveolar ([t]/[d]) and the fricative release is palatal ([ʃ]/[ʒ]), functioning as a single unified segment.",
+  "definition_zh": "塞擦音是以塞音起始（完全闭合气压积聚）但以擦音式摩擦缓慢释放的辅音。它结合了同一发音部位上的塞音和擦音发音动作。英语只有两个塞擦音：[tʃ]（清，如church）和[dʒ]（浊，如judge）。两者都是硬腭音——塞音部分在齿龈([t]/[d])，擦音释放部分在硬腭([ʃ]/[ʒ])，作为一个统一音段运作。",
+  "mnemonic": "Affricate=A(先来一下)+fricative(再擦)=先塞后擦。像踩刹车后慢慢松离合——先堵一下([t])，再松开一条缝摩擦([ʃ])。[tʃ]=Church的ch，[dʒ]=Judge的j。英语只有这两个——但它们是所有辅音中最后被儿童习得的。",
+  "story": "虽然[tʃ]和[dʒ]被拼写为两个字母（'ch'和'j'），但在语言学上它们被视为一个单一的音位——一个音段。儿童语言习得顺序中，塞擦音通常是所有辅音中最后被掌握的（通常在4-5岁），因为它们要求儿童在同一发音部位精确协调「阻塞→缓慢释放」的时序。这比单纯的塞音（堵了就放）或擦音（一直擦）对运动控制的要求更高。",
+  "application_scenario": "AI发音评测中，塞擦音的检测需要同时判断两个特征：①是否有一个足够的闭合阶段（塞音成分），②释放后是否产生了足够长度的摩擦噪声（擦音成分）。学习者常见的错误是：塞音成分太重→接近纯塞音；或摩擦成分太重→接近纯擦音。系统需要评估两者的平衡。",
+  "analogies": [
+    {
+      "text": "塞擦音像先关门再开一条缝让人侧身挤过。你用舌尖先堵住门（stop），然后不是你猛地全部打开（那样的结果就是[t]），而是你只把门开一条缝让气流擦着挤出来（fricative release）。[tʃ]就是舌尖在齿龈做这个「堵门→开缝」的组合动作。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "church /tʃɝtʃ/ — 词首和词尾都是[tʃ]",
+      "meaning_zh": "教堂——英语中少有的词首和词尾使用同一个塞擦音的词。发音是[tʃɝtʃ]：塞+擦→元音→塞+擦。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "church = [tʃ] + [ɝ] + [tʃ]。无法再切分为更小的英语词素。",
+      "contemporary_sentence": "Say 'church' slowly — you can feel your tongue do the stop-then-fricative sequence twice. It's like your tongue is doing push-ups on your palate.",
+      "sentence_source": "发音教学",
+      "is_youth_interest": 1,
+      "interest_topic": "语言趣味",
+      "youth_explanation": "church这个词让你的舌尖在不到半秒内做了两次「俯卧撑」——每次先顶上后弹开一条缝。你可以录慢动作视频看自己的嘴型变化。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "judge /dʒʌdʒ/",
+      "meaning_zh": "法官/判断——词首和词尾都含浊塞擦音[dʒ]。英语中唯一以浊塞擦音开头和结尾的常用词之一。",
+      "part_of_speech": "名词/动词",
+      "morpheme_breakdown": "judge = [dʒ] + [ʌ] + [dʒ]",
+      "contemporary_sentence": "You be the judge — say 'judge' and feel how [dʒ] requires your vocal folds to vibrate through the entire stop-to-fricative transition. That's what makes it different from [tʃ].",
+      "sentence_source": "发音教学",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "short_answer",
+      "question_text": "一位初学语言学的学生说：[tʃ]就是[t]+[ʃ]两个辅音连续发出。请评价这个说法是否正确。",
+      "correct_answer": "从物理实现上看，[tʃ]确实包含了[t]的阻塞阶段和[ʃ]的摩擦阶段。但从音系学层面看，[tʃ]在英语中是一个单一的音位(phoneme)——它作为一个不可分割的单位参与音位对立和音系规则。证据包括：(1)英语母语者的心理现实——他们认为'ch'是一个「音」而不是两个；(2)最小对立对——church/lurch, chat/pat；(3)音位配列——[tʃ]可以出现在单个辅音可以出现的位置（词首、词中、词尾），其分布模式与其他单一辅音平行而非与辅音丛平行。因此，从音系学角度看[tʃ]是一个音位——一个塞擦音；从语音学角度看它是塞音+擦音的复合体。两个层面的答案都是对的，但要看你从哪个层次分析。",
+      "explanation": "这个问题的答案是'部分正确但有重要的音系学修正'。物理实现≠音系身份。就像一栋楼由砖和水泥组成，但在更高层次上它是一个单元——[tʃ]由[t]和[ʃ]组成，但在音系学层次上它是一个单元(一个音位)。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "完全同意该学生——[tʃ]就是[t]+[ʃ]",
+          "error_type": "misanalysis",
+          "frequency": "Very High",
+          "corrective_feedback": "你只从语音学（物理）层面考虑了问题。在音系学（系统功能）层面，[tʃ]在英语中的行为模式是一个单一音位——它可以和单个音位形成最小对立（chip/ship/sip），且母语者直觉上也认为它是一个音。语音学分析告诉我们它是怎么做的（塞+擦复合体），音系学分析告诉我们它在系统中扮演什么角色（独立音位）。"
+        }
+      ]
+    }
+  ]
+}

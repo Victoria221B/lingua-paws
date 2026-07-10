@@ -1,0 +1,76 @@
+{
+  "concept_id": 16,
+  "name_en": "Root",
+  "name_zh": "词根",
+  "definition_en": "The core morpheme carrying the primary semantic content, to which affixes attach. The root is what remains after removing all affixes. In 'unhappiness,' the root is 'happy.'",
+  "definition_zh": "词语中承载主要语义内容的核心语素。词根是去除所有词缀后剩下的部分。在 'unhappiness' 中，词根是 'happy'。",
+  "mnemonic": "Like the trunk of a tree. All branches and leaves (affixes) grow from it. Strip everything away, the trunk (root 'happy') remains.",
+  "story": "PIE root *bher- (to carry) is ancestor of English 'bear,' 'birth,' 'burden,' Latin 'ferre' (transfer, refer), Greek 'pherein' (metaphor), Sanskrit 'bharati.' One root from 5000+ years ago blossomed into hundreds of modern words.",
+  "application_scenario": "Knowing 'spect' (look) unlocks: inspect, respect, spectator, spectacle, perspective, prospect, retrospective. Common Latin/Greek roots dramatically expand vocabulary.",
+  "analogies": [
+    {
+      "text": "A tree has roots underground (the morphemic root, carrying core meaning), a trunk above ground (the stem, bearing inflectional leaves), and any attachment point is a base. The root is deepest and irreducible. The stem carries inflections. The base is the most general.",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Happy (in 'unhappiness')",
+      "meaning_zh": "快乐（词根）",
+      "part_of_speech": "Adjective (root)",
+      "morpheme_breakdown": "un- + happy (root) + -ness",
+      "contemporary_sentence": "His constant unhappiness worried his friends.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "In 'unhappiness,' the root is 'happy' - the irreducible core. Remove all affixes; 'happy' remains. Cannot be further divided meaningfully.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Spect",
+      "meaning_zh": "看 / 观察（拉丁词根）",
+      "part_of_speech": "Bound root",
+      "morpheme_breakdown": "spect (bound root: 'look/see'; cannot stand alone in English)",
+      "contemporary_sentence": "The inspector carefully inspected every detail of the spectacle.",
+      "sentence_source": "Linguistics literature",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "A bound root - carries meaning but cannot stand alone (*'I spect'). Must combine with affixes: inspect, respect, spectacle, perspective, prospect.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "identification",
+      "question_text": "For each word below, identify the ROOT (the irreducible core morpheme):\n(a) denationalization\n(b) unhelpfulness\n(c) previewer\n(d) antidisestablishmentarianism\n(e) replaying",
+      "correct_answer": "(a) nation (remove de-, -al, -ize, -ation)\n(b) help (remove un-, -ful, -ness)\n(c) view (remove pre-, -er) — NOT 'preview' because pre- is a prefix\n(d) establish (remove anti-, dis-, -ment, -arian, -ism)\n(e) play (remove re-, -ing)",
+      "explanation": "The root is the morpheme that remains after stripping away ALL affixes (both prefixes and suffixes). Key pitfalls: (1) Don't stop too early — in 'denationalization,' many students stop at 'national,' but '-al' is still a suffix. (2) Don't confuse the root with the base or stem. (3) Some roots are bound (like Latin '-ceive' in 'receive,' 'deceive,' 'conceive') and never appear alone, but the roots above are all free.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "In English, the bound root '-ceive' appears in receive, deceive, conceive, perceive. What does this root mean? Why can't it stand alone as an English word? And how does knowing this root help with vocabulary building?",
+      "correct_answer": "The root '-ceive' comes from Latin 'capere' meaning 'to take, seize.' It cannot stand alone because it is a BOUND root — it always requires a prefix. Knowing this root helps decode related words: receive (re- 'back' + -ceive = 'take back' → accept), deceive (de- 'away' + -ceive = 'take away' → mislead), conceive (con- 'together' + -ceive = 'take together' → form an idea), perceive (per- 'through' + -ceive = 'take through' → become aware of). The same root appears in 'capture,' 'captive,' 'recipient,' and 'capacity' — all related to 'taking/seizing/holding.'",
+      "explanation": "Bound roots are common in English vocabulary derived from Latin. Unlike free roots ('book,' 'happy'), bound roots never appear without an affix. Recognizing common bound roots dramatically expands vocabulary: '-ceive/-cept' (take), '-mit/-miss' (send), '-duct/-duce' (lead), '-spect' (look), '-dict' (say). This is why studying Latin and Greek roots is a powerful vocabulary-building strategy.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "concept_id": 2,
+  "name_en": "Phoneme",
+  "name_zh": "音位",
+  "definition_en": "A phoneme is the smallest meaning-distinguishing sound unit in the abstract representation of the sounds of a language. Phonemes are represented between slash marks / /. The substitution of one phoneme for another changes the meaning of a word — this is the 'contrastive property' that defines phoneme status. Each language has its own inventory of phonemes, typically numbering between 20 and 60. English has approximately 24 consonant phonemes and 11-14 vowel phonemes depending on the variety.",
+  "definition_zh": "音位是语言抽象音系表征中最小的辨义单位。音位用斜线 / / 标记。替换一个音位会改变词的意义——这一定义音位身份的'对比性'原则。每种语言都有自己的音位库存，通常在20-60个之间。英语约有24个辅音音位和11-14个元音音位（取决于具体变体）。音位是音系学的核心基石——整个音系规则体系都建立在哪些声音是音位、哪些不是音位之上。",
+  "mnemonic": "Phoneme → '封'住意义的最小音块——换了它，词义就变了。试：/fæt/ (fat胖) → /væt/ (vat大桶)。/f/和/v/的差别仅在于声带是否振动——但就因为这一个差别，你从'胖'变成了'大桶'。/f/和/v/是两个不同的英语音位。记住：/ / 斜线=抽象音位(大脑中存储的'声音身份卡')；[ ] 方括号=具体音素(嘴巴实际发出的声音)。",
+  "story": "阿拉伯语中有/s/和/sˤ/（咽化/s/——舌头根部向后收缩、咽腔收缩发出的/s/的变体）两个不同音位，能区分词义。但英语母语者在阿拉伯国家住了二十年，仍然听不出这两个音的区别——因为英语的音位系统中从来没有过'咽化'这个区别性特征。这就是'音位聋'(phonological deafness)——你的大脑在婴儿期已经修剪掉了所有不属于你母语音位系统的听觉辨别能力。成年的你物理上能听到那些声音，但大脑拒绝将其视为有意义的信息。",
+  "application_scenario": "最小对立对教学是音位教学的核心方法——AI系统自动为学习者的L1中不存在的英语音位对生成最小对立对训练（如为日语母语者生成/l/↔/r/的对立训练：lip/rip, lead/read, collect/correct）。系统还可以根据学习者的错误模式动态调整训练列表。",
+  "analogies": [
+    {
+      "text": "音位像银行卡号——你的银行卡号/t/在不同的ATM机上可能显示不同的余额显示格式（不同的音位变体），但这个号本身不变。一旦你把卡号中的一个数字改成另一个数字（换音位），就指向了另一个完全不同的账户（词义彻底改变）。",
+      "type": "daily_life"
+    },
+    {
+      "text": "音位像编程中的枚举类型(enum)——每种语言定义了自己的一套enum Phoneme { P, B, T, D, K, G, ... }。每个枚举值内部可以有多种不同的表示（不同的音位变体），但它们在程序的类型检查（音系规则）中都作为同一个枚举值处理。一种语言不能使用另一种语言中未定义的enum值——这就是为什么你会觉得某些外语中的两个音'明明一样'而母语者坚持说不一样。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "fat /fæt/ ↔ vat /væt/",
+      "meaning_zh": "/f/（清唇齿擦音）和/v/（浊唇齿擦音）的最小对立对——唯一差异是声带振动，证明/f/和/v/是英语中不同的音位。",
+      "part_of_speech": "名词对",
+      "morpheme_breakdown": "f/v(仅清浊差异) + at(共享词尾)",
+      "contemporary_sentence": "You're either a 'fan' of something or driving a 'van' — that tiny vibration in your throat is the difference between loving and transporting.",
+      "sentence_source": "ESL课堂经典",
+      "is_youth_interest": 1,
+      "interest_topic": "语言玩笑",
+      "youth_explanation": "你说你是某人的fan(粉丝)，还是你在开van(货车)——这个清浊差别让你要么在追星要么在送货。很多英语学习者口语中全发成/f/，导致'I'm a big fan'听起来像'I'm a big van'(我是一辆大货车)。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "pin /pɪn/ ↔ bin /bɪn/ ↔ tin /tɪn/ ↔ din /dɪn/",
+      "meaning_zh": "四个仅以词首辅音区分的词——/p/,/b/,/t/,/d/四个音位在[_ɪn]环境中形成交叉最小对立对网络。证明这四个音都是英语的独立音位。",
+      "part_of_speech": "名词系列",
+      "morpheme_breakdown": "C(换辅音)+/ɪn/(共享词框)。四音位×同一环境的音位交叉验证。",
+      "contemporary_sentence": "Pin, bin, tin, din — four different objects, four different phonemes. If you misplace one, you're pinning a bin, tinning a din, or dining a pin.",
+      "sentence_source": "音系学课堂幽默",
+      "is_youth_interest": 1,
+      "interest_topic": "语言游戏",
+      "youth_explanation": "Pin(别针),bin(垃圾桶),tin(锡罐),din(喧嚣)——四个完全不同的东西，四个词的区别仅在于第一个辅音的发音方式。这可能是英语中用最短的词展示最多音位的最有效方式。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Spanish: pero /ˈpeɾo/'but'↔ perro /ˈpero/'dog'",
+      "meaning_zh": "西班牙语的音位对立——闪音[ɾ](单颤)和颤音[r](多颤)在[_ero]环境中区分词义。英语中没有这种对立，所以英语母语者学西班牙语时经常混淆这两个音。",
+      "part_of_speech": "连词/名词对",
+      "morpheme_breakdown": "pero(但)=闪音[ɾ]; perro(狗)=颤音[r]。西班牙语/ɾ/和/r/是两个独立音位。",
+      "contemporary_sentence": "In Spanish, 'pero'(but) and 'perro'(dog) differ only in the trill — one tap on the alveolar ridge vs. multiple taps. English speakers learning Spanish often accidentally say 'but' when they mean 'dog.'",
+      "sentence_source": "L2学习幽默",
+      "is_youth_interest": 1,
+      "interest_topic": "语言学习",
+      "youth_explanation": "西班牙语中pero(但是)和perro(狗)的区别就在于你的舌尖在齿龈上弹了一下还是弹了好几下——英语母语者经常把'我的狗'说成'我的但是'。这不是记错单词，是音位对立不在你的感知系统中。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which of the following pair of words demonstrates that /p/ and /b/ are DIFFERENT PHONEMES in English?\n\nOptions:\n  A. cat /kæt/ — dog /dɔɡ/\n  B. run /rʌn/ — running /ˈrʌnɪŋ/\n  C. pat /pæt/ — bat /bæt/ ✓\n  D. sing /sɪŋ/ — sang /sæŋ/",
+      "correct_answer": "C — pat /pæt/ and bat /bæt/ differ only in the initial consonant (/p/ vs /b/) in the same position, and the change results in different word meanings.",
+      "explanation": "pat/bat仅在词首辅音的[voice]特征上有差异——这是最小对立对。cat/dog差异在两个位置（词首辅音+元音），不是最小对立对。run/running增加了一个音节。sing/sang是元音变体，不是/p/↔/b/测试。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "A「cat — dog」",
+          "error_type": "misanalysis",
+          "frequency": "High",
+          "corrective_feedback": "cat和dog在两个音段上有差异（词首辅音/k/ vs /d/ 和 元音/æ/ vs /ɔ/），不是最小对立对。最小对立对要求仅在一个音位上有差异。要测试/p/和/b/的对立，你需要找到仅以/p/↔/b/区分、其余部分完全相同的词对——如pat/bat, pin/bin, park/bark。"
+        }
+      ]
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "The defining property that establishes two sounds as separate phonemes is ____: finding a ____ pair where substituting one sound for the other in the same position changes word ____.",
+      "correct_answer": "contrastive distribution(对比分布); minimal(最小的); meaning(意义)",
+      "explanation": "音位身份的操作测试=寻找最小对立对→证明对比分布→确立独立音位。这是音系学最基本也最重要的方法论。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "一位初学语言学的学生说：'我的耳朵告诉我[pʰ]和[p]是不同的音，所以它们应该是不同的音位。'请用音系学理论评价这个说法。",
+      "correct_answer": "从语音学（物理）角度看，[pʰ]和[p]确实是不同的phone——声学仪器和你的耳朵都能检测到差异。但从音系学（系统功能）角度看，这两个音在英语中处于互补分布（[pʰ]只在词首，[p]只在/s/后），且不存在以[pʰ]↔[p]区分的最小对立对。因此它们不是不同的音位——而是同一音位/p/的两个allophone。音位身份不由'物理差异'决定，而由'系统功能'（能否区分词义）决定。",
+      "explanation": "这是音系学入门最核心的概念跨越——从'我听到的就是音位'到'只有能区分词义的差异才是音位差异'。耳朵听到差异≠音系系统中有对立。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "完全同意学生——听到不同就是不同音位",
+          "error_type": "confusion_with_other",
+          "frequency": "Very High",
+          "corrective_feedback": "如果'物理上的不同'就直接等于'音位的不同'，那么你每次发音都是不同的音位——因为你不可能两次发出完全相同的声波。音位是心理/抽象的类别，不是物理信号。判断音位身份的标准不是'听起来一样不一样'，而是'能不能区分词义'。"
+        }
+      ]
+    }
+  ]
+}

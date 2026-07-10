@@ -1,0 +1,5 @@
+temp_extract/
+deploy/
+*.zip
+.DS_Store
+Thumbs.db

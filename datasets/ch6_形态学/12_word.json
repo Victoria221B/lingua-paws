@@ -1,0 +1,50 @@
+{
+  "concept_id": 12,
+  "name_en": "Word",
+  "name_zh": "词",
+  "definition_en": "A unit of language that native speakers intuitively recognize as a distinct meaningful element. In writing, words are typically separated by spaces, but linguists distinguish word-forms from lexemes.",
+  "definition_zh": "母语使用者直觉上识别为独立有意义元素的语言单位。在书面语中通常由空格分隔，但语言学家区分词形和词位。",
+  "mnemonic": "Defining 'word' is like defining 'sandwich' - we know one when we see it, but writing a precise definition is surprisingly difficult. Is 'ice cream' one word or two?",
+  "story": "In polysynthetic languages like Inuktitut, a single 'word' can express an English sentence: 'tusaatsiarunnanngittualuujunga' = 'I cannot hear very well.' In Chinese, word boundaries aren't marked by spaces, making NLP segmentation challenging.",
+  "application_scenario": "Chinese NLP must segment '中华人民共和国' (People's Republic of China). In English, is 'ice cream' one word or two? Spell-checkers and grammar checkers rely on word-boundary recognition.",
+  "analogies": [
+    {
+      "text": "Defining 'word' is like defining 'sandwich' - we all know one when we see it, but try writing a precise definition that includes hot dogs and wraps while excluding cake! Is 'ice cream' one word or two?",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Ice cream",
+      "meaning_zh": "冰淇淋",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "ice (free) + cream (free)",
+      "contemporary_sentence": "The child dropped her ice cream on the sidewalk.",
+      "sentence_source": "Authentic English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Is 'ice cream' one word or two? Orthographically two, but semantically one concept and syntactically one unit. Shows why defining 'word' is challenging.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "short_answer",
+      "question_text": "Is 'ice cream' one word or two? Justify your answer using at least two different criteria for defining 'word.'",
+      "correct_answer": "By orthographic criteria (spaces), it is two words. By semantic criteria (single concept — a specific frozen dessert), it is one word. By syntactic criteria (it behaves as a single unit — you cannot say *'an icy cream' to mean ice cream, and it takes a single stress pattern), it is one word. This contradiction illustrates why defining 'word' is linguistically challenging — different criteria yield different answers, and no single definition works for all purposes.",
+      "explanation": "The question highlights the fundamental problem: 'word' is a pre-theoretical notion that resists precise definition. Orthography (spaces) is the least reliable criterion — Chinese doesn't use spaces at all, and English is inconsistent (ice cream vs. ice-cream vs. icecream). Phonological criteria (stress patterns) and syntactic criteria (minimal free form, indivisibility) are more linguistically grounded but still have borderline cases.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "In Chinese, the string '中华人民共和国' (People's Republic of China) is written without spaces. A Chinese speaker would say this is three words (中华 / 人民 / 共和国). An English speaker looking at the romanization 'Zhonghua Renmin Gongheguo' sees spaces. What does this tell us about the relationship between writing systems and the concept of 'word'?",
+      "correct_answer": "The concept of 'word' exists independently of writing systems. Chinese speakers intuitively recognize word boundaries despite the lack of spaces in their writing system. The spaces in pinyin romanization are added by convention, not dictated by the language itself. This demonstrates that 'word' is fundamentally a LINGUISTIC concept (based on syntax, semantics, and phonology), not an orthographic one. Writing systems may or may not mark word boundaries, but speakers of all languages have intuitions about what constitutes a word regardless of how their language is written.",
+      "explanation": "This cross-linguistic example challenges the common student assumption that 'words are things separated by spaces.' Many writing systems (Chinese, Japanese, Thai, Classical Latin) do not use inter-word spaces. The psychological reality of 'word' as a linguistic unit is demonstrated by: (1) native speaker intuitions about word boundaries, (2) pauses in speech (which don't always align with orthographic words), and (3) the behavior of words in morphological and syntactic processes.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

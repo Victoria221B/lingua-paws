@@ -1,0 +1,13 @@
+{
+  "concept_id": 9,
+  "name_en": "Palatal",
+  "name_zh": "硬腭音",
+  "definition_en": "A consonant produced with the tongue body raised toward the hard palate — the hard, bony part of the roof of the mouth behind the alveolar ridge. English palatal sounds include [ʃ] (voiceless fricative), [ʒ] (voiced fricative), [tʃ] (voiceless affricate), [dʒ] (voiced affricate), and [j] (voiced glide).",
+  "definition_zh": "由舌面抬起靠近硬腭（齿龈后方口腔顶部的硬骨部分）发出的辅音。英语硬腭音包括[ʃ]（清擦音）、[ʒ]（浊擦音）、[tʃ]（清塞擦音）、[dʒ]（浊塞擦音）和[j]（浊滑音）。",
+  "mnemonic": "Palatal=硬腭='拍啦头'——你的舌头拍在上颚硬的部分。发[ʃ]（sh）时舌面上抬靠近硬腭，比/s/更靠后，嘴唇微微圆拢。记住：发'shhh'让某人安静的那个动作——你的舌头就在硬腭。",
+  "story": "[ʃ]是英语中最有「拼写分裂症」的音——它至少有五种拼写方式：sh(shut), ti(nation), ci(special), si(tension), ch(machine)。这就是为什么英语拼写规则如此复杂：/ʃ/音对应sh/ti/ci/si/ch五种拼法，每种都有自己的历史渊源（分别来自古英语、拉丁、法语借词）。",
+  "application_scenario": "语音识别系统在嘈杂环境中最难区分的配对之一就是/ʃ/和/s/——因为两者在频谱的高频部分有重叠。这就是为什么Siri在嘈杂的咖啡馆里听不清'she'和'see'的区别。",
+  "analogies": [],
+  "examples": [],
+  "exercises": []
+}

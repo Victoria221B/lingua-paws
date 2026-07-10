@@ -1,0 +1,43 @@
+{
+  "concept_id": 17,
+  "name_en": "Stem",
+  "name_zh": "词干",
+  "definition_en": "The part of a word to which inflectional affixes are attached. The stem is what remains after removing all inflectional affixes but may still contain derivational affixes. In 'teachers,' the stem is 'teacher.'",
+  "definition_zh": "词语中可以附着屈折词缀的部分。去除所有屈折词缀后剩下的部分，但可能仍含派生词缀。在 'teachers' 中，词干是 'teacher'。",
+  "mnemonic": "Like a rose stem - not the root (underground), but the part from which flowers (inflections) can bloom. Cut off the flowers (remove inflectional endings), the stem remains.",
+  "story": "In Latin 'amabant' (they were loving): stem = 'ama-' (love + theme vowel), inflectional ending = '-bant' (3rd plural imperfect). Root is just 'am-.' This layered structure is characteristic of fusional languages.",
+  "application_scenario": "NLP stemming algorithms (Porter Stemmer) reduce words to stems. 'Running' and 'runs' both reduce to 'run.' But stemming can be too aggressive: 'university' and 'universe' -> 'univers' (semantically distinct).",
+  "analogies": [],
+  "examples": [
+    {
+      "word_form": "Teacher (in 'teachers')",
+      "meaning_zh": "教师（词干）",
+      "part_of_speech": "Noun (stem)",
+      "morpheme_breakdown": "teach (root) + -er (derivational) = teacher (stem) + -s (inflectional) = teachers",
+      "contemporary_sentence": "All the teachers attended the staff meeting.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "The inflectional '-s' attaches to the stem 'teacher,' not directly to the root 'teach.' The stem contains the root plus derivational affixes.",
+      "is_prototype": 1
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "morpheme_analysis",
+      "question_text": "(a) List the bound morphemes in these words: fearlessly, misleads, previewer, unhappier, shortened.\n(b) Which of these words has a bound stem: construct, deceive, introduce, repeat?\n(c) Which of these words contains an allomorph of the morpheme 'past tense': are, have, must, sitting, waits?",
+      "correct_answer": "(a) fearlessly: -less, -ly | misleads: mis-, -s | previewer: pre-, -er | unhappier: un-, -er | shortened: -en, -ed\n(b) construct (con- + -struct), deceive (de- + -ceive), introduce (intro- + -duce) — these contain bound roots. repeat is a single free morpheme (re- here is not a separable prefix in English).\n(c) 'have' — the past tense allomorph is the irregular suppletive form 'had' that alternates with 'have,' parallel to how -ed is the regular past tense allomorph.",
+      "explanation": "Bound morphemes cannot stand alone. In 'fearlessly': fear (free) + -less (bound) + -ly (bound). 'Repeat' consists of a single free morpheme — re- here is part of the root from Latin, not a productive prefix. A bound stem is a root that never occurs as an independent word: -struct, -ceive, -duce must always appear with a prefix. For (c), 'have/had' represents suppletive allomorphy of the past tense morpheme, parallel to how -ed marks past tense regularly.",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'national' or 'teach' (when 'teacher' is the stem) as the root",
+          "error_type": "Conceptual confusion between root and stem",
+          "frequency": "High",
+          "corrective_feedback": "One of the trickiest morphology distinctions. SYSTEMATIC APPROACH: (1) ROOT = remove EVERYTHING (all prefixes, derivational suffixes, inflectional suffixes). What remains is the irreducible core. 'Teachers' -> remove -s -> 'teacher' -> remove -er -> 'teach' (ROOT). (2) STEM = remove only INFLECTIONAL affixes. What remains may still contain derivational affixes. 'Teachers' -> remove -s -> 'teacher' (STEM). (3) TREE ANALOGY: Root = underground (deepest); Stem = above ground before leaves grow; Base = any attachment point. Every root can be a stem; not every stem is a root. WHY STUDENTS ERR: Terms are defined relationally, not absolutely. Same form can be stem in one context and contain the root in another."
+        }
+      ]
+    }
+  ]
+}

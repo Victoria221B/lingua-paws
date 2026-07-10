@@ -1,0 +1,29 @@
+function renderSurgWord(word, cuts) {
+  var html = '';
+  for (var i = 0; i < word.length; i++) {
+    html += '<span class="char">' + word.charAt(i) + '</span>';
+    if (i < word.length - 1) {
+      var isCut = false;
+      for (var j = 0; j < cuts.length; j++) { if (cuts[j] === i + 1) { isCut = true; break; } }
+      if (isCut) {
+        html += '<span class="cut-marker"></span>';
+      } else {
+        html += '<span class="gap" onclick="surgCut(' + (i + 1) + ')"></span>';
+      }
+    }
+  }
+  return html;
+}
+
+function surgCut(pos) {
+  if (ST.surgPhase !== 'cut') return;
+
+  // Check if already cut
+  for (var i = 0; i < ST.surgCuts.length; i++) {
+    if (ST.surgCuts[i] === pos) return;
+  }
+
+  ST.surgCuts.push(pos);
+  ST.surgCuts.sort(function(a, b) { return a - b; });
+
+  var r = ST.rounds[ST

@@ -1,0 +1,76 @@
+{
+  "concept_id": 14,
+  "name_en": "Free Morpheme",
+  "name_zh": "自由语素",
+  "definition_en": "A morpheme that can stand alone as an independent word. Can be lexical (book, run, happy) or functional (the, and, in). Free morphemes form the core vocabulary of any language.",
+  "definition_zh": "能够独立成词的语素。可分为词汇性（book, run, happy）和功能性（the, and, in）。自由语素构成了任何语言的核心词汇。",
+  "mnemonic": "Like an independent adult who can live alone. 'Book' can stand alone. A bound morpheme like '-s' is like someone who always needs a roommate.",
+  "story": "English roots are often free ('cat,' 'run,' 'green'). In Latin, many roots are bound: 'am-' (love) never appears alone - 'amo' (I love), 'amas' (you love). This makes English more 'isolating' and Latin more 'synthetic.'",
+  "application_scenario": "Children acquire free morphemes before bound ones: 'dog' before 'dogs.' L2 learners master content free morphemes (nouns, verbs) before functional ones (articles, prepositions) and bound morphemes.",
+  "analogies": [
+    {
+      "text": "A free morpheme is like an independent adult who can live alone ('book'). A bound morpheme is like a baby - it cannot survive on its own and must be attached to a caregiver ('-ed' and 'un-' must attach to free morphemes).",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Book",
+      "meaning_zh": "书",
+      "part_of_speech": "Noun",
+      "morpheme_breakdown": "Book (single free lexical morpheme)",
+      "contemporary_sentence": "I borrowed this book from the university library.",
+      "sentence_source": "Textbook",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "Prototypical free morpheme: can stand alone, carries clear lexical meaning, and can serve as a base for affixation.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "The",
+      "meaning_zh": "定冠词",
+      "part_of_speech": "Article (determiner)",
+      "morpheme_breakdown": "The (single free functional morpheme)",
+      "contemporary_sentence": "The cat is on the mat.",
+      "sentence_source": "Authentic English",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "A free functional morpheme. Unlike 'book,' it has a grammatical function rather than rich lexical content, but it can still stand alone.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "identification",
+      "question_text": "What are the functional morphemes in the following sentence?\n\"When he arrived in the morning, the old man had an umbrella and a large plastic bag full of books.\"",
+      "correct_answer": "Functional morphemes: when, he, in, the, an, and, a, of",
+      "explanation": "Functional morphemes are free morphemes that serve grammatical purposes rather than carrying lexical content. They include articles (the, a, an), conjunctions (when, and), prepositions (in, of), and pronouns (he). In contrast, lexical morphemes in this sentence include: arrived, morning, old, man, had, umbrella, large, plastic, bag, full, books. The distinction between lexical and functional morphemes is fundamental to understanding how languages organize their vocabulary.",
+      "points": 3,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying bound morphemes as free, or missing bound morphemes entirely",
+          "error_type": "Conceptual confusion between free and bound morphemes",
+          "frequency": "Medium-High",
+          "corrective_feedback": "Three common pitfalls: (1) FUNCTIONAL FREE MORPHEMES ARE OVERLOOKED: Students identify lexical free morphemes (book, run) but miss functional ones (the, and, in). If it can appear as an independent word, it is free. (2) SMALL DOES NOT MEAN BOUND: 'A,' 'I,' 'be' are short but FREE - they can stand alone. (3) MEANINGFUL DOES NOT MEAN FREE: Bound morphemes DO carry meaning (-ed = past, un- = not) - they just cannot express it in isolation. Use the BABY/ADULT ANALOGY: Bound = baby needing caregiver; Free = independent adult. WHY STUDENTS ERR: The distinction challenges the naive assumption that 'word' and 'morpheme' are the same."
+        }
+      ]
+    },
+    {
+      "question_type": "morpheme_analysis",
+      "question_text": "(a) List the bound morphemes in these words: fearlessly, misleads, previewer, unhappier, shortened.\n(b) Which of these words has a bound stem: construct, deceive, introduce, repeat?\n(c) Which of these words contains an allomorph of the morpheme 'past tense': are, have, must, sitting, waits?",
+      "correct_answer": "(a) fearlessly: -less, -ly | misleads: mis-, -s | previewer: pre-, -er | unhappier: un-, -er | shortened: -en, -ed\n(b) construct (con- + -struct), deceive (de- + -ceive), introduce (intro- + -duce) — these contain bound roots. repeat is a single free morpheme (re- here is not a separable prefix in English).\n(c) 'have' — the past tense allomorph is the irregular suppletive form 'had' that alternates with 'have,' parallel to how -ed is the regular past tense allomorph.",
+      "explanation": "Bound morphemes cannot stand alone. In 'fearlessly': fear (free) + -less (bound) + -ly (bound). 'Repeat' consists of a single free morpheme — re- here is part of the root from Latin, not a productive prefix. A bound stem is a root that never occurs as an independent word: -struct, -ceive, -duce must always appear with a prefix. For (c), 'have/had' represents suppletive allomorphy of the past tense morpheme, parallel to how -ed marks past tense regularly.",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying bound morphemes as free, or missing bound morphemes entirely",
+          "error_type": "Conceptual confusion between free and bound morphemes",
+          "frequency": "Medium-High",
+          "corrective_feedback": "Three common pitfalls: (1) FUNCTIONAL FREE MORPHEMES ARE OVERLOOKED: Students identify lexical free morphemes (book, run) but miss functional ones (the, and, in). If it can appear as an independent word, it is free. (2) SMALL DOES NOT MEAN BOUND: 'A,' 'I,' 'be' are short but FREE - they can stand alone. (3) MEANINGFUL DOES NOT MEAN FREE: Bound morphemes DO carry meaning (-ed = past, un- = not) - they just cannot express it in isolation. Use the BABY/ADULT ANALOGY: Bound = baby needing caregiver; Free = independent adult. WHY STUDENTS ERR: The distinction challenges the naive assumption that 'word' and 'morpheme' are the same."
+        }
+      ]
+    }
+  ]
+}

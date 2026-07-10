@@ -1,0 +1,31 @@
+function surgeryRound() {
+  if (!ST.rounds || ST.rounds.length === 0) {
+    A.innerHTML = '<div class="topbar"><button class="back-btn" onclick="chapterSelect()">← 选章节</button><button class="back-btn" onclick="gameList()" style="margin-left:4px">← 游戏列表</button></div>' +
+      '<div style="text-align:center;padding:60px 20px"><p style="font-size:2rem">🔬</p><p style="font-size:1.1rem;color:#5d3a1a">词素手术</p><p style="color:var(--muted);margin-top:12px">当前章节没有可用的词素切割词。<br>请确保数据中含有带 "+" 的 morpheme_breakdown。</p>' +
+      '<button class="btn" onclick="gameList()" style="margin-top:20px">← 返回游戏列表</button></div>';
+    return;
+  }
+  if (ST.ri >= ST.rounds.length) { summary(); return; }
+  var r = ST.rounds[ST.ri];
+  ST.surgCuts = [];
+  ST.surgPhase = 'cut';
+
+  var html = topbar('词素手术') + pbar(ST.ri, ST.rounds.length);
+  html += '<div class="game-area"><h2>🔬 词素手术</h2>';
+  html += '<p style="text-align:center;color:var(--muted);font-size:.8rem;margin-bottom:16px">点击字母之间的 <b style="color:var(--red)">✂</b> 来切割词素（共 ' + r.pieces.length + ' 个词素）</p>';
+  html += '<div id="surgWordDisplay" class="surg-word">' + renderSurgWord(r.word, []) + '</div>';
+  html += '<div class="surg-pieces" id="surgPieces"></div>';
+  html += '<div class="btn-center" style="margin-top:12px">';
+  html += '<button class="btn btn-sm" id="surgUndoBtn" onclick="surgUndo()" disabled>↩ 撤销切割</button>';
+  html += '<button class="btn" id="surgDoneBtn" onclick="surgDoneCutting()" disabled>✂ 切割完成 (' + r.pieces.length + ' 个词素)</button>';
+  html += '</div>';
+
+  // Questions section (hidden initially)
+  html += '<div id="surgQuestions" style="display:none;margin-top:20px">';
+  html += '<div class="surg-q">';
+  html += '<label>这个单词有多少个词素？</label>';
+  html += '<input type="number" id="surgQ1" min="1" max="10" value="' + r.pieces.length + '">';
+  html += '<label>哪个是词根（Root）？</label>';
+  html += '<input type="text" id="surgQ2" placeholder="输入词根...">';
+  html += '</div>';
+  html += '<div class="btn-center"><button class="btn" o

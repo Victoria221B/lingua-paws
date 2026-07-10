@@ -1,0 +1,122 @@
+{
+  "concept_id": 1,
+  "name_en": "Coinage",
+  "name_zh": "新创词 / 造词",
+  "definition_en": "The invention of a totally new word, often from a brand name or a completely novel creation. Coinage is one of the least common but most noticeable processes of word formation.",
+  "definition_zh": "指创造出一个全新的词语，通常来源于品牌名称或完全新颖的发明。造词是构词法中最不常见但最引人注目的过程之一。",
+  "mnemonic": "Think of 'coining money' - just as a mint creates brand-new coins, coinage creates brand-new words from scratch.",
+  "story": "The word 'Kodak' was invented by George Eastman in 1888. He wanted a short, distinctive word easy to pronounce in any language. He liked the letter 'K' because it seemed strong and memorable. The word had no prior meaning - it was pure coinage.",
+  "application_scenario": "In technology startups, naming a new app involves coinage. 'Google' is a playful coinage based on 'googol'. Drug brand names like 'Viagra' are coined words designed to be legally protectable trademarks.",
+  "analogies": [
+    {
+      "text": "Just as a chef creates a completely new dish that has never existed before, coinage creates a word from scratch. Kodak and Xerox are like original recipes with no ancestors.",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "Kodak",
+      "meaning_zh": "柯达",
+      "part_of_speech": "Noun (proper)",
+      "morpheme_breakdown": "Kodak (single morpheme, coined word)",
+      "contemporary_sentence": "George Eastman registered the trademark Kodak in 1888.",
+      "sentence_source": "Textbook (adapted)",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Kodak is a classic example of pure coinage. George Eastman deliberately created a short, distinctive word easy to pronounce across languages. He chose 'K' because it was 'a strong, incisive sort of letter.'",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "Google",
+      "meaning_zh": "谷歌 / 搜索",
+      "part_of_speech": "Noun / Verb",
+      "morpheme_breakdown": "Google (playful coinage from 'googol' = 10^100)",
+      "contemporary_sentence": "I will Google the answer to that question.",
+      "sentence_source": "Authentic modern English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Google was coined in 1997 as a playful respelling of 'googol,' suggesting vast information. It later converted to a verb ('to google').",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Spam",
+      "meaning_zh": "垃圾邮件",
+      "part_of_speech": "Noun / Verb",
+      "morpheme_breakdown": "Spam (coined from Monty Python sketch about canned meat)",
+      "contemporary_sentence": "My inbox is full of spam this morning.",
+      "sentence_source": "Authentic modern English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "The term for unwanted email was coined from a 1970 Monty Python sketch. The canned meat SPAM (itself a blend of 'spiced ham') gave its name to the sketch.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "Identify the different word-formation processes involved in each underlined word:\n(a) Don't you ever worry that you might get AIDS?\n(b) Do you have a xerox machine?\n(c) That's really fandamtastic!\n(d) Shiel still parties every Saturday night.\n(e) These new skateboards from Zee Designs are kickass.\n(f) When I'm ill, I want to see a doc, not a vet.\n(g) The house next door was burgled when I was babysitting the Smiths' children.\n(h) I like this old sofa – it's nice and comfy.",
+      "correct_answer": "(a) AIDS: acronym (Acquired Immune Deficiency Syndrome)\n(b) xerox: eponym (from the brand name Xerox, coined from Greek 'xeros' meaning dry)\n(c) fandamtastic: blending (fantastic + fabulous/damn)\n(d) parties: conversion (noun 'party' → verb)\n(e) skateboards: compounding (skate + board); kickass: compounding (kick + ass) and conversion (verb phrase → adjective)\n(f) doc: clipping (doctor); vet: clipping (veterinarian)\n(g) burgled: backformation (from burglar); babysitting: compounding (baby + sitting)\n(h) sofa: borrowing (from Arabic suffa); comfy: hypocorism (clipping of comfortable + -y suffix)",
+      "explanation": "This comprehensive question tests 8+ word-formation processes: acronym, eponym/coinage, blending, conversion, compounding, clipping, backformation, borrowing, and hypocorism. Key distinction: burgled ← burglar is backformation (longer word existed first), while parties ← party is conversion (same form, different POS). Skateboards = compound (two whole words), fandamtastic = blend (parts of words fused).",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        },
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    },
+    {
+      "question_type": "word_formation_analysis",
+      "question_text": "More than one process was involved in creating the underlined forms. Identify ALL processes in each case:\n(a) Are you still using that old car-phone?\n(b) Can you FedEx the books to me today?\n(c) Police have reported an increase in carjackings in recent months.\n(d) Welcome, everyone, to karaokenight at Cathy's Bar and Grill!\n(e) Jeeves, could you tell the maid to be sure to hoover the bedroom carpet?\n(f) Would you prefer a decaf?",
+      "correct_answer": "(a) car-phone: clipping (from telephone) + compounding\n(b) FedEx: blending (Federal + Express) + conversion (noun → verb)\n(c) carjackings: blending (car + hijack) + conversion (verb → noun)\n(d) karaokenight: borrowing (from Japanese 'karaoke') + compounding\n(e) hoover: eponym (from William Hoover) + conversion (noun → verb)\n(f) decaf: clipping (from decaffeinated coffee, which itself is a blend of decaffeinated + coffee)",
+      "explanation": "Many English words are formed through MULTIPLE processes applied in sequence. FedEx: first blending to create the company name, then conversion to use it as a verb. Carjackings: blend 'car' + 'hijack', then convert verb to noun, then add plural -s. Understanding layered word formation is essential for advanced morphological analysis. Note: the order of processes matters — each step creates the base for the next.",
+      "points": 6,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        },
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    },
+    {
+      "question_type": "classification",
+      "question_text": "Using etymological information, identify which of these words are borrowings and from which languages. Are any of them eponyms?\nassassin, clone, cockroach, denim, diesel, horde, kayak, kiosk, nickname, penguin, robot, shampoo, sherry, slogan, snoop, taboo, tea, tomato, umbrella, voodoo",
+      "correct_answer": "Borrowings:\nassassin: Arabic (hashishin)\nclone: Greek (klon)\ncockroach: Spanish (cucaracha)\ndenim: French (serge de Nîmes)\ndiesel: German (Rudolf Diesel)\nhorde: Turkish (ordu)\nkayak: Inuit (qayaq)\nkiosk: Turkish/Persian (köşk)\npenguin: Welsh (pen gwyn)\nrobot: Czech (robota)\nshampoo: Hindi (chāmpo)\nsherry: Spanish (Jerez)\nslogan: Scottish Gaelic (sluagh-ghairm)\nsnoop: Dutch (snoepen)\ntaboo: Tongan (tabu)\ntea: Min Chinese (t'e)\ntomato: Nahuatl (tomatl)\numbrella: Italian (ombrella)\nvoodoo: West African (vodun)\n\nNOT a borrowing: nickname (from Old English 'eke name')\n\nEponyms: denim (from the place Nîmes, France), diesel (from the person Rudolf Diesel), sherry (from the place Jerez, Spain)",
+      "explanation": "Borrowing is one of the most common sources of English vocabulary. This exercise demonstrates the incredible diversity of source languages — from Arabic to Nahuatl, from Czech to Tongan. Eponyms are words derived from people's names or place names. Note: 'nickname' developed within English from 'an eke name' (literally 'an also name') through reanalysis of the article boundary — NOT a borrowing.",
+      "points": 10,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "Identifying 'smog,' 'brunch,' or 'blog' as compounds",
+          "error_type": "Conceptual confusion between compounding and blending",
+          "frequency": "High",
+          "corrective_feedback": "Students often confuse compounding and blending because both combine words. KEY DISTINCTIONS: (1) Check if BOTH source words are COMPLETE. Compounding uses whole words ('black'+'board'); blending reduces at least one ('smoke'+'fog' -> 'smog'). (2) Apply the 'spell it back' test: can you recover both originals by adding a space? 'Blackboard' -> 'black board' (YES -> compound). 'Brunch' -> 'breakfast lunch' (NO -> blend). (3) Remember: Lego bricks (whole pieces) vs. smoothie (blended parts). WHY STUDENTS ERR: They learn compounding first and overgeneralize. Explicit diagnostic criteria break this pattern."
+        },
+        {
+          "common_wrong_answer": "Identifying coined words as borrowings, or vice versa",
+          "error_type": "Conceptual confusion between borrowing and coinage",
+          "frequency": "Medium",
+          "corrective_feedback": "Both introduce 'new' words, but differently: (1) COINAGE = INVENTION: The word did not exist in ANY language before. Kodak, Xerox, Google. Verify: can you find it in an older language? No -> coined. (2) BORROWING = ADOPTION: The word already existed in another language. Piano (Italian), Sushi (Japanese). Verify: does a cognate exist in another language predating English usage? Yes -> borrowed. (3) ETYMOLOGY CHECK: Borrowed words trace back to another language; coined words typically say 'origin: coined by [person] in [year].' WHY STUDENTS ERR: Without historical knowledge, the origin is opaque. Students tend to think unfamiliar-sounding words are borrowings."
+        }
+      ]
+    }
+  ]
+}

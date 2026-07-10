@@ -1,0 +1,13 @@
+{
+  "concept_id": 8,
+  "name_en": "Alveolar",
+  "name_zh": "齿龈音",
+  "definition_en": "A consonant produced with the front part of the tongue on or near the alveolar ridge — the rough, bony ridge immediately behind the upper front teeth. English has seven alveolar consonants: [t], [d], [s], [z], [n], [l], [r]. This is the most populated place of articulation in English.",
+  "definition_zh": "由舌前部接触或靠近齿龈隆起（上齿正后方粗糙的骨脊）发出的辅音。英语有7个齿龈辅音：[t][d][s][z][n][l][r]。这是英语中最「繁忙」的发音部位。",
+  "mnemonic": "Alveolar=齿龈=上排门牙往后用舌尖顶，碰到的那道粗糙的「山脊」。英语中整整7个辅音（[t,d,s,z,n,l,r]）共享这个位置。记住：「舌尖弹琴在齿龈」——英语里三分之一的辅音都在这里「弹奏」。",
+  "story": "西班牙语中，/t/和/d/是真正的齿音（舌尖触碰上齿背），而英语的/t/和/d/是齿龈音（舌尖触碰齿龈）。这就是为什么西班牙人说英语时 /t/ 带有一种微妙的「软」感——他们的舌尖每次都多向前伸了半厘米。这种母语「肌肉记忆」是最难被矫正的，因为它发生在母语者完全无意识的运动控制层面。",
+  "application_scenario": "AI语音评测中，齿龈音的「发音部位得分」反映了学习者舌尖是否准确定位到齿龈——多数亚洲语言使用者会把英语齿龈音发成齿音，系统需要检测并反馈「舌尖再往后缩1厘米」。",
+  "analogies": [],
+  "examples": [],
+  "exercises": []
+}

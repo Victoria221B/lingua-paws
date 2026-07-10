@@ -1,0 +1,83 @@
+{
+  "concept_id": 16,
+  "name_en": "Consonant Cluster",
+  "name_zh": "辅音丛",
+  "definition_en": "A consonant cluster is a sequence of two or more consonants occurring together without an intervening vowel, within a syllable onset or coda. English allows clusters like /spl-/, /str-/, /-ŋkts/, but systematically forbids clusters like */fs-/, */ŋ-/ in onset position.",
+  "definition_zh": "辅音丛是两个或更多辅音连续出现且中间无元音的音序，位于音节首或音节尾。英语允许如/spl-/,/str-/,/-ŋkts/的辅音丛，但系统性禁止*/fs-/,*/ŋ-/出现在节首。",
+  "mnemonic": "辅音丛=一组辅音'抱团'连续出现——舌头要在极短时间内连续切换多个位置，中间不准插入元音。[str-]在'string'中——三个辅音在齿龈区域的同位置精细切换。",
+  "story": "格鲁吉亚语以极端辅音丛闻名——'gvprtskvni'(你正在剥我们)词首有8个辅音连续出现。英语母语者听到的反应通常是'这不可能是一个词'。但格鲁吉亚人从小就内化了这些极端辅音丛的音位配列规则。",
+  "application_scenario": "语音游戏——'辅音丛速度挑战'：计时跟读/spl-/,/spr-/,/str-/,/skr-/等英语合法辅音丛。系统用语音识别检测每个辅音是否都被正确发出。",
+  "analogies": [
+    {
+      "text": "辅音丛像高速公路上的连续出口——/string/中的/str-/舌位从/s/到/t/到/r/——你的舌头在一百毫秒内连续经过三个出口，不能踩刹车减速（不能插入元音），不能跳过任何一个出口（不能省略辅音）。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "/str-/ onset cluster in 'string' /strɪŋ/",
+      "meaning_zh": "英语合法三辅音节首——三个辅音/s/→/t/→/r/在齿龈区域连续执行不同的发音方法。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "/str-/(CCC onset) + /ɪŋ/(nucleus+coda)",
+      "contemporary_sentence": "The /str-/ onset in 'string' is a masterpiece of articulatory choreography — tongue stays at the alveolar ridge while cycling fricative→stop→approximant.",
+      "sentence_source": "发音观察",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "/skw-/ onset cluster in 'square'/skwɛɚ/",
+      "meaning_zh": "英语合法三辅音节首的另一案例——/s/+/k/+/w/。展示清塞音+滑音的节首组合。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "/skw-/(CCC onset: /s/+清塞音+/k/+/w/滑音) + /ɛɚ/",
+      "contemporary_sentence": "The /skw-/ onset in 'square' shows that glides /w,j/ can occupy the third consonant slot alongside liquids /l,r/.",
+      "sentence_source": "音系学教材",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "Georgian 'gvprtskvni' — 8-consonant onset cluster",
+      "meaning_zh": "格鲁吉亚语的极限节首辅音丛——8个辅音连续出现。远超英语的三辅音上限。",
+      "part_of_speech": "动词",
+      "morpheme_breakdown": "[ɡvprtskvn-](8辅音onset)+/i/(nucleus)。格鲁吉亚语音位配列允许远超英语的辅音丛复杂度。",
+      "contemporary_sentence": "Georgian 'gvprtskvni'(you are peeling us) has 8 onset consonants. English speakers can't even begin to pronounce it — not because they're bad at Georgian, but because English phonotactics never trained their brains to handle 8-consonant clusters.",
+      "sentence_source": "跨语言比较",
+      "is_youth_interest": 1,
+      "interest_topic": "语言极限",
+      "youth_explanation": "格鲁吉亚语有个词首连续8个辅音。英语母语者光是试着念就已经舌头打结了——不是因为笨，而是因为你的大脑在婴儿期从未被训练去处理八个辅音的序列。你的神经回路是为三个辅音设计的，突然要处理八个——直接'系统崩溃'。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Why can't English have */sbr-/ as an onset cluster?\n\nOptions:\n  A. /sbr-/ is too difficult to pronounce\n  B. /b/ is a bilabial sound and can't follow /s/\n  C. The CCC onset template requires the second consonant to be a VOICELESS stop ✓\n  D. English allows /sbr-/ — it just hasn't been used yet",
+      "correct_answer": "C — English CCC onsets require the second consonant to be a voiceless stop ([-voice,-continuant]). /b/ is VOICED ([+voice]), violating this requirement.",
+      "explanation": "规则不是'不能有/b/'——规则是'该位置必须属于清塞音自然类[-voice,-continuant]'。/b/有[+voice]特征，不属于这个自然类。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "The maximum English onset cluster is ____ consonants (CCC), and the maximum coda cluster is ____ consonants (CCCC). An example of a word containing the maximum onset is '____' and one containing the maximum coda is '____'.",
+      "correct_answer": "three(三); four(四); splash/spring/string(任一); texts/sixths(任一)",
+      "explanation": "英语音节结构的上限：3辅音节首+4辅音韵尾。音节复杂度在英语中不对称——韵尾可以比节首多一个辅音。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "英语母语者念格鲁吉亚语'gvprtskvni'时会在哪里出错？用音位配列和音节结构的知识解释。",
+      "correct_answer": "英语母语者的音位配列系统预设了'音节节首最多三辅音'的约束。当遇到格鲁吉亚语的8辅音节首时，英语的音节解析器(syllable parser)无法将[ɡvprtskvn-]分析为合法音节结构——因为英语中不存在允许如此长辅音丛的音节模板。这导致：(1)音节解析失败——听者不知道边界在哪里(2)如果在发音端尝试复制，运动控制系统没有处理过如此长辅音丛的协同发音模式(3)英语母语者倾向于在这些辅音之间插入schwa[ə]（元音插入）以将长辅音丛'削足适履'适配到英语允许的CCC音节模板。",
+      "explanation": "这不仅是最佳解答，而且解释了跨语言音位配列差异导致的实际语音行为（元音插入=音节模板适配策略）。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

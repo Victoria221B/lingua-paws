@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>红场词形宫殿 — 找卧底</title>
+<link rel="stylesheet" href="../linguistic-journey/style.css">
+<style>
+body.ch6-mode .game-area{background:rgba(255,255,255,0)!important;box-shadow:none!important;border-top:none!important;backdrop-filter:none!important;backdrop-filter:none!important;backdrop-filter:none!important}
+body.ch6-mode .game-tile{background:rgba(255,255,255,0)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.game-area{background:rgba(255,255,255,0)!important;box-shadow:none!important;backdrop-filter:none!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.game-tile{background:rgba(255,255,255,0)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.match-cat{background:rgba(255,255,255,.3)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.back-btn{background:rgba(255,255,255,.3)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.surg-piece{background:rgba(255,255,255,.3)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.rules-box{background:rgba(255,255,255,.3)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.arena-card{border:1px solid rgba(255,255,255,.2)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.match-cat{border:1px solid rgba(255,255,255,.2)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.find-card{border:1px solid rgba(255,255,255,.2)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+.match-item{border:1px solid rgba(255,255,255,.2)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+
+.arena-card,.find-card,.match-item,.match-cat,.tt-card{background:rgba(255,255,255,.9)!important;backdrop-filter:none!important;backdrop-filter:none!important}
+body{background:url(../linguistic-journey/moscow-bg.png) center/cover fixed!important}
+body.ch5-mode::before,body.ch6-mode::before{display:none!important}
+:root{--muted:#333!important;--text:#111!important}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>var CHAPTER=6;</script>
+<script src="../linguistic-journey/script.js"></script>
+<script>
+
+var _origStartChapter = startChapter;
+startChapter = function(ch) {
+  _origStartChapter(ch);
+  setTimeout(function() { document.body.style.backgroundImage = ''; }, 50);
+};
+var _origInit = init;
+init = function() {
+  if (!ALL_DATA || ALL_DATA.length === 0) {
+    A.innerHTML = '<div style="text-align:center;padding:80px 20px"><p style="color:var(--red)">数据加载失败</p></div>';
+    return;
+  }
+  startChapter(6);
+  goGame("intruder");
+};
+gameList = function() { window.parent.closeGame(); };
+chapterSelect = function() { window.parent.closeGame(); };
+</script>
+</body>
+</html>

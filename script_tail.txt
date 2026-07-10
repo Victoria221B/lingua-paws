@@ -1,0 +1,30 @@
+      else if (m.type === 'surgery') html += '🔬 词素手术 — ' + m.word;
+      else html += '游戏题目';
+      html += '</div>';
+    }
+    if (ST.mistakes.length > 8) html += '<p style="color:var(--muted);font-size:.8rem">...还有 ' + (ST.mistakes.length - 8) + ' 个错误</p>';
+    html += '</div>';
+  }
+
+  html += '<div class="btn-center" style="margin-top:24px">';
+  html += '<button class="btn" onclick="goGame(ST.game)" style="font-size:1.1rem">🔄 再玩一次</button>';
+  html += '<button class="btn btn-sm" onclick="gameList()" style="background:var(--card);color:var(--text);border:1px solid #e8d5c0">← 返回游戏列表</button>';
+  html += '</div>';
+  html += '</div>';
+
+  A.innerHTML = html;
+
+  if (pct >= 80) confetti();
+}
+
+// ========== INIT ==========
+function init() {
+  if (!ALL_DATA || ALL_DATA.length === 0) {
+    A.innerHTML = '<div style="text-align:center;padding:80px 20px"><p style="color:var(--red)">⚠️ 数据加载失败，请刷新页面</p></div>';
+    return;
+  }
+  chapterSelect();
+}
+
+// Boot
+window.onload = function() { init(); };

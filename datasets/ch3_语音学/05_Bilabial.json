@@ -1,0 +1,64 @@
+{
+  "concept_id": 5,
+  "name_en": "Bilabial",
+  "name_zh": "双唇音",
+  "definition_en": "A consonant sound produced by bringing both lips together. English bilabial sounds are [p] (voiceless stop), [b] (voiced stop), [m] (voiced nasal), and [w] (voiced glide). The upper and lower lips serve as the active and passive articulators respectively.",
+  "definition_zh": "由双唇接触或靠拢发出的辅音。英语双唇音包括[p]（清塞音）、[b]（浊塞音）、[m]（浊鼻音）和[w]（浊滑音/唇软腭音）。上下唇分别作为主动和被动发音器官。双唇音是世界上分布最广的辅音类型——几乎所有人类语言都有/p/、/b/或/m/中的至少两个。",
+  "mnemonic": "Bi-(双) + labial(唇) = 双唇碰一下 = bilabial。婴儿最早发出的音节就是双唇音[ba-ba-ba]——因为吮吸动作让双唇肌肉最先发育成熟。",
+  "story": "几乎所有人类语言都有双唇音——/p/, /b/, /m/ 是世界上分布最广的辅音类型。婴儿在大约6个月开始咿呀学语时，首先发出的辅音就是双唇音 [ba-ba-ba] 和 [ma-ma-ma]。这不是巧合——吮吸母乳的动作让婴儿的双唇肌肉最先获得充分的运动控制。语言学家猜测，人类词汇中表示「母亲」和「父亲」的词普遍使用双唇音 + 低元音（mama, papa, baba），正是因为这是婴儿最早能发出的声音组合。",
+  "application_scenario": "嘴唇闭合是所有人类最本能的发音动作——从婴儿的第一次咿呀到临终的最后一声叹息，双唇音见证了人类语言的一生。",
+  "analogies": [
+    {
+      "text": "双唇音=两扇嘴唇门关上再打开。抿嘴涂口红→嘴巴闭紧(bilabial closure)→嘴巴弹开(release)。[p]像吹灭蜡烛的气流，[b]同动作但喉咙在振动，[m]同动作但气从鼻子里溜走，[w]嘴唇只是收圆一下就滑过去了。",
+      "type": "daily_life"
+    },
+    {
+      "text": "在乒乓球比赛中，球碰到球拍的瞬间——接触(bilabial closure)→反弹(release)→球飞出去(burst of air)。这个'接-弹-飞'三拍子完美对应塞音的成阻-持阻-除阻三个阶段。",
+      "type": "cross_discipline"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "pat /pæt/ ↔ bat /bæt/",
+      "meaning_zh": "清双唇塞音 vs 浊双唇塞音。唯一区别：声带振动。pat=轻拍，bat=蝙蝠/球棒。",
+      "part_of_speech": "名词对",
+      "morpheme_breakdown": "p/b + at。仅仅词首1个音位的清浊差异构成最小对立对。",
+      "contemporary_sentence": "The difference between 'pat' and 'bat' is literally whether your vocal folds start vibrating 10 milliseconds earlier.",
+      "sentence_source": "语音学课堂经典",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "mom /mɑm/",
+      "meaning_zh": "妈妈——双唇鼻音[m]加低后元音。几乎所有人类语言中'母亲'一词都包含双唇鼻音[m]。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "m + o + m。mama/papa/baba都是双唇音+低元音的结构——因为这是婴儿最早能发出的声音组合。",
+      "contemporary_sentence": "In virtually every language on Earth, the word for 'mother' contains a bilabial sound — usually [m]. This is not a coincidence; it is because [m] is the sound babies make while breastfeeding.",
+      "sentence_source": "语言共性研究",
+      "is_youth_interest": 1,
+      "interest_topic": "人类学/文化",
+      "youth_explanation": "mama这个词不是哪个人发明的——它是全人类婴儿同时在6个月大时自发发出的声音。所有语言都选择了一个恰好婴儿能发出的声音来命名它指向的对象。这就是音系学和人类进化的交汇点。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Which of the following is NOT a bilabial sound in English?\n\nOptions:\n  A. [p]\n  B. [b]\n  C. [f] (✓ correct)\n  D. [m]",
+      "correct_answer": "C — [f]",
+      "explanation": "[f]是唇齿音(labiodental)，由上齿接触下唇发出，不是双唇音。双唇音[p][b][m][w]都需要双唇作为主要发音器官——或闭合或收拢。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "D「[m]」",
+          "error_type": "confusion_with_other",
+          "frequency": "Occasional",
+          "corrective_feedback": "[m]确实是双唇音——它是双唇鼻音。发[m]时双唇闭合（和[p][b]完全一样的闭唇动作），但软腭下降让气流从鼻腔逸出。判断标准：是否双唇闭合？闭合了就是bilabial。"
+        }
+      ]
+    }
+  ]
+}

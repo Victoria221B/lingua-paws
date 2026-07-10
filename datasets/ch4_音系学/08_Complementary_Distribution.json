@@ -1,0 +1,90 @@
+{
+  "concept_id": 8,
+  "name_en": "Complementary Distribution",
+  "name_zh": "互补分布",
+  "definition_en": "Complementary distribution is the relationship between two sounds that never occur in the same phonetic environment. Each sound appears exclusively in its own set of contexts. When two sounds are in complementary distribution, they are typically allophones of the same phoneme — the phoneme has one realization in environment A and a different realization in environment B, but the two realizations never compete in the same slot. E.g., English aspirated [pʰ] occurs only word-initially; unaspirated [p] occurs only after /s/.",
+  "definition_zh": "互补分布是指两个音从不在同一语音环境中出现的关系。每个音只在自己的专属环境中出现。当两个音处于互补分布时，它们通常是同一音位的变体——该音位在环境A中表现为变体X，在环境B中表现为变体Y，但X和Y永远不会在同一位置竞争。如英语送气[pʰ]只出现在词首，不送气[p]只出现在/s/后——它们永远不会在同一个位置上打架。",
+  "mnemonic": "互补 = 你出现的地方我不出现，我出现的地方你不出现——像白班保安和夜班保安。同一个保安岗位（同一个音位/p/），两个人在不同时间段值班（送气[pʰ]值词首班，不送气[p]值/s/后班）。他们永远不会同时站在岗位上——这就是互补分布。判断标准：你能不能找到一个位置让两个音都可以出现且产生不同词义？找不到→互补分布→同一音位的变体。",
+  "story": "英语/p/的送气变体[pʰ]和不送气变体[p]处于完美的互补分布——送气[pʰ]只在音节首且不在/s/后出现(pin[pʰɪn])，不送气[p]只在/s/后出现(spin[spɪn])。如果英语母语者把'spin'念成[spʰɪn]，听起来并不'错'——没有一个词会变成另一个词——只是听起来'不是母语者'。这个'听起来不对但不改变意义'正是互补分布中allophone替换的典型特征。反过来，如果把/p/的[pʰ]和[p]替换成/b/的[b]——那就不再是互补分布内的allophone替换，而是跨音位的phoneme替换——词义就变了（pin→bin）。",
+  "application_scenario": "TTS文本转语音的前端音系模块需要依赖互补分布规则——在合成'spin'这个词时，TTS引擎必须知道此处的/p/不能用送气的[pʰ]来实现，因为在英语的音系规则中/s/后的清塞音被去送气化。如果TTS合成的是送气的[spʰɪn]，听众会觉得'像外国人说英语'。",
+  "analogies": [
+    {
+      "text": "互补分布像日班和夜班保安——同一个岗位（同一个音位），两个人在不同时间段值班。送气[pʰ]值'词首'白班，不送气[p]值'/s/后'夜班。他们永远不会同时站在岗位上——这就是为什么他们不是两个不同的'职位'(音位)，而是同一个职位的两个'值班人'(音位变体)。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "aspirated [pʰ] in 'pin' [pʰɪn] vs unaspirated [p] in 'spin' [spɪn]",
+      "meaning_zh": "送气[pʰ]只出现在词首/音节首（不在/s/后），不送气[p]只出现在/s/后——两者处于互补分布。如果它们在英语中是对立音位，应该能找到像pat/bat那样的最小对立对——但[pʰ]和[p]在英语中不存在最小对立对。",
+      "part_of_speech": "辅音变体对",
+      "morpheme_breakdown": "[pʰ]和[p] = 同一音位/p/的两个allophone，分布互补",
+      "contemporary_sentence": "Hold a tissue in front of your mouth. Say 'pin' — the tissue moves (aspiration). Say 'spin' — it stays still. Same phoneme /p/, complementary distribution of allophones, proven with household supplies.",
+      "sentence_source": "语音学实验",
+      "is_youth_interest": 1,
+      "interest_topic": "科学DIY",
+      "youth_explanation": "一张纸巾+两个单词=证明互补分布——pin时纸巾飞起（送气[pʰ]只在词首），spin时纸巾纹丝不动（不送气[p]只在/s/后）。你家厨房就是语音学实验室。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "English clear [l] in 'light' vs dark [ɫ] in 'call'",
+      "meaning_zh": "清晰[l]出现在元音前/词首（'light'），模糊[ɫ]出现在元音后/词尾（'call'）。两者从不在同一语音环境出现——互补分布。英语母语者完全无意识。",
+      "part_of_speech": "辅音变体对",
+      "morpheme_breakdown": "/l/→[l](词首/元音前) / [ɫ](词尾/元音后)。互补分布的allophone。",
+      "contemporary_sentence": "English has two [l] sounds — the 'light l' at the start of 'light' and the 'dark l' at the end of 'call.' Most native speakers go their entire lives without realizing they produce two different sounds.",
+      "sentence_source": "语音学课堂",
+      "is_youth_interest": 1,
+      "interest_topic": "自我发现",
+      "youth_explanation": "你从出生起每天都在发两个不同的[l]——一个'亮'l(light开头)和一个'暗'l(call结尾)——但你一辈子都不知道它们不一样！这是因为你母语大脑把它们当同一个音处理。试着只发'暗'l在'light'开头——你会觉得自己在说俄语。",
+      "is_prototype": 0
+    },
+    {
+      "word_form": "German: [x] after back vowels (Bach) vs [ç] after front vowels (ich)",
+      "meaning_zh": "德语中清擦音[x]和[ç]处于互补分布——[x]在后元音后出现(Bach巴赫)，[ç]在前元音和辅音后出现(ich我)。两者是同一音位的allophone。",
+      "part_of_speech": "辅音变体对",
+      "morpheme_breakdown": "德语/ç/音位→[x](后元音后)/[ç](前元音后/词首)。互补分布。",
+      "contemporary_sentence": "In German, the final sound of 'Bach'[x] and 'ich'[ç] are allophones in complementary distribution — you'll never find [x] after a front vowel or [ç] after a back vowel.",
+      "sentence_source": "德语学习",
+      "is_youth_interest": 0,
+      "interest_topic": "",
+      "youth_explanation": "",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "short_answer",
+      "question_text": "In English, [pʰ] occurs word-initially ('pin') and [p] occurs after /s/ ('spin'), but they never occur in the same environment. Name this distributional relationship and explain what it tells us about [pʰ] and [p].",
+      "correct_answer": "这是互补分布(complementary distribution)。[pʰ]和[p]从不出现在同一语音环境中——[pʰ]在音节首(不在/s/后)出现，[p]仅在/s/后出现。因为它们不构成对立（没有最小对立对以[pʰ]↔[p]区分不同的英语词），它们必然是同一音位/p/的两个音位变体(allophone)而非两个独立音位。互补分布是判定allophony的核心诊断依据。",
+      "explanation": "如果两个音从不在同一位置竞争、且找不到以它们的差异区分的最小对立对，那它们就不可能是不同的音位——因为音位的定义正建立在'能在同一位置形成对立'之上。互补分布=同一音位的变体；对比分布=不同音位。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "认为[pʰ]和[p]是对比分布(contrastive distribution)",
+          "error_type": "confusion_with_other",
+          "frequency": "Very High",
+          "corrective_feedback": "对比分布要求两个音能出现在同一位置且替换改变词义——但你能找到仅以[pʰ]和[p]区分的一对英语词吗？找不到！不存在*p[ʰ]in vs *pin这样的最小对立对。[pʰ]和[p]从不在同一位置出现——这是互补分布的经典特征。"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_choice",
+      "question_text": "English clear [l] and dark [ɫ] are in complementary distribution. This means:\n\nOptions:\n  A. They can freely substitute for each other without changing meaning\n  B. They appear in mutually exclusive environments — one before vowels, one after vowels ✓\n  C. They are separate phonemes because they sound different\n  D. They only occur in certain English dialects",
+      "correct_answer": "B — Clear [l] appears only before vowels (e.g., 'light') and dark [ɫ] appears only after vowels (e.g., 'call'). They never compete in the same position.",
+      "explanation": "互补分布=两个音从不出现在同一个语音环境。都在说/l/的allophone。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "In English, the voiceless stop /p/ has the allophone [pʰ] in word-____ position and [p] after /____/. They are in ____ distribution, which tells us they are ____ of the ____ phoneme.",
+      "correct_answer": "initial(词首); s; complementary(互补); allophones(音位变体); /p/(同一)",
+      "explanation": "[pʰ]只在词首(不在/s/后)→[p]只在/s/后→互斥→互补分布→allophone of /p/。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}

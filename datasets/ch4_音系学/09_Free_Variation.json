@@ -1,0 +1,90 @@
+{
+  "concept_id": 9,
+  "name_en": "Free Variation",
+  "name_zh": "自由变异",
+  "definition_en": "Free variation is the situation where two (or more) sounds can occur in the same phonetic environment without changing the meaning of a word, and the choice between them is not determined by the phonetic context but by the speaker's dialect, personal style, or social identity. Unlike complementary distribution where the environment strictly determines which allophone appears, in free variation the speaker has a choice. E.g., word-final /t/ may be pronounced as unreleased [t̚] or glottal stop [ʔ] — both are recognized as /t/, and the choice signals dialect or style rather than a different word.",
+  "definition_zh": "自由变异是指两个（或更多）音可以在同一语音环境中出现且不改变词义、同时选择不受语音上下文决定而是由说话人的方言/个人风格/社会身份决定的情况。与互补分布中环境严格决定变体不同，自由变异中说话人有选择权。如词尾/t/可以发成无闻除阻[t̚]或声门塞音[ʔ]——两者都被识别为/t/，选择标记的是方言或风格而非不同词义。",
+  "mnemonic": "自由变异 = 你在同一个位置可以'随便挑'两个发音——不影响词义，但会影响别人对你的社会印象。像衣柜里两件不同颜色的T恤——穿上哪件你还是你（不影响你是谁），但穿黑色和穿白色传达的风格信息完全不同。同样，发[t̚]还是[ʔ]不改变词义，但前者传达'我来自标准口音社区'，后者传达'我来自考克尼/河口英语社区'。",
+  "story": "曼彻斯特和利物浦相距仅50公里（开车40分钟），但两地居民在说'letter'时词中/t/的处理截然不同——曼城倾向于声门塞音[ʔ]（'leʔer'），利物浦倾向于保留送气的[tʰ]或闪音[ɾ]。同一个音位，同一个词，同一语音环境，两个城市挑了不同的'衣柜默认款'。这个自由变异成了英国西北部最重要的方言边界标记之一——你在曼城酒吧里说一个[ɾ]，周围人会立刻知道你不是本地人。",
+  "application_scenario": "AI口音自适应评测系统——系统需识别学习者的口音模式，在评测中对属于自由变异范围内的发音不计入'错误'。如果学习者用声门塞音发butter中的/t/，系统应判断'这是英式河口英语口音的自由变异特征，不影响音位正确性'而非扣分。系统需要双重知识库：①音系学层面——哪些特征在音位层面上不可出错（如/p/不能发成/b/），②社会语言层面——哪些特征在音位变体/自由变异层面有自由选择空间。",
+  "analogies": [
+    {
+      "text": "自由变异像同一家餐厅你可以用叉子或筷子吃同一道菜——吃到嘴里的还是那道菜（词义不变），但餐具选择（发音选择）纯属个人习惯和文化背景（方言/口音/社会身份）。有些人会从你用筷子推断你'可能来自亚洲'，就像语言学家从你用[ʔ]推断你'可能来自伦敦'。",
+      "type": "daily_life"
+    }
+  ],
+  "examples": [
+    {
+      "word_form": "butter: [ˈbʌɾɚ] (美式闪音) vs [ˈbʌtə] (英式RP) vs [ˈbʌʔə] (伦敦考克尼)",
+      "meaning_zh": "同一个词'butter'中/t/的三种自由变异——美式选闪音[ɾ]，英式标准选[t]，伦敦底层选[ʔ]。同样的词，同样的位置，三个'合法的选择'，三个社会身份标记。",
+      "part_of_speech": "名词",
+      "morpheme_breakdown": "butter = butt + er。词中/t/在自由变异中呈现三种社会方言变体。",
+      "contemporary_sentence": "From the middle consonant of 'butter,' you can tell if someone grew up in New York ([ɾ]), Oxford ([t]), or East London ([ʔ]). Same word, same meaning — three different social identities coded in a single consonant.",
+      "sentence_source": "社会语言学观察",
+      "is_youth_interest": 1,
+      "interest_topic": "口音/身份",
+      "youth_explanation": "就从butter这个词中间的辅音——你可以做'社会语言学侦探'：闪音[ɾ]=纽约/美国；清晰的[t]=牛津/标准英式；声门塞音[ʔ]=东伦敦/考克尼。口音就像语音名片，一个辅音就暴露了你的出身。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "word-final /t/: unreleased [t̚] vs glottal stop [ʔ] vs released [t]",
+      "meaning_zh": "词尾/t/的三种自由变异变体——无闻除阻(标准/正式)、声门塞音(考克尼/非正式)、完整释放(强调/清晰)。选择是风格/方言驱动的而非语音环境驱动的。",
+      "part_of_speech": "辅音变体",
+      "morpheme_breakdown": "/t/→[t̚](无闻除阻)/[ʔ](声门化)/[t](完全释放)。",
+      "contemporary_sentence": "Say 'that' three ways: (1)[ðæt̚] — standard careful; (2)[ðæʔ] — casual London; (3)[ðætʰ] — emphatic, like you're making a point. Same phoneme, three free variants.",
+      "sentence_source": "口音演示",
+      "is_youth_interest": 1,
+      "interest_topic": "口音/风格",
+      "youth_explanation": "同样的'that'——你用标准英式说(舌尖抵齿龈但不出声)、用伦敦口音说(直接在喉咙里憋一下)、用强调语气说(舌尖用力弹开)——三个变体，三种风格，同一个词。你在自由变异中选择的发音暴露了你的社会身份和说话场合。",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "economic: /ˌiːkəˈnɒmɪk/ vs /ˌɛkəˈnɒmɪk/",
+      "meaning_zh": "同一个词'economic'的两种自由变异——首音节用/iː/还是/ɛ/。选择是个人或方言偏好，不改变词义。",
+      "part_of_speech": "形容词",
+      "morpheme_breakdown": "eco+nomic。首音节元音的自由变异：/iː/~/ɛ/。",
+      "contemporary_sentence": "Do you say 'ee-conomic' or 'eh-conomic'? Both are correct — it's free variation. Your choice might signal region, class, or just personal habit.",
+      "sentence_source": "发音观察",
+      "is_youth_interest": 1,
+      "interest_topic": "语言习惯",
+      "youth_explanation": "你念'economic'的时候第一个音节是'ee'(像'eat')还是'eh'(像'egg')？两个都对——这是自由变异。你选哪个可能暴露你的出身、教育背景或者纯粹的个人习惯——但不会改变词义。这就是自由变异：有选择，无对错。",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "multiple_choice",
+      "question_text": "Free variation differs from complementary distribution in that:\n\nOptions:\n  A. Free variation changes meaning; complementary does not\n  B. In free variation, the environment does not determine the choice. In complementary distribution, the environment strictly determines which variant appears ✓\n  C. Free variation only occurs in vowels; complementary only in consonants\n  D. They are two names for the same phenomenon",
+      "correct_answer": "B — In free variation, the same environment can host either variant (speaker's choice). In complementary distribution, the environment determines which variant must appear.",
+      "explanation": "自由变异=环境不强制选择（你选哪个是风格问题）。互补分布=环境强制选择（你只能选那个，选错了听起来不自然）。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "fill_blank",
+      "question_text": "When two sounds can appear in the same environment without changing meaning, and the choice between them is determined by ____ or ____ factors rather than ____ context, they are in ____ ____.",
+      "correct_answer": "social(社会); personal/stylistic(个人/风格); phonetic(语音); free variation(自由变异)",
+      "explanation": "自由变异的三个关键：(1)同环境(2)不改变词义(3)选择不由语音环境决定而由社会/个人/风格因素决定。",
+      "points": 5,
+      "options": [],
+      "wrong_answers": []
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "Some linguists argue that 'free variation' is never truly 'free' — it always serves a social function. Do you agree? Use the butter example ([bʌtə] vs [bʌɾɚ] vs [bʌʔə]) to support your answer.",
+      "correct_answer": "这个观点有很强的人类语言学证据支持。'自由变异'在社会语言学意义上从来不是完全自由的——每一个变体的选择都在传递社会意义。Butter中的[t]选择：发[t](标准RP)传达了'我是受过教育的英式标准英语使用者'；发[ɾ](美式闪音)传达了'我是美国人或受美式英语影响'；发[ʔ](声门塞音)传达了'我是伦敦工人阶级/考克尼背景或想展示自己非正式/接地气'。任何一个选择都是社会身份的行为(act of identity)。'自由'仅指'不改变指称意义'——但它的社会意义从来都是高度结构化的。语言学家因此有时更倾向于使用'社会变异'(social variation)而非'自由变异'(free variation)。",
+      "explanation": "高质量思辨题——将音系学概念与社会语言学视角融合。'自由'是音系学的术语——在音系分析中仅指'不由语音环境决定'。但在社会层面，变异从来不是随机的。",
+      "points": 8,
+      "options": [],
+      "wrong_answers": [
+        {
+          "common_wrong_answer": "仅从音系学角度回答'就是自由选择'而未考虑社会语言学维度",
+          "error_type": "underapplication",
+          "frequency": "High",
+          "corrective_feedback": "你只从音系学层面回答了问题——在音系学定义中这确实叫'自由变异'(不由语音环境决定)。但语言学不只有音系学——社会语言学家观察到每一个'自由'选择都承载着社会信息。口音选择就是社会身份选择。试着从跨学科的角度重新审视这个现象。"
+        }
+      ]
+    }
+  ]
+}

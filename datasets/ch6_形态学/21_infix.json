@@ -1,0 +1,48 @@
+{
+  "concept_id": 21,
+  "name_en": "Infix",
+  "name_zh": "中缀",
+  "definition_en": "A bound morpheme inserted inside another morpheme or word. Rare in English (only expressive: 'abso-bloody-lutely') but common in many languages (Tagalog, Indonesian).",
+  "definition_zh": "插入到另一个语素或词语内部的黏着语素。英语中罕见（仅表达性用途：'abso-bloody-lutely'），但在许多语言中常见（他加禄语、印尼语）。",
+  "mnemonic": "Like stuffing cream into a donut. 'Absolutely' is the donut; inserting 'bloody' gives 'abso-bloody-lutely.' The donut (word) is punctured and filled from inside.",
+  "story": "English expletive infixation follows a strict rule: the infix goes before the stressed syllable. 'abso-BLOODY-lutely' (before stressed '-lute-') sounds natural; 'absolute-BLOODY-ly' sounds wrong. Native speakers know this rule unconsciously.",
+  "application_scenario": "Tagalog: '-um-' marks actor focus - 'bili' (buy) -> 'b-um-ili' (bought). Indonesian: '-er-' forms nouns - 'gigi' (tooth) -> 'gerigi' (serrated). Understanding infixes is crucial for field linguists documenting the world's languages.",
+  "analogies": [],
+  "examples": [
+    {
+      "word_form": "-bloody- (in 'abso-bloody-lutely')",
+      "meaning_zh": "插入语（表达强烈情感）",
+      "part_of_speech": "Infix (expressive/expletive)",
+      "morpheme_breakdown": "abso- + bloody (infix) + -lutely",
+      "contemporary_sentence": "That is abso-bloody-lutely ridiculous!",
+      "sentence_source": "Textbook / British English",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "English expletive infixation follows a strict rule: the infix goes before the primarily stressed syllable. 'Fan-freaking-tastic' follows the same rule.",
+      "is_prototype": 1
+    },
+    {
+      "word_form": "-um- (in 'bumili')",
+      "meaning_zh": "动作执行者标记（他加禄语）",
+      "part_of_speech": "Grammatical infix",
+      "morpheme_breakdown": "bili (root: buy) + -um- (infix: actor focus, completed) = b-um-ili",
+      "contemporary_sentence": "Bumili ako ng libro. (Tagalog: 'I bought a book.')",
+      "sentence_source": "Linguistics literature",
+      "is_youth_interest": 1,
+      "interest_topic": "",
+      "youth_explanation": "Unlike English, many languages use infixes for core grammar. Tagalog '-um-' marks actor focus, inserted after the first consonant.",
+      "is_prototype": 0
+    }
+  ],
+  "exercises": [
+    {
+      "question_type": "cross_linguistic",
+      "question_text": "Using Tagalog reference examples, create the correct verb forms for (1-10):\n\nRoot verbs: basag (break), bili (buy), hanap (look for), kain (eat)\nReference: sumulat (Write!), sumusulat (is writing), sinulat (was written), sinusulat (is being written)\n\n(1) Buy! (2) was bought (3) was broken (4) was looked for (5) is looking for (6) is eating (7) is breaking (8) is being broken (9) is being looked for (10) is being eaten",
+      "correct_answer": "(1) bibili (Buy!)\n(2) binili (was bought)\n(3) binasag (was broken)\n(4) hinanap (was looked for)\n(5) humahanap (is looking for)\n(6) kumakain (is eating)\n(7) bumabasag (is breaking)\n(8) binabasag (is being broken)\n(9) hinahanap (is being looked for)\n(10) kinakain (is being eaten)",
+      "explanation": "Tagalog uses a complex interplay of infixation, prefixation, and reduplication to mark grammatical relationships. Key patterns from the reference data:\n\n1. Partial reduplication of the first syllable marks the contemplated/future aspect (bibili 'will buy,' bumabasag 'is breaking').\n\n2. Infix -in- marks object focus for completed/past actions. Inserted after the first consonant: b-in-ili 'was bought,' b-in-asag 'was broken,' h-in-anap 'was looked for.'\n\n3. Infix -um- marks actor focus for progressive actions. Inserted after the first consonant: k-um-akain 'is eating,' h-um-ahanap 'is looking for,' b-um-abasag 'is breaking.'\n\n4. Object focus progressive combines reduplication with the -in- infix: b-in-abasag 'is being broken,' h-in-ahanap 'is being looked for,' k-in-akain 'is being eaten.'\n\nThis focus system has no direct English equivalent — it shows how languages can organize grammar around fundamentally different categories.",
+      "points": 10,
+      "options": [],
+      "wrong_answers": []
+    }
+  ]
+}
